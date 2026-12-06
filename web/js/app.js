@@ -29,18 +29,6 @@ async function copy(value){
  catch{toast(t(ui(),'copyError'));}
 }
 function byId(id){return state.rows.find(x=>x.id===id);}
-function termImage(row){
- if(row.image){
-  const img=document.createElement('img');img.loading='lazy';img.decoding='async';img.src=new URL('../'+row.image,import.meta.url).href;
-  img.alt='';img.onerror=()=>{const box=img.closest('.thumb');img.remove();box?.classList.add('no-image');if(box)box.textContent=t(ui(),'unavailable');};return img;
- }
- return null;
-}
-function thumb(row){
- const box=document.createElement('span');box.className='thumb';
- const img=termImage(row);if(img)box.append(img);else{box.classList.add('no-image');box.textContent=t(ui(),'unavailable');}
- return box;
-}
 function nameText(row,lang){
  const v=row.names?.[lang];if(v)return v;
  const status=row.verified?.[lang];return status==='unverified'?'—':'—';
@@ -81,7 +69,7 @@ function actionCell(row,isPinned=false){
  const actions=document.createElement('div');actions.className='entry-actions';
  const pin=document.createElement('button');pin.type='button';pin.className='icon-btn pin';pin.setAttribute('aria-pressed',String(storage.get('pins',[]).includes(row.id)));pin.setAttribute('aria-label',t(ui(),pin.getAttribute('aria-pressed')==='true'?'unpin':'pin'));pin.title=t(ui(),pin.getAttribute('aria-pressed')==='true'?'unpin':'pin');pin.append(icon('star'));
  pin.onclick=()=>togglePin(row.id);
- actions.append(pin);
+ const details=document.createElement('button');details.type='button';details.className='icon-btn';details.textContent='i';details.setAttribute('aria-label',t(ui(),'details'));details.title=t(ui(),'details');details.onclick=()=>showDetails(row);actions.append(details,pin);
  if(isPinned){
   const ids=storage.get('pins',[]),i=ids.indexOf(row.id);
   for(const [text,delta] of [['↑',-1],['↓',1]]){const b=document.createElement('button');b.type='button';b.className='icon-btn move';b.textContent=text;b.title=t(ui(),delta<0?'up':'down');b.setAttribute('aria-label',b.title);b.disabled=i+delta<0||i+delta>=ids.length;b.onclick=()=>movePin(row.id,delta);actions.append(b);}
@@ -90,15 +78,12 @@ function actionCell(row,isPinned=false){
 }
 function renderRow(row,{pinned=false}={}){
  const article=document.createElement('article');article.className='entry entry-grid';article.dataset.id=row.id;
- const imageButton=document.createElement('button');imageButton.type='button';imageButton.className='thumb-button';imageButton.setAttribute('aria-label',t(ui(),'details'));
- imageButton.append(thumb(row));imageButton.onclick=()=>showDetails(row);article.append(imageButton);
  const order=[ui(),...languages.filter(x=>x!==ui())];
  for(const lang of order)article.append(makeCopyCell(row,lang,lang===ui()));
  article.append(actionCell(row,pinned));return article;
 }
 function renderColumns(){
  el.columns.replaceChildren();
- const blank=document.createElement('span');el.columns.append(blank);
  for(const lang of [ui(),...languages.filter(x=>x!==ui())]){const h=document.createElement('span');h.textContent=native[lang];if(lang===ui())h.style.fontWeight='800';el.columns.append(h);}
  el.columns.append(document.createElement('span'));
 }
@@ -158,7 +143,7 @@ function movePin(id,delta){
 }
 function showDetails(row){
  el.detail.replaceChildren();
- const head=document.createElement('div');head.className='detail-name';head.append(thumb(row));
+ const head=document.createElement('div');head.className='detail-name';
  const title=document.createElement('h2');title.textContent=nameText(row,ui());head.append(title);el.detail.append(head);
  const list=document.createElement('dl');list.className='detail-dl';
  const add=(label,value)=>{const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=label;dd.textContent=value||'—';list.append(dt,dd);};
@@ -209,7 +194,7 @@ async function load(){
   window.endfieldSources=await fetch(new URL('../data/sources.json',import.meta.url)).then(r=>r.ok?r.json():{}).catch(()=>({}));
   if(!state.rows.length)throw new Error('Empty dictionary');
   el.query.value=storage.get('query','');
-  state.translator=initTranslator({root:el.translate,rows:state.rows,ui,storage,onPin:id=>togglePin(id),onLookup:id=>{const r=byId(id);if(r)showDetails(r);},thumb,copy,categoryName:(c)=>categoryName(ui(),c)});
+  state.translator=initTranslator({root:el.translate,rows:state.rows,ui,storage,onPin:id=>togglePin(id),onLookup:id=>{const r=byId(id);if(r)showDetails(r);},copy,categoryName:(c)=>categoryName(ui(),c)});
   state.refreshSettings=initSettings({root:el.settings,ui,apply,rows:state.rows,translator:state.translator});
   apply();
   if('serviceWorker'in navigator&&location.protocol.startsWith('http')){

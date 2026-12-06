@@ -76,14 +76,14 @@ function scopedStyles(){
  .ef-tr-fields label,.ef-tr-checks label{display:inline-flex;gap:.45rem;align-items:center}.ef-tr button,.ef-tr select,.ef-tr-settings button,.ef-tr-settings select{font:inherit}
  .ef-tr .ef-tr-primary{background:#fffa00;color:#101010;border:1px solid #101010;padding:.45rem 1rem}
  .ef-tr button:disabled{opacity:.55;cursor:not-allowed}.ef-tr .ef-tr-msg{border-inline-start:4px solid #fffa00;margin:0;padding:.55rem .8rem}
- .ef-tr-term{border-block-end:1px solid currentColor;padding:.65rem 0}.ef-tr-term img,.ef-tr-term .ef-tr-thumb{width:44px;height:44px;object-fit:contain}
- .ef-tr-term .ef-tr-thumb{display:grid;place-items:center;overflow:hidden}.ef-tr-term .ef-tr-thumb>*{max-width:100%;max-height:100%}
+ .ef-tr-term{border-block-end:1px solid currentColor;padding:.65rem 0}
+ 
  .ef-tr-output mark{background:#fffa00;color:#101010}.ef-tr-history{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5rem;margin:.5rem 0}.ef-tr-history button:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:start}
  .ef-tr-lookup{font-size:.9em}.ef-tr-settings ul{padding-inline-start:1.3rem}.ef-tr-pairlist{columns:2}.ef-tr-settings label input[type=number]{width:5em}
  @media(max-width:680px){.ef-tr-panes{grid-template-columns:minmax(0,1fr)}.ef-tr-pairlist{columns:1}.ef-tr textarea,.ef-tr-output{min-height:125px}}
  `;document.head.append(style);
 }
-export function initTranslator({root,rows,ui,storage,onPin,onLookup,thumb,copy,categoryName}) {
+export function initTranslator({root,rows,ui,storage,onPin,onLookup,copy,categoryName}) {
  scopedStyles();
  const tr=k=>(labels[k]||[k,k,k,k])[Math.max(0,languages.indexOf(ui()))];
  const index=makeIndex(rows),byId=new Map(rows.map(r=>[r.id,r]));
@@ -165,7 +165,6 @@ export function initTranslator({root,rows,ui,storage,onPin,onLookup,thumb,copy,c
    for(const h of unique.values()){
      const row=translateRow(h)||h.options[0].row;
      const line=element('div',undefined,'ef-tr-term');
-     if(thumb){const image=element('span',undefined,'ef-tr-thumb'),t=thumb(row);if(t)image.append(t);line.append(image);}
      line.append(element('strong',h.surface));
      if(h.options.length>1){
        const selection=element('select');selection.setAttribute('aria-label',tr('choose')+' '+h.surface);

@@ -12,7 +12,7 @@ const warnings = [];
 const ids = new Set();
 const langs = ['ko', 'ja', 'zh', 'en'];
 const categoryIds = new Set(categories.map(x => x.id));
-let missingNames = 0, missingImages = 0, images = 0, brokenImages = 0;
+let missingNames = 0;
 const missingByLanguage = Object.fromEntries(langs.map(x => [x, 0]));
 const categoryCounts = {};
 const requestedTerms = [
@@ -37,13 +37,7 @@ for (const [i, row] of rows.entries()) {
   }
   if (!Array.isArray(row.sources)) errors.push(`${at}: sources must be an array`);
   else for (const source of row.sources) if (!sources[source]) errors.push(`${at}: unknown source ${source}`);
-  if (row.image) {
-    images++;
-    if (path.isAbsolute(row.image) || row.image.includes('..')) errors.push(`${at}: image path must be relative`);
-    const image = path.join(web, row.image);
-    if (!fs.existsSync(image)) { brokenImages++; errors.push(`${at}: missing image ${row.image}`); }
-    else if (!fs.statSync(image).size) { brokenImages++; errors.push(`${at}: empty image ${row.image}`); }
-  } else missingImages++;
+  if ('image' in row || 'imageSource' in row) errors.push(`${at}: obsolete catalog image metadata remains`);
 }
 
 if (!rows.length) errors.push('dictionary is empty');
@@ -61,14 +55,14 @@ for (const f of ['index.html', 'js/app.js', 'css/style.css', 'css/overrides.css'
   if (!fs.existsSync(path.join(web, f))) errors.push(`missing deploy file web/${f}`);
 }
 if (missingNames) warnings.push(`${missingNames} localized names are empty; see per-language counts.`);
-if (missingImages) warnings.push(`${missingImages} entries have no mapped image.`);
+if (rows.filter(x => x.category === 'facility' && x.sources?.includes('talos-wiki-facilities')).length < 136) errors.push('wiki facility catalog is incomplete');
 const bytes = dir => fs.readdirSync(dir, { withFileTypes: true }).reduce((sum, ent) => {
   const p = path.join(dir, ent.name); return sum + (ent.isDirectory() ? dirSize(p) : fs.statSync(p).size);
 }, 0);
 const dirSize = dir => bytes(dir);
 console.log(JSON.stringify({
   status: errors.length ? 'FAIL' : 'PASS', entries: rows.length, categories: categoryCounts,
-  missingLocalizedNames: missingNames, missingByLanguage, entriesWithImages: images,
-  missingImages, brokenImages, webBytes: dirSize(web), errors, warnings
+  missingLocalizedNames: missingNames, missingByLanguage, catalogImages: 0,
+  webBytes: dirSize(web), errors, warnings
 }, null, 2));
 if (errors.length) process.exitCode = 1;

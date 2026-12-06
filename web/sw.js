@@ -1,4 +1,4 @@
-const VERSION = 'endfield-dictionary-2026.12.07.4';
+const VERSION = 'endfield-dictionary-2026.12.07.5';
 const CORE = [
   './', './index.html', './manifest.webmanifest', './css/style.css', './css/overrides.css',
   './js/app.js', './js/i18n.js', './js/glossary.js', './js/settings.js', './js/translator.js',
@@ -27,7 +27,7 @@ self.addEventListener('fetch', event => {
     }
     try {
       const response = await fetch(request);
-      if (response.ok && (request.destination === 'image' || request.url.includes('/data/'))) await cache.put(request, response.clone());
+      if (response.ok && request.url.includes('/data/')) await cache.put(request, response.clone());
       return response;
     } catch {
       return request.mode === 'navigate' ? (await cache.match('./index.html')) || Response.error() : Response.error();

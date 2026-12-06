@@ -47,7 +47,7 @@ const texts = {
   pins:['즐겨찾기 · 상단 고정','お気に入り・ピン留め','收藏与置顶','Favorites and pins'],
   clear:['삭제','消去','清除','Clear'], reset:['설정 초기화','設定をリセット','重置设置','Reset preferences'],
   clearCache:['사이트 캐시 지우기','サイトのキャッシュを消去','清除此站点的缓存','Clear site cache'],
-  cacheNote:['오프라인 파일과 이미지 캐시만 삭제해.','オフライン用ファイルと画像キャッシュを消去します。','仅清除离线文件和图片缓存。','Removes cached offline files and images.'],
+  cacheNote:['오프라인 파일과 이미지 캐시만 삭제해.','オフライン用ファイルと画像キャッシュを消去します。','仅清除离线文件和图片缓存。','Removes cached offline files.'],
   refresh:['최신 파일로 새로고침','最新版に更新','刷新至最新版本','Refresh site files'],
   all:['이 사전의 로컬 데이터 전체 삭제','この辞典のローカルデータをすべて削除','清除此词典的所有本地数据','Delete all local dictionary data'],
   confirm:['이 작업을 진행할까?','実行しますか？','确定继续吗？','Continue?'],
@@ -70,7 +70,7 @@ const texts = {
   sources:['자료 출처 및 이용 안내','出典と利用案内','资料来源与使用说明','Sources and notices'],
   version:['자료 확인일','資料確認日','资料核对日期','Data checked'],
   srcOfficial:['공식 사이트 · 패치 노트','公式サイト・アップデート情報','官方网站与更新公告','Official site and patch notes'],
-  srcWiki:['도감 데이터 · 게임 이미지','図鑑データ・ゲーム画像','图鉴数据与游戏图片','Catalog data and game images'],
+  srcWiki:['도감 데이터 · 게임 이미지','図鑑データ・ゲーム画像','图鉴数据','Catalog data'],
   srcDocs:['브라우저 번역 기능 문서','ブラウザー翻訳機能のドキュメント','浏览器翻译文档','Browser translation documentation'],
   privacy:['입력한 문장은 사이트 서버나 외부 번역 서비스로 전송하지 않아. 브라우저가 언어팩을 내려받을 때는 인터넷을 사용할 수 있어.','入力した文章はサイトや外部翻訳サービスに送信されません。言語パックの取得時にはブラウザーがインターネットに接続する場合があります。','输入文本不会发送至网站服务器或第三方翻译服务；浏览器可能联网下载语言包。','The site does not send your text to a server or third-party translation service. Your browser may connect to download language packs.']
 };
@@ -80,7 +80,7 @@ const notices = [
   ['문장 번역 기능은 브라우저 내장 Translator API를 지원하는 브라우저 및 기기에서만 사용할 수 있습니다. 브라우저 종류, 버전, 운영체제, 기기 및 언어 조합에 따라 지원 여부가 달라질 수 있습니다. 최신 버전의 호환 브라우저 사용을 권장하며, 최초 사용 시 번역 언어팩 다운로드가 필요할 수 있습니다.','文章翻訳にはTranslator API対応環境が必要です。ブラウザー、バージョン、OS、端末、言語ペアで対応状況が異なります。最新の対応ブラウザーをご利用ください。初回は言語パックのダウンロードが必要な場合があります。','句子翻译仅适用于支持内置 Translator API 的浏览器和设备。支持情况取决于版本、系统、设备和语言组合。建议使用最新兼容版本，首次使用可能需下载语言包。','Sentence translation requires a browser and device with the built-in Translator API. Support varies by version, system, device and language pair. Use an up-to-date compatible browser. First use may require a language pack download.'],
   ['AI 번역 기능을 지원하지 않는 환경에서도 용어 검색, 복사, 즐겨찾기 등 기본 용어사전 기능은 정상적으로 사용할 수 있습니다.','AI翻訳に未対応でも、用語検索、コピー、お気に入りは利用できます。','即使不支持 AI 翻译，也可使用搜索、复制和收藏等词典功能。','Search, copying and favorites are available even when AI translation is unsupported.'],
   ['검색 기록, 번역 기록, 즐겨찾기 및 사용자 설정은 현재 사용 중인 브라우저에 저장됩니다. 브라우저 데이터 삭제 또는 저장공간 정리 시 해당 정보가 삭제될 수 있으며, 기기 간 자동 동기화는 지원하지 않습니다. 필요한 경우 설정 백업 기능을 이용해 주세요.','検索・翻訳履歴、お気に入り、設定はこのブラウザーに保存されます。データ削除や容量整理で失われることがあります。端末間の自動同期はありません。必要に応じてバックアップしてください。','搜索历史、翻译历史、收藏和设置只保存在当前浏览器。清理浏览器或存储空间可能导致数据丢失，设备间不会自动同步；如有需要请备份。','Histories, favorites and preferences stay in this browser. Clearing browser data or storage can remove them. Devices do not sync automatically. Export a backup when needed.'],
-  ['본 웹사이트는 명일방주: 엔드필드의 공식 웹사이트가 아닌 비공식 팬메이드 용어사전입니다. 게임 및 관련 이미지에 대한 권리는 각 권리자에게 있습니다.','本サイトはアークナイツ：エンドフィールドの非公式ファン辞典です。ゲームと画像の権利は各権利者に帰属します。','本网站是《明日方舟：终末地》非官方玩家词典。游戏及相关图片的权利归各权利人所有。','This is an unofficial fan-made Arknights: Endfield dictionary. The game and its images belong to their respective rights holders.']
+  ['본 웹사이트는 명일방주: 엔드필드의 공식 웹사이트가 아닌 비공식 팬메이드 용어사전입니다. 게임 및 관련 이미지에 대한 권리는 각 권리자에게 있습니다.','本サイトはアークナイツ：エンドフィールドの非公式ファン辞典です。ゲームと画像の権利は各権利者に帰属します。','本网站是《明日方舟：终末地》非官方玩家词典。游戏及相关图片的权利归各权利人所有。','This is an unofficial fan-made Arknights: Endfield dictionary. The game and its artwork belong to their respective rights holders.']
 ];
 const indexOfLang = lang => Math.max(0,langs.indexOf(lang));
 const t = (key,lang) => texts[key][indexOfLang(lang)];

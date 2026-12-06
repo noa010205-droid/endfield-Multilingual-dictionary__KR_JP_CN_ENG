@@ -6,8 +6,8 @@ GitHub Pages에 바로 배포할 수 있는 정적 4개 언어 용어사전입�
 
 - `web/`: 배포 대상 정적 웹사이트
 - `web/data/dictionary.json`: 용어 데이터베이스
-- `web/assets/`: 저장소 내부 이미지
-- `scripts/`: 기존 TSV를 JSON으로 만들고 공업 용어를 보강하는 스크립트와 검증기
+- `web/assets/`: 아이템 이미지 제거로 비어 있음
+- `scripts/`: TSV 변환, 공업/시설 용어 보강, 데이터 검증 스크립트
 - `dictionary.tsv`: 기존 146개 자료 원본
 - `.github/workflows/pages.yml`: 검증, JSON 생성, GitHub Pages 자동 배포
 - `PROGRESS.md`: 완료 범위와 알려진 제한
@@ -21,6 +21,7 @@ Node.js 20 이상을 준비한 뒤 프로젝트 루트에서 실행합니다.
 ```sh
 node scripts/prepare-data.mjs
 node scripts/add-industry.mjs
+node scripts/add-wiki-catalog.mjs
 node scripts/validate-data.mjs
 node scripts/smoke-http.mjs
 ```
@@ -55,3 +56,8 @@ node scripts/smoke-http.mjs
 ## 알려진 범위 제한
 
 현재 데이터베이스는 완성된 전체 게임 백과가 아니라 이전 조사 자료를 보존하고 공업 관련 용어를 우선 보강한 초기 배포 자료입니다. 모든 오퍼레이터·장비·적·지역·이벤트·임무·업적과 이미지가 수집된 상태는 아닙니다. 일본어/중국어/영어 표기가 확인되지 않은 공업 설비명은 미확인으로 남겨 두었습니다. 실제 Translator API 번역·12개 조합·브라우저별 호환은 이 환경에서 실기 검증하지 못했습니다.
+
+
+## 이미지 및 위키 범위
+
+아이템/시설 썸네일은 잘못된 매칭 문제로 제거했습니다. Facility 분류는 검색 결과로 확인한 영문명 136개를 수록합니다. Item 문서는 공사 중이며 전체 항목을 열거하지 않습니다. 전체 아이템 목록과 KO/JA/ZH 대조 작업은 아직 남아 있습니다. 세부 진행 상황은 [PROGRESS.md](PROGRESS.md)를 확인하세요.

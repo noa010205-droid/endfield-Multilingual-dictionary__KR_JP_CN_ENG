@@ -53,5 +53,15 @@
     "name": "Endfield Tools",
     "url": "https://endfieldtools.dev/",
     "license": "Community data reference."
+  },
+  "talos-wiki-facilities": {
+    "name": "Endfield Talos Wiki — Category:Facilities",
+    "url": "https://endfield.wiki.gg/wiki/Category:Facilities",
+    "license": "Community-maintained reference. English names only were copied; translations were not verified."
+  },
+  "talos-wiki-items": {
+    "name": "Endfield Talos Wiki — Item",
+    "url": "https://endfield.wiki.gg/wiki/Item",
+    "license": "Under-construction overview. It links item subcategories but does not enumerate the complete item database."
   }
 }

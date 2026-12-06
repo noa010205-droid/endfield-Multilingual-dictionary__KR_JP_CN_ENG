@@ -290,12 +290,6 @@ const messages={
   "重试",
   "Retry"
  ],
- "unavailable": [
-  "이미지 없음",
-  "画像なし",
-  "暂无图像",
-  "No image"
- ],
  "missing": [
   "표기 미확인",
   "表記未確認",
