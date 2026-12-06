@@ -1,0 +1,50 @@
+[
+  {
+    "id": "class",
+    "count": 11
+  },
+  {
+    "id": "content",
+    "count": 11
+  },
+  {
+    "id": "currency",
+    "count": 1
+  },
+  {
+    "id": "equipment",
+    "count": 35
+  },
+  {
+    "id": "facility",
+    "count": 8
+  },
+  {
+    "id": "industry",
+    "count": 21
+  },
+  {
+    "id": "lore",
+    "count": 7
+  },
+  {
+    "id": "material",
+    "count": 4
+  },
+  {
+    "id": "operator",
+    "count": 36
+  },
+  {
+    "id": "recruitment",
+    "count": 2
+  },
+  {
+    "id": "resource",
+    "count": 1
+  },
+  {
+    "id": "set",
+    "count": 24
+  }
+]

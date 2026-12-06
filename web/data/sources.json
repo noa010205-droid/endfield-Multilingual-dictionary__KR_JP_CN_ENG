@@ -1,0 +1,57 @@
+{
+  "official": {
+    "name": "Arknights: Endfield official site",
+    "url": "https://endfield.hypergryph.com/",
+    "license": "Official names should take precedence when confirmed."
+  },
+  "official-en": {
+    "name": "Arknights: Endfield official (English)",
+    "url": "https://endfield.gryphline.com/en-us/news/2657",
+    "license": "Official English event announcement."
+  },
+  "official-ja": {
+    "name": "アークナイツ：エンドフィールド公式 (日本語)",
+    "url": "https://endfield.gryphline.com/ja-jp/news/0758",
+    "license": "Official Japanese event update."
+  },
+  "official-zh": {
+    "name": "明日方舟：终末地官方 (简体中文)",
+    "url": "https://endfield.hypergryph.com/news/2659",
+    "license": "Official Simplified Chinese event announcement."
+  },
+  "legacy-glossary": {
+    "name": "Previously collected project glossary",
+    "url": "https://endfield.wiki.gg/wiki/Arknights:_Endfield",
+    "license": "Legacy data retained from the supplied project files; not fully reverified."
+  },
+  "warfarin-ko": {
+    "name": "Warfarin Wiki (Korean)",
+    "url": "https://warfarin.wiki/kr",
+    "license": "Unofficial fan database. Game art and trademarks belong to their respective owners."
+  },
+  "warfarin-en": {
+    "name": "Warfarin Wiki (English)",
+    "url": "https://warfarin.wiki/en",
+    "license": "Unofficial fan database. Game art and trademarks belong to their respective owners."
+  },
+  "talos-wiki": {
+    "name": "Endfield Talos Wiki",
+    "url": "https://endfield.wiki.gg/",
+    "license": "Wiki text is CC BY-SA 4.0 unless otherwise noted; game art remains with its rights holders."
+  },
+  "game8-jp": {
+    "name": "Game8 (Japanese guide)",
+    "url": "https://game8.jp/arknights-endfield/",
+    "license": "Reference for Japanese usage; not an official source."
+  },
+  "appmedia-jp": {
+    "name": "AppMedia (Japanese guide)",
+    "url": "https://appmedia.jp/arknights_endfield/",
+    "license": "Reference for Japanese usage; not an official source."
+  },
+  "endfieldtools": {
+    "name": "Endfield Tools",
+    "url": "https://endfieldtools.dev/",
+    "license": "Community data reference."
+  }
+}

@@ -1,0 +1,5379 @@
+[
+  {
+    "id": "legacy-operator-kay-001",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "케르",
+      "ja": "ケーちゃん",
+      "zh": "小刻",
+      "en": "Kay"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-mimino-002",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "미미노",
+      "ja": "ミミノ",
+      "zh": "米米诺",
+      "en": "Mimino"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-endministrator-003",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "관리자",
+      "ja": "管理人",
+      "zh": "管理员",
+      "en": "Endministrator"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-perlica-004",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "펠리카",
+      "ja": "ペリカ",
+      "zh": "佩丽卡",
+      "en": "Perlica"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-chen-qianyu-005",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "진천우",
+      "ja": "チェン・センユー",
+      "zh": "陈千语",
+      "en": "Chen Qianyu"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-si-006",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "사",
+      "ja": "スー",
+      "zh": "祀",
+      "en": "Si"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-argent-flow-007",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "명하",
+      "ja": "ミンホ",
+      "zh": "明河",
+      "en": "Argent Flow"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-typhoeus-008",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "티프로스",
+      "ja": "ティフォロス",
+      "zh": "提弗洛斯",
+      "en": "Typhoeus"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-purrchena-009",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "푸치나",
+      "ja": "プチエナ",
+      "zh": "噗切娜",
+      "en": "Purrchena"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-arcane-010",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "결",
+      "ja": "オクギ",
+      "zh": "诀",
+      "en": "Arcane"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-liino-011",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "리노",
+      "ja": "リーノ",
+      "zh": "梨诺",
+      "en": "Liino"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-mi-fu-012",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "미브",
+      "ja": "ミ・フ",
+      "zh": "弭弗",
+      "en": "Mi Fu"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-camille-013",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "카뮤",
+      "ja": "カミーユ",
+      "zh": "卡缪",
+      "en": "Camille"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-zhuang-fangyi-014",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "장방이",
+      "ja": "ゾアン・ファンイ",
+      "zh": "庄方宜",
+      "en": "Zhuang Fangyi"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-tangtang-015",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "탕탕",
+      "ja": "タンタン",
+      "zh": "汤汤",
+      "en": "Tangtang"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-rossi-016",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "로시",
+      "ja": "ロッシ",
+      "zh": "洛茜",
+      "en": "Rossi"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-laevatain-017",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "레바테인",
+      "ja": "レーヴァテイン",
+      "zh": "莱万汀",
+      "en": "Laevatain"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-yvonne-018",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "이본",
+      "ja": "イヴォンヌ",
+      "zh": "伊冯",
+      "en": "Yvonne"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-gilberta-019",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "질베르타",
+      "ja": "ギルベルタ",
+      "zh": "洁尔佩塔",
+      "en": "Gilberta"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-ardelia-020",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "아델리아",
+      "ja": "アルデリア",
+      "zh": "艾尔黛拉",
+      "en": "Ardelia"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-ember-021",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "엠버",
+      "ja": "エンバー",
+      "zh": "余烬",
+      "en": "Ember"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-last-rite-022",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "라스트 라이트",
+      "ja": "ラストライト",
+      "zh": "别礼",
+      "en": "Last Rite"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-lifeng-023",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "여풍",
+      "ja": "リーフォン",
+      "zh": "黎风",
+      "en": "Lifeng"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-pogranichnik-024",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "포그라니치니크",
+      "ja": "ポグラニチニク",
+      "zh": "骏卫",
+      "en": "Pogranichnik"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-alesh-025",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "알레쉬",
+      "ja": "アレッシュ",
+      "zh": "阿列什",
+      "en": "Alesh"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-arclight-026",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "아크라이트",
+      "ja": "アークライト",
+      "zh": "弧光",
+      "en": "Arclight"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-avywenna-027",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "아비웨나",
+      "ja": "アイビーエナ",
+      "zh": "艾维文娜",
+      "en": "Avywenna"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-da-pan-028",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "판",
+      "ja": "ダパン",
+      "zh": "大潘",
+      "en": "Da Pan"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-snowshine-029",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "스노우샤인",
+      "ja": "スノーシャイン",
+      "zh": "昼雪",
+      "en": "Snowshine"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-wulfgard-030",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "울프가드",
+      "ja": "ウルフガード",
+      "zh": "狼卫",
+      "en": "Wulfgard"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-xaihi-031",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "자이히",
+      "ja": "ザイヒ",
+      "zh": "赛希",
+      "en": "Xaihi"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-akekuri-032",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "아케쿠리",
+      "ja": "アケクリ",
+      "zh": "秋栗",
+      "en": "Akekuri"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-antal-033",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "안탈",
+      "ja": "アンタル",
+      "zh": "安塔尔",
+      "en": "Antal"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-catcher-034",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "카치르",
+      "ja": "キャッチャー",
+      "zh": "卡契尔",
+      "en": "Catcher"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-estella-035",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "에스텔라",
+      "ja": "エステーラ",
+      "zh": "埃特拉",
+      "en": "Estella"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-operator-fluorite-036",
+    "category": "operator",
+    "subcategory": null,
+    "names": {
+      "ko": "플루라이트",
+      "ja": "フローライト",
+      "zh": "萤石",
+      "en": "Fluorite"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-class-guard-037",
+    "category": "class",
+    "subcategory": null,
+    "names": {
+      "ko": "가드",
+      "ja": "前衛",
+      "zh": "近卫",
+      "en": "Guard"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-class-caster-038",
+    "category": "class",
+    "subcategory": null,
+    "names": {
+      "ko": "캐스터",
+      "ja": "術師",
+      "zh": "术师",
+      "en": "Caster"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-class-supporter-039",
+    "category": "class",
+    "subcategory": null,
+    "names": {
+      "ko": "서포터",
+      "ja": "補助",
+      "zh": "辅助",
+      "en": "Supporter"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-class-defender-040",
+    "category": "class",
+    "subcategory": null,
+    "names": {
+      "ko": "디펜더",
+      "ja": "重装",
+      "zh": "重装",
+      "en": "Defender"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-class-vanguard-041",
+    "category": "class",
+    "subcategory": null,
+    "names": {
+      "ko": "뱅가드",
+      "ja": "先鋒",
+      "zh": "先锋",
+      "en": "Vanguard"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-class-striker-042",
+    "category": "class",
+    "subcategory": null,
+    "names": {
+      "ko": "스트라이커",
+      "ja": "突撃",
+      "zh": "突击",
+      "en": "Striker"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-class-heat-043",
+    "category": "class",
+    "subcategory": null,
+    "names": {
+      "ko": "열기",
+      "ja": "灼熱",
+      "zh": "灼热",
+      "en": "Heat"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-class-cryo-044",
+    "category": "class",
+    "subcategory": null,
+    "names": {
+      "ko": "냉기",
+      "ja": "寒冷",
+      "zh": "寒冷",
+      "en": "Cryo"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-class-electric-045",
+    "category": "class",
+    "subcategory": null,
+    "names": {
+      "ko": "전기",
+      "ja": "電磁",
+      "zh": "电磁",
+      "en": "Electric"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-class-nature-046",
+    "category": "class",
+    "subcategory": null,
+    "names": {
+      "ko": "자연",
+      "ja": "自然",
+      "zh": "自然",
+      "en": "Nature"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-class-physical-047",
+    "category": "class",
+    "subcategory": null,
+    "names": {
+      "ko": "물리",
+      "ja": "物理",
+      "zh": "物理",
+      "en": "Physical"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-lore-arknights-endfield-048",
+    "category": "lore",
+    "subcategory": null,
+    "names": {
+      "ko": "명일방주: 엔드필드",
+      "ja": "アークナイツ：エンドフィールド",
+      "zh": "明日方舟：终末地",
+      "en": "Arknights: Endfield"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-lore-talos-ii-049",
+    "category": "lore",
+    "subcategory": null,
+    "names": {
+      "ko": "탈로스 II",
+      "ja": "タロⅡ",
+      "zh": "塔卫二",
+      "en": "Talos-II"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-lore-endfield-industries-050",
+    "category": "lore",
+    "subcategory": null,
+    "names": {
+      "ko": "엔드필드 공업",
+      "ja": "エンドフィールド工業",
+      "zh": "终末地工业",
+      "en": "Endfield Industries"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-lore-omv-dijiang-051",
+    "category": "lore",
+    "subcategory": null,
+    "names": {
+      "ko": "제강호",
+      "ja": "帝江号",
+      "zh": "帝江号",
+      "en": "OMV Dijiang"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-lore-protocol-originium-052",
+    "category": "lore",
+    "subcategory": null,
+    "names": {
+      "ko": "프로토콜 오리지늄",
+      "ja": "協約源石",
+      "zh": "协议源石",
+      "en": "Protocol-Originium"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-lore-tele-protocol-tp-053",
+    "category": "lore",
+    "subcategory": null,
+    "names": {
+      "ko": "프로토콜 전송",
+      "ja": "協約転送",
+      "zh": "协议传送",
+      "en": "Tele-Protocol (TP)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-lore-automated-industry-complex-aic-054",
+    "category": "lore",
+    "subcategory": null,
+    "names": {
+      "ko": "통합 공업 시스템",
+      "ja": "集成工業システム",
+      "zh": "集成工业系统",
+      "en": "Automated Industry Complex (AIC)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-industry-valley-iv-055",
+    "category": "industry",
+    "subcategory": null,
+    "names": {
+      "ko": "4번 협곡",
+      "ja": "四号谷地",
+      "zh": "四号谷地",
+      "en": "Valley IV"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-industry-wuling-056",
+    "category": "industry",
+    "subcategory": null,
+    "names": {
+      "ko": "무릉",
+      "ja": "武陵",
+      "zh": "武陵",
+      "en": "Wuling"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-industry-origin-lodespring-057",
+    "category": "industry",
+    "subcategory": null,
+    "names": {
+      "ko": "광맥 구역",
+      "ja": "鉱山エリア",
+      "zh": "矿脉源区",
+      "en": "Origin Lodespring"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-industry-sky-king-flats-construction-site-058",
+    "category": "industry",
+    "subcategory": null,
+    "names": {
+      "ko": "천왕 평지 건설 지원소",
+      "ja": "天王原建設支援拠点",
+      "zh": "天王坪援建点",
+      "en": "Sky King Flats Construction Site"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-industry-blueprint-059",
+    "category": "industry",
+    "subcategory": null,
+    "names": {
+      "ko": "청사진",
+      "ja": "図面",
+      "zh": "蓝图",
+      "en": "blueprint"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-industry-system-blueprint-060",
+    "category": "industry",
+    "subcategory": null,
+    "names": {
+      "ko": "시스템 청사진",
+      "ja": "システム図面",
+      "zh": "系统蓝图",
+      "en": "system blueprint"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-industry-hydro-mining-rig-061",
+    "category": "industry",
+    "subcategory": null,
+    "names": {
+      "ko": "수력 채굴기",
+      "ja": "水力採鉱機",
+      "zh": "水驱矿机",
+      "en": "Hydro Mining Rig"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-industry-conduit-inlet-062",
+    "category": "industry",
+    "subcategory": null,
+    "names": {
+      "ko": "암관 입구",
+      "ja": "地下配管（入）",
+      "zh": "暗管入口",
+      "en": "Conduit Inlet"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-industry-conduit-outlet-063",
+    "category": "industry",
+    "subcategory": null,
+    "names": {
+      "ko": "암관 출구",
+      "ja": "地下配管（出）",
+      "zh": "暗管出口",
+      "en": "Conduit Outlet"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-industry-deluge-tower-064",
+    "category": "industry",
+    "subcategory": null,
+    "names": {
+      "ko": "급류 타워",
+      "ja": "激流塔",
+      "zh": "激流塔",
+      "en": "Deluge Tower"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-industry-af1-armor-fragger-065",
+    "category": "industry",
+    "subcategory": null,
+    "names": {
+      "ko": "AF1 '아머 멜터'",
+      "ja": "AF1装甲融解",
+      "zh": "AF1“熔甲者”",
+      "en": "AF1 Armor Fragger"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-industry-cuprium-ore-066",
+    "category": "industry",
+    "subcategory": null,
+    "names": {
+      "ko": "적동 광석",
+      "ja": "赤銅鉱物",
+      "zh": "赤铜矿",
+      "en": "Cuprium Ore"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-industry-essence-067",
+    "category": "industry",
+    "subcategory": null,
+    "names": {
+      "ko": "기질",
+      "ja": "基質",
+      "zh": "基质",
+      "en": "essence"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-industry-stock-redistribution-068",
+    "category": "industry",
+    "subcategory": null,
+    "names": {
+      "ko": "물자 관리",
+      "ja": "商品取引",
+      "zh": "物资调度",
+      "en": "Stock Redistribution"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-industry-depot-node-069",
+    "category": "industry",
+    "subcategory": null,
+    "names": {
+      "ko": "저장고 노드",
+      "ja": "保管ボックス",
+      "zh": "仓储节点",
+      "en": "Depot Node"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-industry-environment-monitoring-070",
+    "category": "industry",
+    "subcategory": null,
+    "names": {
+      "ko": "환경 관측",
+      "ja": "環境観測",
+      "zh": "环境监测",
+      "en": "Environment Monitoring"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-industry-aic-steward-071",
+    "category": "industry",
+    "subcategory": null,
+    "names": {
+      "ko": "통합 관리 도우미",
+      "ja": "集成アシスタント",
+      "zh": "集成管家",
+      "en": "AIC Steward"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-industry-aurylene-072",
+    "category": "industry",
+    "subcategory": null,
+    "names": {
+      "ko": "오리렌",
+      "ja": "オーリレン",
+      "zh": "醚质",
+      "en": "Aurylene"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-industry-sanity-073",
+    "category": "industry",
+    "subcategory": null,
+    "names": {
+      "ko": "이성",
+      "ja": "理性",
+      "zh": "理智",
+      "en": "Sanity"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-industry-sanity-meds-074",
+    "category": "industry",
+    "subcategory": null,
+    "names": {
+      "ko": "이성 약제",
+      "ja": "理性回復剤",
+      "zh": "理智药剂",
+      "en": "Sanity Meds"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-industry-oroberyl-075",
+    "category": "industry",
+    "subcategory": null,
+    "names": {
+      "ko": "오로베릴",
+      "ja": "赤晶玉",
+      "zh": "嵌晶玉",
+      "en": "Oroberyl"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-recruitment-chartered-headhunting-076",
+    "category": "recruitment",
+    "subcategory": null,
+    "names": {
+      "ko": "특별 허가 헤드헌팅",
+      "ja": "特別スカウト",
+      "zh": "特许寻访",
+      "en": "Chartered Headhunting"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-recruitment-winter-hunt-077",
+    "category": "recruitment",
+    "subcategory": null,
+    "names": {
+      "ko": "겨울 사냥",
+      "ja": "冬狩",
+      "zh": "冬猎",
+      "en": "Winter Hunt"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-set-frontiers-078",
+    "category": "set",
+    "subcategory": null,
+    "names": {
+      "ko": "개척",
+      "ja": "パイオニア",
+      "zh": "拓荒",
+      "en": "Frontiers"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-set-type-50-yinglung-079",
+    "category": "set",
+    "subcategory": null,
+    "names": {
+      "ko": "응룡 50식",
+      "ja": "50式応龍",
+      "zh": "50式应龙",
+      "en": "Type 50 Yinglung"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-set-bonekrusha-080",
+    "category": "set",
+    "subcategory": null,
+    "names": {
+      "ko": "본 크러셔",
+      "ja": "骨砕",
+      "zh": "碾骨",
+      "en": "Bonekrusha"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-set-tide-surge-081",
+    "category": "set",
+    "subcategory": null,
+    "names": {
+      "ko": "조류의 물결",
+      "ja": "満潮",
+      "zh": "潮涌",
+      "en": "Tide Surge"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-set-qingbo-082",
+    "category": "set",
+    "subcategory": null,
+    "names": {
+      "ko": "청파",
+      "ja": "清波",
+      "zh": "清波",
+      "en": "Qingbo"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-set-mi-security-083",
+    "category": "set",
+    "subcategory": null,
+    "names": {
+      "ko": "M. I. 경찰용",
+      "ja": "M.I.警備",
+      "zh": "M.I.警用",
+      "en": "MI Security"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-set-grizzled-edge-084",
+    "category": "set",
+    "subcategory": null,
+    "names": {
+      "ko": "고검의 잔향",
+      "ja": "旧鋒",
+      "zh": "旧锋",
+      "en": "Grizzled Edge"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-set-xiranflow-085",
+    "category": "set",
+    "subcategory": null,
+    "names": {
+      "ko": "식양의 흐름",
+      "ja": "壌流",
+      "zh": "壤流",
+      "en": "Xiranflow"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-set-hot-work-086",
+    "category": "set",
+    "subcategory": null,
+    "names": {
+      "ko": "열 작업용",
+      "ja": "火山用",
+      "zh": "动火用",
+      "en": "Hot Work"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-set-aic-fieldwork-087",
+    "category": "set",
+    "subcategory": null,
+    "names": {
+      "ko": "통합 실전 훈련",
+      "ja": "集成訓練",
+      "zh": "集成实训",
+      "en": "AIC Fieldwork"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-set-lynx-088",
+    "category": "set",
+    "subcategory": null,
+    "names": {
+      "ko": "생체 보조",
+      "ja": "生物補助",
+      "zh": "生物辅助",
+      "en": "LYNX"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-set-swordmancer-089",
+    "category": "set",
+    "subcategory": null,
+    "names": {
+      "ko": "검술사",
+      "ja": "宏山点剣",
+      "zh": "点剑",
+      "en": "Swordmancer"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-set-thertech-090",
+    "category": "set",
+    "subcategory": null,
+    "names": {
+      "ko": "경량 초자연",
+      "ja": "軽量超域",
+      "zh": "轻超域",
+      "en": "Æthertech"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-set-pulser-labs-091",
+    "category": "set",
+    "subcategory": null,
+    "names": {
+      "ko": "펄스식",
+      "ja": "パルス式",
+      "zh": "脉冲式",
+      "en": "Pulser Labs"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-set-deep-rampart-092",
+    "category": "set",
+    "subcategory": null,
+    "names": {
+      "ko": "관문",
+      "ja": "天険",
+      "zh": "险关",
+      "en": "Deep Rampart"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-set-eternal-xiranite-093",
+    "category": "set",
+    "subcategory": null,
+    "names": {
+      "ko": "식양의 숨결",
+      "ja": "流転",
+      "zh": "长息",
+      "en": "Eternal Xiranite"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-set-roving-msgr-094",
+    "category": "set",
+    "subcategory": null,
+    "names": {
+      "ko": "순행 전달자",
+      "ja": "遍歴トランスポーター",
+      "zh": "巡行信使",
+      "en": "Roving MSGR"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-set-aburrey-s-legacy-095",
+    "category": "set",
+    "subcategory": null,
+    "names": {
+      "ko": "아부레이의 메아리",
+      "ja": "アブリー遺声",
+      "zh": "阿伯莉遗声",
+      "en": "Aburrey's Legacy"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-set-armored-msgr-096",
+    "category": "set",
+    "subcategory": null,
+    "names": {
+      "ko": "중장갑 전달자",
+      "ja": "重装トランスポーター",
+      "zh": "重装信使",
+      "en": "Armored MSGR"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-set-catastrophe-097",
+    "category": "set",
+    "subcategory": null,
+    "names": {
+      "ko": "재앙 방호",
+      "ja": "天災防護",
+      "zh": "天灾防护",
+      "en": "Catastrophe"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-set-mordvolt-resistant-098",
+    "category": "set",
+    "subcategory": null,
+    "names": {
+      "ko": "침식 방호",
+      "ja": "蝕電防護",
+      "zh": "蚀电防护",
+      "en": "Mordvolt Resistant"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-set-mordvolt-insulation-099",
+    "category": "set",
+    "subcategory": null,
+    "names": {
+      "ko": "침식 차단",
+      "ja": "蝕電遮断",
+      "zh": "蚀电屏蔽",
+      "en": "Mordvolt Insulation"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-set-aic-heavy-100",
+    "category": "set",
+    "subcategory": null,
+    "names": {
+      "ko": "통합 중량형 모델",
+      "ja": "集成重装",
+      "zh": "集成重型",
+      "en": "AIC Heavy"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-set-aic-light-101",
+    "category": "set",
+    "subcategory": null,
+    "names": {
+      "ko": "통합 경량형 모델",
+      "ja": "集成軽量",
+      "zh": "集成轻型",
+      "en": "AIC Light"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-eternal-xiranite-light-armor-102",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "식양의 숨결 경량 방어구",
+      "ja": "流転軽防具",
+      "zh": "长息轻护甲",
+      "en": "Eternal Xiranite Light Armor"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-eternal-xiranite-mod-armor-103",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "식양의 숨결 개조 방어구",
+      "ja": "流転改造防具",
+      "zh": "长息改装护甲",
+      "en": "Eternal Xiranite MOD Armor"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-eternal-xiranite-armor-104",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "식양의 숨결 경장갑",
+      "ja": "流転マント",
+      "zh": "长息装甲",
+      "en": "Eternal Xiranite Armor"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-eternal-xiranite-light-armor-t1-105",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "식양의 숨결 경량 방어구 · I",
+      "ja": "流転軽防具Ⅰ",
+      "zh": "长息轻护甲·壹型",
+      "en": "Eternal Xiranite Light Armor T1"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-eternal-xiranite-overalls-106",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "식양의 숨결 방호복",
+      "ja": "流転防護服",
+      "zh": "长息防护服",
+      "en": "Eternal Xiranite Overalls"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-eternal-xiranite-wraps-107",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "식양의 숨결 보호대",
+      "ja": "流転ハンドガード",
+      "zh": "长息裹手",
+      "en": "Eternal Xiranite Wraps"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-eternal-xiranite-gloves-t1-108",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "식양의 숨결 보호 장갑 · I",
+      "ja": "流転ガントレットⅠ",
+      "zh": "长息护手·壹型",
+      "en": "Eternal Xiranite Gloves T1"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-eternal-xiranite-gloves-109",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "식양의 숨결 보호 장갑",
+      "ja": "流転ガントレット",
+      "zh": "长息护手",
+      "en": "Eternal Xiranite Gloves"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-eternal-xiranite-hands-110",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "식양의 숨결 장갑",
+      "ja": "流転グローブ",
+      "zh": "长息手套",
+      "en": "Eternal Xiranite Hands"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-eternal-xiranite-channeling-gloves-111",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "식양의 숨결 전도 보호 장갑",
+      "ja": "流転伝導プロテクター",
+      "zh": "长息导能护手",
+      "en": "Eternal Xiranite Channeling Gloves"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-eternal-xiranite-hvy-gauntlets-112",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "식양의 숨결 중형 금속 장갑",
+      "ja": "流転ヘビーガントレット",
+      "zh": "长息重手甲",
+      "en": "Eternal Xiranite HVY Gauntlets"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-eternal-xiranite-bracing-slab-113",
+    "category": "equipment",
+    "subcategory": "부품",
+    "names": {
+      "ko": "식양의 숨결 강화판",
+      "ja": "流転補強板",
+      "zh": "长息加固板",
+      "en": "Eternal Xiranite Bracing Slab"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-eternal-xiranite-power-core-114",
+    "category": "equipment",
+    "subcategory": "부품",
+    "names": {
+      "ko": "식양의 숨결 충전 코어",
+      "ja": "流転蓄電装置",
+      "zh": "长息蓄电核",
+      "en": "Eternal Xiranite Power Core"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-eternal-xiranite-power-core-t1-115",
+    "category": "equipment",
+    "subcategory": "부품",
+    "names": {
+      "ko": "식양의 숨결 충전 코어 · I",
+      "ja": "流転蓄電装置Ⅰ",
+      "zh": "长息蓄电核·壹型",
+      "en": "Eternal Xiranite Power Core T1"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-eternal-xiranite-auxiliary-arm-116",
+    "category": "equipment",
+    "subcategory": "부품",
+    "names": {
+      "ko": "식양의 숨결 보조 어깨",
+      "ja": "流転ロボットアーム",
+      "zh": "长息辅助臂",
+      "en": "Eternal Xiranite Auxiliary Arm"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-eternal-xiranite-bracing-slab-t1-117",
+    "category": "equipment",
+    "subcategory": "부품",
+    "names": {
+      "ko": "식양의 숨결 강화판 · I",
+      "ja": "流転補強板Ⅰ",
+      "zh": "长息加固板·壹型",
+      "en": "Eternal Xiranite Bracing Slab T1"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-eternal-xiranite-heavy-slab-118",
+    "category": "equipment",
+    "subcategory": "부품",
+    "names": {
+      "ko": "식양의 숨결 중보호판",
+      "ja": "流転重量プレート",
+      "zh": "长息重护板",
+      "en": "Eternal Xiranite Heavy Slab"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-eternal-xiranite-rangefinder-119",
+    "category": "equipment",
+    "subcategory": "부품",
+    "names": {
+      "ko": "식양의 숨결 거리 측정기",
+      "ja": "流転レンジファインダー",
+      "zh": "长息测距仪",
+      "en": "Eternal Xiranite Rangefinder"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-xiranflow-light-armor-120",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "식양의 흐름 경갑",
+      "ja": "壌流軽防具",
+      "zh": "壤流轻甲",
+      "en": "Xiranflow Light Armor"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-xiranflow-gloves-121",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "식양의 흐름 보호 장갑",
+      "ja": "壌流プロテクター",
+      "zh": "壤流护手",
+      "en": "Xiranflow Gloves"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-xiranflow-baton-122",
+    "category": "equipment",
+    "subcategory": "부품",
+    "names": {
+      "ko": "식양의 흐름 단봉",
+      "ja": "壌流棍棒",
+      "zh": "壤流短棍",
+      "en": "Xiranflow Baton"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-type-50-yinglung-heavy-armor-t2-123",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "응룡 50식 중갑 · II",
+      "ja": "50式応龍重防具Ⅱ",
+      "zh": "50式应龙重甲·贰型",
+      "en": "Type 50 Yinglung Heavy Armor T2"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-type-50-yinglung-heavy-armor-t1-124",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "응룡 50식 중갑 · I",
+      "ja": "50式応龍重防具Ⅰ",
+      "zh": "50式应龙重甲·壹型",
+      "en": "Type 50 Yinglung Heavy Armor T1"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-type-50-yinglung-heavy-armor-125",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "응룡 50식 중갑",
+      "ja": "50式応龍重防具",
+      "zh": "50式应龙重甲",
+      "en": "Type 50 Yinglung Heavy Armor"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-type-50-yinglung-light-armor-126",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "응룡 50식 경갑",
+      "ja": "50式応龍軽防具",
+      "zh": "50式应龙轻甲",
+      "en": "Type 50 Yinglung Light Armor"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-type-50-yinglung-soft-armor-127",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "응룡 50식 연갑",
+      "ja": "50式応龍ソフトアーマー",
+      "zh": "50式应龙软甲",
+      "en": "Type 50 Yinglung Soft Armor"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-type-50-yinglung-gloves-t1-128",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "응룡 50식 보호 장갑 · I",
+      "ja": "50式応龍プロテクターⅠ",
+      "zh": "50式应龙护手·壹型",
+      "en": "Type 50 Yinglung Gloves T1"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-type-50-yinglung-hands-ppe-129",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "응룡 50식 장갑",
+      "ja": "50式応龍グローブ",
+      "zh": "50式应龙手套",
+      "en": "Type 50 Yinglung Hands PPE"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-type-50-yinglung-gloves-130",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "응룡 50식 보호 장갑",
+      "ja": "50式応龍プロテクター",
+      "zh": "50式应龙护手",
+      "en": "Type 50 Yinglung Gloves"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-type-50-yinglung-beacon-131",
+    "category": "equipment",
+    "subcategory": "부품",
+    "names": {
+      "ko": "응룡 50식 신호기",
+      "ja": "50式応龍ビーコン",
+      "zh": "50式应龙信标",
+      "en": "Type 50 Yinglung Beacon"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-type-50-yinglung-knife-132",
+    "category": "equipment",
+    "subcategory": "부품",
+    "names": {
+      "ko": "응룡 50식 단검",
+      "ja": "50式応龍短剣",
+      "zh": "50式应龙短刃",
+      "en": "Type 50 Yinglung Knife"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-type-50-yinglung-radar-133",
+    "category": "equipment",
+    "subcategory": "부품",
+    "names": {
+      "ko": "응룡 50식 탐지기",
+      "ja": "50式応龍レーダー",
+      "zh": "50式应龙雷达",
+      "en": "Type 50 Yinglung Radar"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-type-50-yinglung-radar-t1-134",
+    "category": "equipment",
+    "subcategory": "부품",
+    "names": {
+      "ko": "응룡 50식 탐지기 · I",
+      "ja": "50式応龍レーダーⅠ",
+      "zh": "50式应龙雷达·壹型",
+      "en": "Type 50 Yinglung Radar T1"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-type-50-yinglung-radar-t2-135",
+    "category": "equipment",
+    "subcategory": "부품",
+    "names": {
+      "ko": "응룡 50식 탐지기 · II",
+      "ja": "50式応龍レーダーⅡ",
+      "zh": "50式应龙雷达·贰型",
+      "en": "Type 50 Yinglung Radar T2"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-equipment-type-50-yinglung-knife-t1-136",
+    "category": "equipment",
+    "subcategory": "부품",
+    "names": {
+      "ko": "응룡 50식 단검 · I",
+      "ja": "50式応龍短剣Ⅰ",
+      "zh": "50式应龙短刃·壹型",
+      "en": "Type 50 Yinglung Knife T1"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-content-echoes-of-war-137",
+    "category": "content",
+    "subcategory": null,
+    "names": {
+      "ko": "전쟁의 메아리",
+      "ja": "戦争残響",
+      "zh": "战争回响",
+      "en": "Echoes of War"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-content-contingency-contract-138",
+    "category": "content",
+    "subcategory": null,
+    "names": {
+      "ko": "위기 협약",
+      "ja": "危機契約",
+      "zh": "危机合约",
+      "en": "Contingency Contract"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-content-contingency-contract-indigo-experimental-operation-139",
+    "category": "content",
+    "subcategory": null,
+    "names": {
+      "ko": "위기 협약 · 잿빛 실험 작전",
+      "ja": "危機契約 青藍試験作戦",
+      "zh": "危机合约 浸蓝测试作战",
+      "en": "Contingency Contract: Indigo Experimental Operation"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-content-umbral-monument-140",
+    "category": "content",
+    "subcategory": null,
+    "names": {
+      "ko": "그림자 이정표",
+      "ja": "映像の記念碑",
+      "zh": "影拓丰碑",
+      "en": "Umbral Monument"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-content-murmurs-of-the-deep-forest-141",
+    "category": "content",
+    "subcategory": null,
+    "names": {
+      "ko": "깊은 숲의 잠꼬대",
+      "ja": "深き森の囁き",
+      "zh": "深林呓语",
+      "en": "Murmurs of the Deep Forest"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-content-delver-of-the-cryptic-142",
+    "category": "content",
+    "subcategory": null,
+    "names": {
+      "ko": "숨겨진 구역의 여행자",
+      "ja": "密境の探索者",
+      "zh": "密境行者",
+      "en": "Delver of the Cryptic"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-content-contingency-readiness-143",
+    "category": "content",
+    "subcategory": null,
+    "names": {
+      "ko": "위기 대응 준비",
+      "ja": "危機準備",
+      "zh": "危机筹备",
+      "en": "Contingency Readiness"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-content-sanity-supply-144",
+    "category": "content",
+    "subcategory": null,
+    "names": {
+      "ko": "이성 보급",
+      "ja": "理性補給",
+      "zh": "理智补给",
+      "en": "Sanity Supply"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-content-arena-of-games-145",
+    "category": "content",
+    "subcategory": null,
+    "names": {
+      "ko": "다채로운 연무",
+      "ja": "百趣演武",
+      "zh": "百趣演武",
+      "en": "Arena of Games"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "legacy-content-carly-s-verdant-anthology-146",
+    "category": "content",
+    "subcategory": null,
+    "names": {
+      "ko": "칼리의 꽃과 풀 동화",
+      "ja": "カーリーの花いろ絵本",
+      "zh": "卡莉的芳菲童话",
+      "en": "Carly's Verdant Anthology"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": false
+    },
+    "glossary": false,
+    "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "subcategory": null,
+    "aliases": {
+      "ko": [
+        "적동광석"
+      ],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": "assets/materials/item_copper_ore.webp",
+    "imageSource": "Warfarin Wiki (fan database)",
+    "official": false,
+    "glossary": true,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "id": "cuprium-ore",
+    "category": "resource",
+    "names": {
+      "ko": "적동 광석",
+      "ja": "赤銅鉱石",
+      "zh": "赤铜矿",
+      "en": "Cuprium Ore"
+    },
+    "sources": [
+      "warfarin-ko",
+      "talos-wiki"
+    ],
+    "verified": {
+      "ko": "database",
+      "ja": "unverified",
+      "zh": "database",
+      "en": "database"
+    },
+    "notes": "자연 자원. 검색어 적동광석을 별칭으로 지원합니다."
+  },
+  {
+    "subcategory": null,
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": [
+        "Cuprium Parts"
+      ]
+    },
+    "image": null,
+    "imageSource": "Warfarin Wiki (fan database)",
+    "official": false,
+    "glossary": true,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "id": "cuprium-part",
+    "category": "material",
+    "names": {
+      "ko": "적동 부품",
+      "ja": "赤銅部品",
+      "zh": "赤铜零件",
+      "en": "Cuprium Part"
+    },
+    "sources": [
+      "warfarin-ko",
+      "talos-wiki"
+    ],
+    "verified": {
+      "ko": "database",
+      "ja": "database",
+      "zh": "database",
+      "en": "database"
+    },
+    "notes": "적동 조각을 가공해 만드는 기본 부품."
+  },
+  {
+    "subcategory": null,
+    "aliases": {
+      "ko": [
+        "적동"
+      ],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": "assets/materials/item_copper_nugget.webp",
+    "imageSource": "Warfarin Wiki (fan database)",
+    "official": false,
+    "glossary": true,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "id": "cuprium-ingot",
+    "category": "material",
+    "names": {
+      "ko": "적동 조각",
+      "ja": "赤銅塊",
+      "zh": "赤铜块",
+      "en": "Cuprium"
+    },
+    "sources": [
+      "warfarin-ko",
+      "talos-wiki"
+    ],
+    "verified": {
+      "ko": "database",
+      "ja": "database",
+      "zh": "database",
+      "en": "database"
+    },
+    "notes": "적동 광석을 정련해 얻는 금속 덩어리."
+  },
+  {
+    "subcategory": null,
+    "aliases": {
+      "ko": [
+        "오리지늄 크러스트",
+        "오리지늄크러스트"
+      ],
+      "ja": [
+        "オリゴクラスト"
+      ],
+      "zh": [],
+      "en": [
+        "Originium Crust"
+      ]
+    },
+    "image": "assets/materials/item_crystal_shell.webp",
+    "imageSource": "Warfarin Wiki (fan database)",
+    "official": false,
+    "glossary": true,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "id": "origocrust",
+    "category": "material",
+    "names": {
+      "ko": "오리고 크러스트",
+      "ja": "結晶外殻",
+      "zh": "晶体外壳",
+      "en": "Origocrust"
+    },
+    "sources": [
+      "talos-wiki",
+      "warfarin-ko"
+    ],
+    "verified": {
+      "ko": "database",
+      "ja": "database",
+      "zh": "database",
+      "en": "database"
+    },
+    "notes": "오리지늄 크러스트와 일본어 표기 オリゴクラスト를 검색 별칭으로 지원합니다."
+  },
+  {
+    "subcategory": null,
+    "aliases": {
+      "ko": [
+        "분배기"
+      ],
+      "ja": [],
+      "zh": [],
+      "en": [
+        "Belt Splitter"
+      ]
+    },
+    "image": null,
+    "imageSource": "Warfarin Wiki (fan database)",
+    "official": false,
+    "glossary": true,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "id": "splitter",
+    "category": "facility",
+    "names": {
+      "ko": "분류기",
+      "ja": "分流器",
+      "zh": "分流器",
+      "en": "Splitter"
+    },
+    "sources": [
+      "warfarin-ko",
+      "talos-wiki",
+      "game8-jp"
+    ],
+    "verified": {
+      "ko": "database",
+      "ja": "unverified",
+      "zh": "database",
+      "en": "database"
+    },
+    "notes": "컨베이어 벨트의 흐름을 여러 갈래로 나누는 물류 설비."
+  },
+  {
+    "subcategory": null,
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": [
+        "Belt Merger"
+      ]
+    },
+    "image": null,
+    "imageSource": "Warfarin Wiki (fan database)",
+    "official": false,
+    "glossary": true,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "id": "merger",
+    "category": "facility",
+    "names": {
+      "ko": "합류기",
+      "ja": "合流器",
+      "zh": "汇流器",
+      "en": "Merger"
+    },
+    "sources": [
+      "warfarin-ko",
+      "talos-wiki",
+      "appmedia-jp"
+    ],
+    "verified": {
+      "ko": "database",
+      "ja": "database",
+      "zh": "unverified",
+      "en": "database"
+    },
+    "notes": "여러 컨베이어 흐름을 한 라인으로 합치는 물류 설비."
+  },
+  {
+    "subcategory": null,
+    "aliases": {
+      "ko": [
+        "배관"
+      ],
+      "ja": [],
+      "zh": [],
+      "en": [
+        "Pipeline"
+      ]
+    },
+    "image": null,
+    "imageSource": "Warfarin Wiki (fan database)",
+    "official": false,
+    "glossary": true,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "id": "pipe",
+    "category": "facility",
+    "names": {
+      "ko": "파이프",
+      "ja": "パイプ",
+      "zh": "管道",
+      "en": "Pipe"
+    },
+    "sources": [
+      "talos-wiki"
+    ],
+    "verified": {
+      "ko": "database",
+      "ja": "database",
+      "zh": "database",
+      "en": "database"
+    },
+    "notes": "액체·기체 물류용 설비."
+  },
+  {
+    "subcategory": null,
+    "aliases": {
+      "ko": [
+        "합성기"
+      ],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": "assets/industry/item_port_winder_1.webp",
+    "imageSource": "Warfarin Wiki (fan database)",
+    "official": false,
+    "glossary": true,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "id": "gearing-unit",
+    "category": "facility",
+    "names": {
+      "ko": "장비 부품 합성기",
+      "ja": "装備部品合成機",
+      "zh": "装备部件合成机",
+      "en": "Gearing Unit"
+    },
+    "sources": [
+      "warfarin-ko",
+      "talos-wiki"
+    ],
+    "verified": {
+      "ko": "database",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "database"
+    },
+    "notes": "검색 편의를 위해 합성기를 별칭으로 지원합니다."
+  },
+  {
+    "subcategory": null,
+    "aliases": {
+      "ko": [
+        "오염수 처리기",
+        "오염수처리기"
+      ],
+      "ja": [],
+      "zh": [],
+      "en": [
+        "Sewage treatment"
+      ]
+    },
+    "image": null,
+    "imageSource": "Warfarin Wiki (fan database)",
+    "official": false,
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "id": "water-treatment-node",
+    "category": "facility",
+    "names": {
+      "ko": "정수 노드",
+      "ja": "",
+      "zh": "",
+      "en": ""
+    },
+    "sources": [
+      "warfarin-ko",
+      "talos-wiki"
+    ],
+    "verified": {
+      "ko": "database",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "unverified"
+    },
+    "notes": "스토리 구역의 오염수 정화 설비. 다른 언어의 정식 표기는 확인되지 않아 비워 둡니다."
+  },
+  {
+    "subcategory": null,
+    "aliases": {
+      "ko": [
+        "박격포"
+      ],
+      "ja": [],
+      "zh": [],
+      "en": [
+        "Heavy Mortar"
+      ]
+    },
+    "image": "assets/industry/item_port_battle_rocket_1.webp",
+    "imageSource": "Warfarin Wiki (fan database)",
+    "official": false,
+    "glossary": true,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "id": "heavy-mortar",
+    "category": "facility",
+    "names": {
+      "ko": "중추 박격포",
+      "ja": "",
+      "zh": "",
+      "en": "Sledgehammer Mortar"
+    },
+    "sources": [
+      "warfarin-ko",
+      "talos-wiki"
+    ],
+    "verified": {
+      "ko": "database",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "database"
+    },
+    "notes": "박격포를 검색 별칭으로 지원합니다."
+  },
+  {
+    "subcategory": null,
+    "aliases": {
+      "ko": [
+        "탈로사이트 교환소"
+      ],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": "Warfarin Wiki (fan database)",
+    "official": false,
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "id": "talosite",
+    "category": "currency",
+    "names": {
+      "ko": "탈로사이트",
+      "ja": "",
+      "zh": "",
+      "en": ""
+    },
+    "sources": [
+      "legacy-glossary"
+    ],
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "unverified"
+    },
+    "notes": "요청 용어를 등록했습니다. 확인되지 않은 언어별 명칭은 비워 둡니다."
+  },
+  {
+    "id": "hetonite-part",
+    "category": "material",
+    "names": {
+      "ko": "혁동 부품",
+      "ja": "緋銅部品",
+      "zh": "赫铜零件",
+      "en": "Hetonite Part"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": "Endfield Talos Wiki (CC BY-SA 4.0)",
+    "sources": [
+      "talos-wiki",
+      "warfarin-ko"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "database",
+      "ja": "database",
+      "zh": "database",
+      "en": "database"
+    },
+    "glossary": true,
+    "notes": "적동 부품과는 다른 혁동 계열 재료.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "pipe-splitter",
+    "category": "facility",
+    "names": {
+      "ko": "파이프 분류기",
+      "ja": "パイプ分流器",
+      "zh": "管道分流器",
+      "en": "Pipe Splitter"
+    },
+    "aliases": {
+      "ko": [
+        "파이프 분배기",
+        "분배기"
+      ],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": "assets/industry/Pipe_Splitter_icon.webp",
+    "imageSource": "Endfield Talos Wiki (CC BY-SA 4.0)",
+    "sources": [
+      "talos-wiki",
+      "game8-jp"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "database",
+      "ja": "database",
+      "zh": "database",
+      "en": "database"
+    },
+    "glossary": true,
+    "notes": "액체 파이프 흐름을 최대 세 갈래로 나누는 설비.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "pipe-merger",
+    "category": "facility",
+    "names": {
+      "ko": "파이프 합류기",
+      "ja": "パイプ合流器",
+      "zh": "管道合流器",
+      "en": "Pipe Merger"
+    },
+    "aliases": {
+      "ko": [
+        "합류기"
+      ],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "talos-wiki",
+      "appmedia-jp"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "database",
+      "ja": "database",
+      "zh": "unverified",
+      "en": "database"
+    },
+    "glossary": true,
+    "notes": "여러 파이프 흐름을 한 파이프로 합치는 설비.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "contingency-contract",
+    "category": "content",
+    "names": {
+      "ko": "위기협약",
+      "ja": "危機契約",
+      "zh": "危机合约",
+      "en": "Contingency Contract"
+    },
+    "aliases": {
+      "ko": [
+        "위기 협약",
+        "컨틴전시 컨트랙트"
+      ],
+      "ja": [
+        "危機契約 再燃試験作戦"
+      ],
+      "zh": [
+        "危机合约 重燃测试作战"
+      ],
+      "en": [
+        "CC",
+        "Contingency Contract: Re-Ignition Experimental Operation"
+      ]
+    },
+    "image": null,
+    "imageSource": null,
+    "sources": [
+      "official-en",
+      "official-ja",
+      "official-zh",
+      "legacy-glossary"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "community",
+      "ja": "official",
+      "zh": "official",
+      "en": "official"
+    },
+    "glossary": true,
+    "notes": "고난도 도전 콘텐츠. 시즌별 이벤트 명칭은 별칭으로 검색할 수 있습니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  }
+]

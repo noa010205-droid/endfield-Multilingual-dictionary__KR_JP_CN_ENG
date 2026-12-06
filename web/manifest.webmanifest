@@ -1,0 +1,14 @@
+{
+  "name": "엔드필드 용어사전",
+  "short_name": "엔드필드 사전",
+  "description": "명일방주: 엔드필드 4개 국어 통합 용어사전",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#101010",
+  "icons": [
+    { "src": "./assets/logo/app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

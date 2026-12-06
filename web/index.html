@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="명일방주: 엔드필드의 한국어·일본어·중국어·영어 용어를 이미지와 함께 비교하고 게임 용어를 반영해 문장을 번역하세요.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="엔드필드 용어사전 · Endfield Dictionary">
+  <meta property="og:description" content="한국어 · 日本語 · 简体中文 · English — 게임 용어사전과 브라우저 내장 문장 번역기">
+  <meta property="og:image" content="./assets/logo/app-icon.svg">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="./assets/logo/app-icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <title>엔드필드 용어사전</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/overrides.css">
+  <script type="module" src="./js/app.js"></script>
+</head>
+<body>
+<a href="#main" class="skip" data-t="skip">본문으로 이동</a>
+<header class="mast">
+  <div class="shell mast-inner">
+    <div class="identity"><div class="brand-mark" aria-hidden="true">E</div><div><span class="brand">ARKNIGHTS: ENDFIELD</span><h1 data-t="title">엔드필드 용어사전</h1></div></div>
+    <div class="top-tools"><div id="languages" class="languages" role="group" aria-label="언어"></div><button id="theme" class="theme" type="button" aria-label="다크 모드">☾</button></div>
+  </div>
+</header>
+<nav class="nav-wrap"><div class="shell nav" id="tabs" aria-label="메뉴"></div></nav>
+<main id="main" class="shell" tabindex="-1">
+  <p id="notice" class="notice" role="status" hidden></p>
+  <section id="dictionary" aria-label="용어사전">
+    <form id="search-form" role="search" autocomplete="off"><span class="search-icon" aria-hidden="true"></span><input id="q" type="search" aria-label="용어 검색" placeholder="이름, 약칭 또는 키워드를 입력하세요"><button id="clear-query" type="button" class="input-clear" aria-label="검색어 지우기" hidden>×</button><button type="submit" class="search-submit" data-t="search">검색</button></form>
+    <section id="recent" class="recent" hidden><h2 data-t="recent">최근 검색</h2><div id="history-list" class="chips"></div><button id="clear-history" class="text-btn" type="button" data-t="clearAll">전체 삭제</button></section>
+    <div class="directory">
+      <aside class="catalog"><h2 class="rail-title" data-t="categories">카테고리</h2><div id="filters"></div></aside>
+      <div class="entries">
+        <label class="mobile-filter"><span data-t="categories">카테고리</span><select id="cat"></select></label>
+        <details id="pinned" class="pinned" hidden><summary><span data-t="pins">고정한 용어</span> <span id="pin-count"></span></summary><div id="pin-list"></div></details>
+        <div class="list-head"><h2 id="section-title">전체 용어</h2><span id="result-count" role="status"></span></div>
+        <div id="column-head" class="entry-grid col-head" aria-hidden="true"></div>
+        <section id="results" aria-label="검색 결과"></section>
+        <div id="pager" class="pager"></div>
+      </div>
+    </div>
+  </section>
+  <section id="translate" class="panel" hidden></section>
+  <section id="settings" class="panel" hidden></section>
+  <noscript>이 웹사이트는 검색과 번역을 위해 JavaScript가 필요합니다. / JavaScript is required to search this dictionary.</noscript>
+</main>
+<footer class="shell" id="footer"></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<dialog id="entry-detail"><div id="detail-content"></div><form method="dialog"><button class="action" data-t="close">닫기</button></form></dialog>
+</body></html>
