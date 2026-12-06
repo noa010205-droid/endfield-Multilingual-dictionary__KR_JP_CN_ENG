@@ -69,3 +69,9 @@
 - 이미지 관련 사전 메타데이터: 0개. 남은 빈 현지화 이름: 380개(기존 미검증·영어 전용 시설 포함).
 - HTTP 스모크 테스트: SKIP — 이 실행 샌드박스가 loopback 요청을 차단했습니다. npm 명령도 설치되어 있지 않아 직접 node 검증 명령으로 대체했습니다.
 - GitHub Pages ZIP: 재생성 및 내부 검증 PASS (29개 파일, dictionary 302개 항목).
+
+## GitHub Actions 시설 카탈로그 오류 수정 (2026-12-07)
+
+- Actions의 빌드 순서에서 scripts/add-wiki-catalog.mjs가 누락되어 alidate-data.mjs가 시설 항목 8개만 있는 161개 중간 데이터를 검사하던 문제를 확인했습니다.
+- .github/workflows/pages.yml에 카탈로그 생성 단계를 추가해 prepare-data → add-industry → add-wiki-catalog → validate 순서로 실행하도록 수정했습니다.
+- 동일한 순서로 로컬에서 재현 검증: PASS, 데이터 302개, 시설 출처 확인 항목 136개, validator 오류 0건.

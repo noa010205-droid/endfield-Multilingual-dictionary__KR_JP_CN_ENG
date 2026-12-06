@@ -29,6 +29,7 @@ jobs:
           node-version: 22
       - run: node scripts/prepare-data.mjs
       - run: node scripts/add-industry.mjs
+      - run: node scripts/add-wiki-catalog.mjs
       - run: node scripts/validate-data.mjs
       - run: for file in web/js/*.js; do node --check "$file"; done
       - uses: actions/configure-pages@v5
