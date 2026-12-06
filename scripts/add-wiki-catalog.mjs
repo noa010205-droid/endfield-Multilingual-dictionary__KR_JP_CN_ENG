@@ -50,6 +50,15 @@ for (const name of facilities) {
 }
 
 const itemPages = [
+  { id: 'wiki-item-originium-powder', category: 'material', subcategory: 'AIC Products', names: { ko: '오리지늄 가루', ja: '源石粉末', zh: '源石粉末', en: 'Originium Powder' }, url: 'https://endfield.wiki.gg/wiki/Originium_Powder' },
+  { id: 'wiki-item-ferrium-part', category: 'material', subcategory: 'AIC Products', names: { ko: '페리움 부품', ja: '鉄製部品', zh: '铁制零件', en: 'Ferrium Part' }, url: 'https://endfield.wiki.gg/wiki/Ferrium_Part' },
+  { id: 'wiki-item-amethyst-ore', category: 'resource', subcategory: 'Naturals', names: { ko: '자수정 광석', ja: '紫晶鉱物', zh: '紫晶矿', en: 'Amethyst Ore' }, url: 'https://endfield.wiki.gg/wiki/Amethyst' },
+  { id: 'wiki-item-amethyst-fiber', category: 'material', subcategory: 'AIC Products', names: { ko: '자수정 섬유', ja: '紫晶繊維', zh: '紫晶纤维', en: 'Amethyst Fiber' }, url: 'https://endfield.wiki.gg/wiki/Amethyst_Fiber' },
+  { id: 'wiki-item-citrome', category: 'resource', subcategory: 'Naturals', names: { ko: '시트론', ja: 'シトローム', zh: '柑实', en: 'Citrome' }, url: 'https://endfield.wiki.gg/wiki/Citrome' },
+  { id: 'wiki-item-citrome-seed', category: 'resource', subcategory: 'Naturals', names: { ko: '시트론 씨앗', ja: 'シトロームの種', zh: '柑实种子', en: 'Citrome Seed' }, url: 'https://endfield.wiki.gg/wiki/Citrome_Seed' },
+  { id: 'wiki-item-citrome-powder', category: 'material', subcategory: 'Usables', names: { ko: '시트론 가루', ja: 'シトローム粉末', zh: '柑实粉末', en: 'Citrome Powder' }, url: 'https://endfield.wiki.gg/wiki/Citrome_Powder' },
+  { id: 'wiki-item-ground-citrome-powder', category: 'material', subcategory: 'AIC Products', names: { ko: '고운 시트론 가루', ja: 'シトローム細粉', zh: '细磨柑实粉末', en: 'Ground Citrome Powder' }, url: 'https://endfield.wiki.gg/wiki/Ground_Citrome_Powder' },
+  { id: 'wiki-item-umbraline', category: 'resource', subcategory: 'Naturals', names: { ko: '다크 시트론', ja: '黒銀シトローム', zh: '黯银柑实', en: 'Umbraline' }, url: 'https://endfield.wiki.gg/wiki/Umbraline' },
   { id: 'wiki-item-siegeknuckles-gauntlets', category: 'material', subcategory: 'Gatherables', names: { ko: '파괴자의 권갑', ja: '攻城者のガントレット', zh: '破城者拳甲', en: 'Siegeknuckles Gauntlets' }, url: 'https://endfield.wiki.gg/wiki/Siegeknuckles_Gauntlets' },
   { id: 'wiki-item-t-cuprium', category: 'material', subcategory: 'AIC Products', names: { ko: '회형 적동', ja: '赤銅・晦', zh: '晦状赤铜', en: 'T-Cuprium' }, url: 'https://endfield.wiki.gg/wiki/T-Cuprium' },
   { id: 'wiki-item-t-cuprium-part', category: 'material', subcategory: 'AIC Products', names: { ko: '회형 적동 부품', ja: '赤銅部品・晦', zh: '晦状赤铜零件', en: 'T-Cuprium Part' }, url: 'https://endfield.wiki.gg/wiki/T-Cuprium_Part' },

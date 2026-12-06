@@ -8974,6 +8974,285 @@
     "updated": "2026-12-07"
   },
   {
+    "id": "wiki-item-originium-powder",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "오리지늄 가루",
+      "ja": "源石粉末",
+      "zh": "源石粉末",
+      "en": "Originium Powder"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-item-pages"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Originium_Powder",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-ferrium-part",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "페리움 부품",
+      "ja": "鉄製部品",
+      "zh": "铁制零件",
+      "en": "Ferrium Part"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-item-pages"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Ferrium_Part",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-amethyst-ore",
+    "category": "resource",
+    "subcategory": "Naturals",
+    "names": {
+      "ko": "자수정 광석",
+      "ja": "紫晶鉱物",
+      "zh": "紫晶矿",
+      "en": "Amethyst Ore"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-item-pages"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Amethyst",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-amethyst-fiber",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "자수정 섬유",
+      "ja": "紫晶繊維",
+      "zh": "紫晶纤维",
+      "en": "Amethyst Fiber"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-item-pages"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Amethyst_Fiber",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-citrome",
+    "category": "resource",
+    "subcategory": "Naturals",
+    "names": {
+      "ko": "시트론",
+      "ja": "シトローム",
+      "zh": "柑实",
+      "en": "Citrome"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-item-pages"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Citrome",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-citrome-seed",
+    "category": "resource",
+    "subcategory": "Naturals",
+    "names": {
+      "ko": "시트론 씨앗",
+      "ja": "シトロームの種",
+      "zh": "柑实种子",
+      "en": "Citrome Seed"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-item-pages"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Citrome_Seed",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-citrome-powder",
+    "category": "material",
+    "subcategory": "Usables",
+    "names": {
+      "ko": "시트론 가루",
+      "ja": "シトローム粉末",
+      "zh": "柑实粉末",
+      "en": "Citrome Powder"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-item-pages"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Citrome_Powder",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-ground-citrome-powder",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "고운 시트론 가루",
+      "ja": "シトローム細粉",
+      "zh": "细磨柑实粉末",
+      "en": "Ground Citrome Powder"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-item-pages"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Ground_Citrome_Powder",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-umbraline",
+    "category": "resource",
+    "subcategory": "Naturals",
+    "names": {
+      "ko": "다크 시트론",
+      "ja": "黒銀シトローム",
+      "zh": "黯银柑实",
+      "en": "Umbraline"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-item-pages"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Umbraline",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
     "id": "wiki-item-siegeknuckles-gauntlets",
     "category": "material",
     "subcategory": "Gatherables",
