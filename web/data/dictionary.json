@@ -4893,34 +4893,36 @@
     "subcategory": null,
     "aliases": {
       "ko": [
-        "탈로사이트 교환소"
+        "탈로사이트 교환소",
+        "탈로사이트"
       ],
       "ja": [],
       "zh": [],
       "en": []
     },
     "official": false,
-    "glossary": false,
+    "glossary": true,
     "gameVersion": "1.7",
     "updated": "2026-12-07",
     "id": "talosite",
     "category": "currency",
     "names": {
-      "ko": "탈로사이트",
-      "ja": "",
-      "zh": "",
-      "en": ""
+      "ko": "유령수정",
+      "ja": "タロサイト",
+      "zh": "塔晶",
+      "en": "Talosite"
     },
     "sources": [
-      "legacy-glossary"
+      "legacy-glossary",
+      "talos-wiki-item-pages"
     ],
     "verified": {
-      "ko": "unverified",
-      "ja": "unverified",
-      "zh": "unverified",
-      "en": "unverified"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
-    "notes": "요청 용어를 등록했습니다. 확인되지 않은 언어별 명칭은 비워 둡니다."
+    "notes": "Talos Wiki Talosite 문서의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Talosite"
   },
   {
     "id": "hetonite-part",
@@ -5501,11 +5503,11 @@
   {
     "id": "wiki-facility-buckflower-plot",
     "category": "facility",
-    "subcategory": null,
+    "subcategory": "Planting",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "메밀꽃 논배미",
+      "ja": "蕎花畑",
+      "zh": "荞花田块",
       "en": "Buckflower Plot"
     },
     "aliases": {
@@ -5515,17 +5517,18 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-facilities"
+      "talos-wiki-facilities",
+      "talos-wiki-item-pages"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
-    "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Buckflower_Plot",
     "gameVersion": "1.7",
     "updated": "2026-12-07"
   },
@@ -8967,6 +8970,471 @@
     },
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-siegeknuckles-gauntlets",
+    "category": "material",
+    "subcategory": "Gatherables",
+    "names": {
+      "ko": "파괴자의 권갑",
+      "ja": "攻城者のガントレット",
+      "zh": "破城者拳甲",
+      "en": "Siegeknuckles Gauntlets"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-item-pages"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Siegeknuckles_Gauntlets",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-t-cuprium",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "회형 적동",
+      "ja": "赤銅・晦",
+      "zh": "晦状赤铜",
+      "en": "T-Cuprium"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-item-pages"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/T-Cuprium",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-t-cuprium-part",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "회형 적동 부품",
+      "ja": "赤銅部品・晦",
+      "zh": "晦状赤铜零件",
+      "en": "T-Cuprium Part"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-item-pages"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/T-Cuprium_Part",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-cuprium-solution",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "적동 용액",
+      "ja": "赤銅溶液",
+      "zh": "赤铜溶液",
+      "en": "Cuprium Solution"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-item-pages"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Cuprium_Solution",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-cuprium-bottle",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "적동 병",
+      "ja": "赤銅ボトル",
+      "zh": "赤铜瓶",
+      "en": "Cuprium Bottle"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-item-pages"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Cuprium_Bottle",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-xiranite-component",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "식양 장비 부품",
+      "ja": "息壌装備部品",
+      "zh": "息壤装备原件",
+      "en": "Xiranite Component"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-item-pages"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Xiranite_Component",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-buckflower",
+    "category": "resource",
+    "subcategory": "Naturals",
+    "names": {
+      "ko": "메밀꽃",
+      "ja": "蕎花",
+      "zh": "荞花",
+      "en": "Buckflower"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-item-pages"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Buckflower",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-buckflower-seed",
+    "category": "resource",
+    "subcategory": "Naturals",
+    "names": {
+      "ko": "메밀꽃 씨앗",
+      "ja": "蕎花の種",
+      "zh": "荞花种子",
+      "en": "Buckflower Seed"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-item-pages"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Buckflower_Seed",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-ferrium-ore",
+    "category": "resource",
+    "subcategory": "Naturals",
+    "names": {
+      "ko": "페리움 광석",
+      "ja": "青鉄鉱物",
+      "zh": "蓝铁矿",
+      "en": "Ferrium Ore"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-item-pages"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Ferrium_Ore",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-ferrium",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "페리움 조각",
+      "ja": "青鉄塊",
+      "zh": "蓝铁块",
+      "en": "Ferrium"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-item-pages"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Ferrium",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-carbon",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "카본 조각",
+      "ja": "炭塊",
+      "zh": "碳块",
+      "en": "Carbon"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-item-pages"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Carbon",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-carbon-powder",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "카본 가루",
+      "ja": "炭塊粉末",
+      "zh": "碳粉末",
+      "en": "Carbon Powder"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-item-pages"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Carbon_Powder",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-ferrium-powder",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "페리움 가루",
+      "ja": "青鉄粉末",
+      "zh": "蓝铁粉末",
+      "en": "Ferrium Powder"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-item-pages"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Ferrium_Powder",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-buckpill-s",
+    "category": "material",
+    "subcategory": "Usables",
+    "names": {
+      "ko": "메밀꽃 회복제(소)",
+      "ja": "火映蕎花錠剤Ⅰ",
+      "zh": "小瓶荞复锭剂",
+      "en": "Buckpill [S]"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-item-pages"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Buckpill_%28S%29",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-buckpill-l",
+    "category": "material",
+    "subcategory": "Usables",
+    "names": {
+      "ko": "메밀꽃 회복제(대)",
+      "ja": "火映蕎花錠剤Ⅱ",
+      "zh": "大瓶荞复锭剂",
+      "en": "Buckpill [L]"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-item-pages"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Buckpill_%28L%29",
     "gameVersion": "1.7",
     "updated": "2026-12-07"
   }

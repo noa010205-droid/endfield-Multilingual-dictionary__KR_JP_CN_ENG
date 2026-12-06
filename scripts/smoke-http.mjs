@@ -28,7 +28,7 @@ try {
   const data = await fetch(base + '/data/dictionary.json').then(x => x.json());
   const version = await fetch(base + '/data/version.json').then(x => x.json());
   if (version.count !== data.length) throw new Error(`version count ${version.count} != data ${data.length}`);
-  for (const id of ['hetonite-part','pipe-splitter','pipe-merger','contingency-contract','wiki-facility-zipline-tower']) if (!data.some(x => x.id === id)) throw new Error(`missing expected id ${id}`);
+  for (const id of ['hetonite-part','pipe-splitter','pipe-merger','contingency-contract','wiki-facility-zipline-tower','wiki-item-siegeknuckles-gauntlets','wiki-item-t-cuprium','wiki-item-t-cuprium-part','wiki-item-cuprium-solution','wiki-item-cuprium-bottle','wiki-item-xiranite-component','wiki-item-buckflower','wiki-item-buckflower-seed','wiki-item-ferrium-ore','wiki-item-ferrium','wiki-item-carbon','wiki-item-carbon-powder','wiki-item-ferrium-powder','wiki-item-buckpill-s','wiki-item-buckpill-l']) if (!data.some(x => x.id === id)) throw new Error(`missing expected id ${id}`);
   console.log(JSON.stringify({ status:'PASS', base, routes:results, entryCount:data.length }, null, 2));
 } catch (error) {
   if (error?.cause?.code === 'EACCES' || error?.cause?.code === 'EPERM') {

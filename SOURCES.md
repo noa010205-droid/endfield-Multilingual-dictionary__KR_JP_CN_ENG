@@ -31,3 +31,30 @@
 
 - [Talos Wiki — Category:Facilities](https://endfield.wiki.gg/wiki/Category:Facilities): 검색 결과에 표시된 시설 이름 136개를 수록했습니다. 페이지는 138개라고 표시하지만 나머지 2개 이름은 검색 응답에 노출되지 않아 추정하지 않았습니다.
 - [Talos Wiki — Item](https://endfield.wiki.gg/wiki/Item): 공사 중인 개요 문서이며 개별 아이템 전체 목록이 없습니다. 전체 아이템 데이터 출처로 사용하지 않았습니다.
+
+
+## 전체 아이템 다국어 데이터 조사
+
+- [EndFieldGameData 릴리스](https://github.com/3aKHP/EndFieldGameData/releases): ItemTable 및 CN/EN/JP/TC/KR 현지화 테이블을 포함한 클라이언트 데이터 미러. v0.2.0은 2026-06-22 추출본으로, 최신 게임 자료라고 단정하지 않습니다.
+- [Arenyze Endfield API 문서](https://docs.arenyze.com/endfield): 1,800개 이상 아이템을 제공하고 `en`, `zh-Hans`, `ja`, `ko` 언어 선택을 문서화합니다. API 데이터 요청에는 API 키가 필요하며 현재 작업환경에서 호출할 수 없습니다.
+- [Endfield DB 아이템 목록](https://endfielddb.com/items/): 현재 데이터 export 1,754개 아이템을 표시한다고 안내합니다. Talos Wiki 분류와 범위가 다를 수 있어 전체 항목의 대체 기준으로 간주하지 않습니다.
+
+## Talos Wiki에서 직접 확인한 개별 아이템
+
+다음 품목은 각 문서의 In Other Languages 표를 기준으로 KO/JA/ZH-Hans/EN을 기록했습니다.
+
+- [Siegeknuckles Gauntlets](https://endfield.wiki.gg/wiki/Siegeknuckles_Gauntlets)
+- [T-Cuprium](https://endfield.wiki.gg/wiki/T-Cuprium) 및 [T-Cuprium Part](https://endfield.wiki.gg/wiki/T-Cuprium_Part)
+- [Cuprium Solution](https://endfield.wiki.gg/wiki/Cuprium_Solution), [Cuprium Bottle](https://endfield.wiki.gg/wiki/Cuprium_Bottle)
+- [Xiranite Component](https://endfield.wiki.gg/wiki/Xiranite_Component), [Talosite](https://endfield.wiki.gg/wiki/Talosite)
+
+Talos Wiki Item 안내 페이지는 Under Construction 상태이며 항목별 다국어 표 전체를 제공하지 않습니다. 따라서 위키의 Category:Items가 안내하는 전체 아이템 수를 이 목록의 수집 완료로 간주하지 않습니다.
+
+## 첨부 Item 디렉터리에서 추가로 대조한 개별 문서
+
+- [Buckflower](https://endfield.wiki.gg/wiki/Buckflower), [Buckflower Seed](https://endfield.wiki.gg/wiki/Buckflower_Seed), [Buckflower Plot](https://endfield.wiki.gg/wiki/Buckflower_Plot)
+- [Ferrium Ore](https://endfield.wiki.gg/wiki/Ferrium_Ore), [Ferrium](https://endfield.wiki.gg/wiki/Ferrium), [Ferrium Powder](https://endfield.wiki.gg/wiki/Ferrium_Powder)
+- [Carbon](https://endfield.wiki.gg/wiki/Carbon), [Carbon Powder](https://endfield.wiki.gg/wiki/Carbon_Powder)
+- [Buckpill S](https://endfield.wiki.gg/wiki/Buckpill_%28S%29), [Buckpill L](https://endfield.wiki.gg/wiki/Buckpill_%28L%29)
+
+각 이름은 개별 문서에 게시된 In Other Languages 표에서 옮겼습니다.

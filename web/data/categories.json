@@ -29,7 +29,7 @@
   },
   {
     "id": "material",
-    "count": 4
+    "count": 16
   },
   {
     "id": "operator",
@@ -41,7 +41,7 @@
   },
   {
     "id": "resource",
-    "count": 1
+    "count": 4
   },
   {
     "id": "set",

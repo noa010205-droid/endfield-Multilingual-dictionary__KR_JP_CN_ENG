@@ -49,6 +49,50 @@ for (const name of facilities) {
   });
 }
 
+const itemPages = [
+  { id: 'wiki-item-siegeknuckles-gauntlets', category: 'material', subcategory: 'Gatherables', names: { ko: '파괴자의 권갑', ja: '攻城者のガントレット', zh: '破城者拳甲', en: 'Siegeknuckles Gauntlets' }, url: 'https://endfield.wiki.gg/wiki/Siegeknuckles_Gauntlets' },
+  { id: 'wiki-item-t-cuprium', category: 'material', subcategory: 'AIC Products', names: { ko: '회형 적동', ja: '赤銅・晦', zh: '晦状赤铜', en: 'T-Cuprium' }, url: 'https://endfield.wiki.gg/wiki/T-Cuprium' },
+  { id: 'wiki-item-t-cuprium-part', category: 'material', subcategory: 'AIC Products', names: { ko: '회형 적동 부품', ja: '赤銅部品・晦', zh: '晦状赤铜零件', en: 'T-Cuprium Part' }, url: 'https://endfield.wiki.gg/wiki/T-Cuprium_Part' },
+  { id: 'wiki-item-cuprium-solution', category: 'material', subcategory: 'AIC Products', names: { ko: '적동 용액', ja: '赤銅溶液', zh: '赤铜溶液', en: 'Cuprium Solution' }, url: 'https://endfield.wiki.gg/wiki/Cuprium_Solution' },
+  { id: 'wiki-item-cuprium-bottle', category: 'material', subcategory: 'AIC Products', names: { ko: '적동 병', ja: '赤銅ボトル', zh: '赤铜瓶', en: 'Cuprium Bottle' }, url: 'https://endfield.wiki.gg/wiki/Cuprium_Bottle' },
+  { id: 'wiki-item-xiranite-component', category: 'material', subcategory: 'AIC Products', names: { ko: '식양 장비 부품', ja: '息壌装備部品', zh: '息壤装备原件', en: 'Xiranite Component' }, url: 'https://endfield.wiki.gg/wiki/Xiranite_Component' },
+  { id: 'wiki-item-buckflower', category: 'resource', subcategory: 'Naturals', names: { ko: '메밀꽃', ja: '蕎花', zh: '荞花', en: 'Buckflower' }, url: 'https://endfield.wiki.gg/wiki/Buckflower' },
+  { id: 'wiki-item-buckflower-seed', category: 'resource', subcategory: 'Naturals', names: { ko: '메밀꽃 씨앗', ja: '蕎花の種', zh: '荞花种子', en: 'Buckflower Seed' }, url: 'https://endfield.wiki.gg/wiki/Buckflower_Seed' },
+  { id: 'wiki-item-ferrium-ore', category: 'resource', subcategory: 'Naturals', names: { ko: '페리움 광석', ja: '青鉄鉱物', zh: '蓝铁矿', en: 'Ferrium Ore' }, url: 'https://endfield.wiki.gg/wiki/Ferrium_Ore' },
+  { id: 'wiki-item-ferrium', category: 'material', subcategory: 'AIC Products', names: { ko: '페리움 조각', ja: '青鉄塊', zh: '蓝铁块', en: 'Ferrium' }, url: 'https://endfield.wiki.gg/wiki/Ferrium' },
+  { id: 'wiki-item-carbon', category: 'material', subcategory: 'AIC Products', names: { ko: '카본 조각', ja: '炭塊', zh: '碳块', en: 'Carbon' }, url: 'https://endfield.wiki.gg/wiki/Carbon' },
+  { id: 'wiki-item-carbon-powder', category: 'material', subcategory: 'AIC Products', names: { ko: '카본 가루', ja: '炭塊粉末', zh: '碳粉末', en: 'Carbon Powder' }, url: 'https://endfield.wiki.gg/wiki/Carbon_Powder' },
+  { id: 'wiki-item-ferrium-powder', category: 'material', subcategory: 'AIC Products', names: { ko: '페리움 가루', ja: '青鉄粉末', zh: '蓝铁粉末', en: 'Ferrium Powder' }, url: 'https://endfield.wiki.gg/wiki/Ferrium_Powder' },
+  { id: 'wiki-item-buckpill-s', category: 'material', subcategory: 'Usables', names: { ko: '메밀꽃 회복제(소)', ja: '火映蕎花錠剤Ⅰ', zh: '小瓶荞复锭剂', en: 'Buckpill [S]' }, url: 'https://endfield.wiki.gg/wiki/Buckpill_%28S%29' },
+  { id: 'wiki-item-buckpill-l', category: 'material', subcategory: 'Usables', names: { ko: '메밀꽃 회복제(대)', ja: '火映蕎花錠剤Ⅱ', zh: '大瓶荞复锭剂', en: 'Buckpill [L]' }, url: 'https://endfield.wiki.gg/wiki/Buckpill_%28L%29' },
+  { id: 'wiki-facility-buckflower-plot', category: 'facility', subcategory: 'Planting', names: { ko: '메밀꽃 논배미', ja: '蕎花畑', zh: '荞花田块', en: 'Buckflower Plot' }, url: 'https://endfield.wiki.gg/wiki/Buckflower_Plot' }
+];
+for (const item of itemPages) {
+  const existing = rows.find(row => row.id === item.id || row.names?.en === item.names.en);
+  const row = existing || {
+    id: item.id, category: item.category, subcategory: item.subcategory,
+    names: item.names, aliases: { ko: [], ja: [], zh: [], en: [] },
+    sources: [], official: false, verified: { ko: 'wiki', ja: 'wiki', zh: 'wiki', en: 'wiki' },
+    glossary: true, notes: '', gameVersion: '1.7', updated: '2026-12-07'
+  };
+  row.category = item.category; row.subcategory = item.subcategory; row.names = item.names;
+  row.sources ||= [];
+  if (!row.sources.includes('talos-wiki-item-pages')) row.sources.push('talos-wiki-item-pages');
+  row.verified = { ...(row.verified || {}), ko: 'wiki', ja: 'wiki', zh: 'wiki', en: 'wiki' };
+  row.notes = `Talos Wiki 개별 항목의 In Other Languages 표기: ${item.url}`;
+  if (!existing) rows.push(row);
+}
+const talosite = rows.find(row => row.id === 'talosite');
+if (talosite) {
+  talosite.names = { ...talosite.names, ko: '유령수정', ja: 'タロサイト', zh: '塔晶', en: 'Talosite' };
+  talosite.aliases = { ...(talosite.aliases || {}), ko: [...new Set([...(talosite.aliases?.ko || []), '탈로사이트'])] };
+  talosite.sources ||= [];
+  if (!talosite.sources.includes('talos-wiki-item-pages')) talosite.sources.push('talos-wiki-item-pages');
+  talosite.verified = { ...talosite.verified, ko: 'wiki', ja: 'wiki', zh: 'wiki', en: 'wiki' };
+  talosite.glossary = true;
+  talosite.notes = 'Talos Wiki Talosite 문서의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Talosite';
+}
+
 // Dictionary catalog art was intentionally removed; retain only the app icon.
 for (const row of rows) { delete row.image; delete row.imageSource; }
 fs.writeFileSync(file, JSON.stringify(rows, null, 2) + '\n', 'utf8');
@@ -56,6 +100,6 @@ const categories = [...new Set(rows.map(row => row.category))].sort().map(id => 
 fs.writeFileSync(path.join(root, 'web', 'data', 'categories.json'), JSON.stringify(categories, null, 2) + '\n', 'utf8');
 const versionFile = path.join(root, 'web', 'data', 'version.json');
 const version = JSON.parse(fs.readFileSync(versionFile, 'utf8'));
-version.version = '2026.12.07.5'; version.updated = '2026-12-07'; version.count = rows.length;
+version.version = '2026.12.07.7'; version.updated = '2026-12-07'; version.count = rows.length;
 fs.writeFileSync(versionFile, JSON.stringify(version, null, 2) + '\n', 'utf8');
-console.log(`Wiki facility entries applied: ${facilities.length}; total dictionary entries: ${rows.length}`);
+console.log(`Wiki facility entries applied: ${facilities.length}; verified item pages applied: ${itemPages.length + 1}; total dictionary entries: ${rows.length}`);

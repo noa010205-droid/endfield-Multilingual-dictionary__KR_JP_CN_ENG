@@ -36,3 +36,36 @@
 3. 최종 ZIP을 만들고 검증한 뒤 사용자에게 GitHub Pages에 올릴 파일을 제공합니다.
 
 
+
+## 추가 조사 (2026-12-07)
+
+- 검색으로 ItemTable 및 CN/EN/JP/TC/KR 로컬라이제이션 테이블을 포함하는 EndFieldGameData 릴리스 미러를 확인했습니다. 2026-06-22 추출본 기준 2,376개 ItemTable 레코드가 별도 자료에서 보고됩니다. 최근 게임 상태보다 오래된 스냅샷일 수 있으므로 최신 여부 확인이 필요합니다.
+- EndfieldTools는 1,031개, Endfield DB는 최신 export 기준 1,754개 아이템을 표시합니다. 서로 다른 분류·수집 범위이므로 개수를 합산하지 않았습니다.
+- Endfield 데이터 API 문서도 확인했습니다. 아이템과 시설 이름은 EN/JA/KO/ZH-Hans 등으로 제공된다고 설명하지만, 실제 API 호출에는 API 키가 필요합니다.
+- 현재 실행환경에서 GitHub 호스트명 조회와 API 도메인 접근이 차단되어 원본 JSON/ZIP을 로컬로 가져오지 못했습니다. 개별 아이템 페이지에서 다국어 표기를 직접 확인한 Siegeknuckles Gauntlets 1건은 반영했습니다. 전체 Item 목록과 시설 KO/JA/ZH 현지화는 아직 남아 있습니다.
+- 재개에 필요한 입력: 최신 ItemTable 및 해당 EN/JA/KR/CN 현지화 JSON, 또는 이를 담은 최신 export ZIP. 받은 뒤 전체 아이템과 시설 이름을 기존 4언어 스키마에 병합합니다.
+
+- wiki.gg 개별 페이지에서 Siegeknuckles Gauntlets의 EN/JA/ZH/KR 표기를 확인해 사전에 추가했습니다. Item 메인 페이지 자체는 공사 중이며 개별 목록을 제공하지 않습니다.
+
+
+## 직접 조사 후 반영 (2026-12-07)
+
+- Talos Wiki 개별 문서의 In Other Languages 표를 대조하여 Siegeknuckles Gauntlets, T-Cuprium, T-Cuprium Part, Cuprium Solution, Cuprium Bottle, Xiranite Component를 4개 언어 이름으로 추가하거나 갱신했습니다. 기존 Talosite 항목도 한국어 별칭 검색을 보존하면서 한국어·일본어·간체중국어·영어 표기를 확인해 보완했습니다.
+- 위키 Category:Facilities에서 확인 가능한 시설명 136개를 유지했습니다. Item 안내 페이지는 Under Construction 상태로 전체 목록이 아니라 12개 분류 링크만 제공하고, Items 분류는 1,769개 페이지 규모라서 이번에 직접 문서별 표기를 확인한 품목만 등록했습니다. Facility 분류에 표시된 138개 중 검색 결과에서 확인 가능한 이름은 136개입니다. 미확인 이름과 언어 표기는 추정하지 않았습니다.
+- 최종 데이터: 293개 항목, 이미지 메타데이터 0개.
+- 남음: Items 전체 1,769개를 항목별 4개 언어로 채우기, Facilities의 나머지 2개 항목과 번역, 사용자가 최신 데이터 export를 제공하지 않아 확인되지 않은 개별 문서들.
+- 다음 검수: npm run check, ZIP 재생성 및 내부 항목 수 검증. GitHub Pages 배포는 사용자의 GitHub 저장소에서 실행해야 합니다.
+
+## 첨부 화면의 Item 디렉터리 추가 확인 (2026-12-07)
+
+- Item 디렉터리에서 보이는 항목 링크를 기준으로 개별 위키 문서의 다국어 표를 다시 확인해 Buckflower, Buckflower Seed, Ferrium Ore, Ferrium, Carbon, Carbon Powder, Ferrium Powder, Buckpill [S], Buckpill [L]을 추가했습니다. 기존 Buckflower Plot 시설 행도 4개 언어 표기로 보완했습니다.
+- 직접 확인해 반영한 개별 item/facility 문서는 17개입니다. 전체 사전은 302개 항목입니다.
+- 이미지에 있는 디렉터리 전체는 수백 개 아이템을 포함하며 현재 위키 Item 개요는 전체 문서 링크를 12개 하위 분류로 제공할 뿐 한 페이지에 4개 언어 번역을 제공하지 않습니다. 모든 페이지를 각각 조회한 것은 아니므로 전체 아이템 사전은 미완료입니다. 시설 목록도 138개 중 136개 이름 확인 범위입니다.
+- 품목 이름 대량 수집에 필요한 공식/추출 현지화 테이블이 이 실행 환경에 제공되지 않았습니다. 각 페이지에서 확인한 값만 반영했습니다.
+
+## 현재 실행 최종 검수 (2026-12-07)
+
+- JS 문법 검사 8개 파일: PASS. 데이터 구조·ID·카테고리·출처 검증: PASS (302개 항목, 오류 0).
+- 이미지 관련 사전 메타데이터: 0개. 남은 빈 현지화 이름: 380개(기존 미검증·영어 전용 시설 포함).
+- HTTP 스모크 테스트: SKIP — 이 실행 샌드박스가 loopback 요청을 차단했습니다. npm 명령도 설치되어 있지 않아 직접 node 검증 명령으로 대체했습니다.
+- GitHub Pages ZIP: 재생성 및 내부 검증 PASS (29개 파일, dictionary 302개 항목).

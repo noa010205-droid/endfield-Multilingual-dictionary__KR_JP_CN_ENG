@@ -63,5 +63,15 @@
     "name": "Endfield Talos Wiki — Item",
     "url": "https://endfield.wiki.gg/wiki/Item",
     "license": "Under-construction overview. It links item subcategories but does not enumerate the complete item database."
+  },
+  "endfield-game-data": {
+    "name": "EndFieldGameData (community mirror of extracted client data)",
+    "url": "https://github.com/3aKHP/EndFieldGameData/releases",
+    "license": "Contains Hypergryph/Gryphline client data; the v0.2.0 release has ItemTable plus CN/EN/JP/TC/KR localization tables. Release export dated 2026-06-22; confirm freshness before treating as current."
+  },
+  "talos-wiki-item-pages": {
+    "name": "Endfield Talos Wiki — individual item pages",
+    "url": "https://endfield.wiki.gg/wiki/Item",
+    "license": "Community-maintained wiki. Localized strings are transcribed from each page’s In Other Languages section."
   }
 }
