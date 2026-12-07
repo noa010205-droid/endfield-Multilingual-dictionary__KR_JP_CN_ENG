@@ -1,59 +1,43 @@
 [
   {
-    "id": "boss",
-    "count": 9
-  },
-  {
     "id": "class",
-    "count": 6
+    "count": 11
   },
   {
     "id": "content",
-    "count": 12
+    "count": 11
   },
   {
     "id": "currency",
-    "count": 25
-  },
-  {
-    "id": "element",
-    "count": 5
+    "count": 23
   },
   {
     "id": "enemy",
-    "count": 86
+    "count": 95
   },
   {
     "id": "equipment",
-    "count": 291
-  },
-  {
-    "id": "essence",
-    "count": 24
+    "count": 250
   },
   {
     "id": "facility",
-    "count": 218
-  },
-  {
-    "id": "growth",
-    "count": 68
+    "count": 217
   },
   {
     "id": "industry",
-    "count": 2
+    "count": 16
   },
   {
     "id": "item",
-    "count": 339
+    "count": 342
   },
   {
     "id": "lore",
-    "count": 19
+    "count": 7
   },
   {
     "id": "material",
-    "count": 66
+    "count": 362
   },
   {
     "id": "medal",
@@ -64,36 +48,24 @@
     "count": 36
   },
   {
-    "id": "product",
-    "count": 263
-  },
-  {
     "id": "recipe",
-    "count": 148
+    "count": 146
   },
   {
     "id": "recruitment",
     "count": 24
   },
   {
-    "id": "region",
-    "count": 5
-  },
-  {
     "id": "resource",
-    "count": 126
+    "count": 35
   },
   {
     "id": "set",
     "count": 24
   },
   {
-    "id": "shop",
-    "count": 1
-  },
-  {
     "id": "story",
-    "count": 96
+    "count": 110
   },
   {
     "id": "weapon",

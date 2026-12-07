@@ -146,24 +146,25 @@
 - npm run build:data 및 npm run check 통과. Chromium 실제 접속은 관리자 제한으로 실패.
 
 
-# 2026-12-07 / 1.7 카탈로그 추가 검수 (빌드 16)
+## Build 16: pronunciation
+Added romanization display, settings switch, accent-insensitive search and detail view. Offline preview generated locally, full generation configured on GitHub Pages via pinned packages. No official voice verification. Original names, IDs, thumbnail mappings and categories unchanged.
 
-- 기준: Endfield-Dictionary-Reviewed.zip (1,895개, build 15).
-- 결과: 2,062개 (+167); 장비 235 → 291 (+56), 재료 +109, 자원 +2.
-- 기존 ID 1,895개 보존. 기존 이름 수정 시 별칭 유지. 19개 항목의 51개 언어 필드 수정/보완.
-- 보관된 공업품 영어 목록 200개 전부 포함 (누락 0). 해당 범위는 SKPORT 전체 목록 직접 검증이 아님.
-- CuPKG Luminarite Component: 적동 명양 부품 / 銅封明壌部品 / 铜封明壤元件; 띄어쓰기 없는 검색용 별칭 추가.
-- Luminarite: 명형 식양 / 息壌・明 / 明状息壤.
-- 78개 내용물별 용기 항목은 검색용 조합 표기(미검증 표시), 인게임 공식 전체 이름으로 주장하지 않음.
-- Bumper-Double, Bumper-Excel은 영어만 확인됨. 기존 정수 노드도 다국어 불완전. 전체 3행/9개 언어 필드 공란.
-- 이미지 URL 후보: 1,785행, 장비 291/291행. 실제 모든 이미지의 HTTP 로딩 및 재배포 권한은 미검증. 277행은 후보가 없음. 일부 핵심 아이콘은 실제 이미지 확인.
-- SKPORT 두 목록은 동적 로딩으로 직접 열거할 수 없었음. Warfarin Wiki 1.7 (2026-11-25) 4개 언어 카탈로그와 Talos Wiki 영문 목록을 보완 근거로 사용.
-- 출처: https://warfarin.wiki/kr/gear , https://warfarin.wiki/kr/items (en/jp/cn 대응 목록); https://endfield.wiki.gg/wiki/Category:AIC_Products .
-- 요청 출처: https://wiki.skport.com/endfield/catalog?mainTypeId=1&subTypeId=4&filterIds=&header=0 ; https://wiki.skport.com/endfield/catalog?mainTypeId=1&subTypeId=6&filterIds=&header=0 .
-- npm run build:data 및 npm run check 통과 (JS 구문, 데이터 스키마/클라이언트 ID, HTTP 스모크). 실제 브라우저 UI, 원격 이미지 전수 및 GitHub Pages 실배포는 미검증.
-- GitHub Actions 및 build:data에 update-catalog-1.7.mjs 추가. Service Worker 버전 2026.12.07.16으로 갱신.
-- 상세: scripts/catalog-1.7-report.json, scripts/unresolved-locales.tsv, scripts/unresolved-images.tsv.
+## Build 17 — 다국어 미확인 명칭 보완 (2026-12-07)
 
-## Build 17
+- 1,895개 항목 유지, 17개 미완성 항목의 51개 언어 필드를 보완.
+- 와파린 위키 v1.7의 동일 목록 항목을 한국어/일본어/중국어/영어로 대조. 정수 노드는 동일 임무 sm2l5m3의 목표에서 확인.
+- Spice Mix 130 한국어 명칭을 백삼십향으로 수정, 기존 명칭은 검색 별칭 유지.
+- `scripts/locale-completion.tsv` 및 `scripts/complete-locales.mjs`를 배포 파이프라인에 포함.
+- 데이터 무결성, JS 구문, HTTP 스모크 검사 통과. 기존 이미지 주소는 유지했으며 새로운 이미지 검증은 하지 않음.
+- 일본어 로마자 일부는 오프라인 미리보기에서 누락될 수 있고, GitHub Actions가 전용 라이브러리로 재생성함. 자동 발음은 공식 음성 검증을 거치지 않음.
+- 자료는 팬 위키 기반이며 SKPORT 공식 API나 최신 클라이언트로 전 항목의 정확성을 직접 검증한 것은 아님.
 
-분류 검토 및 캐시 버전 17 적용. 전체 재빌드 및 검사 통과. 상세: CLASSIFICATION_REVIEW_1.7.md.
+
+## Build 18 — 기타 카테고리 재정렬 / 별칭 검색
+- 기타: 장비·육성 → 공장·제작 → 아이템·재화 → 임무·콘텐츠, 그룹 전체 또는 개별 분류 선택, 분류 내 현재 UI 언어 기준 이름 정렬.
+- 심연을 건너는 자 장비 15종 추가 (4개 언어, 총 1,910개). 절망 및 절망+부위 별칭. 유령수정(탈로사이트), 매립형 파이프(암관) 별칭. 기존 ID/명칭/이미지 보존.
+- 실제 앱 검색·필터 함수 테스트 및 데이터 재생성 검사 통과. 브라우저 탐색은 실행 환경 정책에 의해 차단되어 렌더링 검사 미완료. 신규 이미지 15개 중 1개 직접 확인, 나머지 14개는 실제 장비 ID와 CDN 규칙 기반 후보. 발음은 자동 생성 참고용.
+
+
+### Build 19
+- Move each language copy button to the left of its name in search results and pinned entries. Preserve original copy behavior, pronunciation, data and category filters. Update the cache version.

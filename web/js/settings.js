@@ -6,7 +6,7 @@ const cachePrefix = 'endfield:' + siteRoot.pathname + ':';
 const memory = new Map();
 const defaults = {
   lang:'ko', theme:'light', saveHistory:true, historyLimit:30, history:[], pins:[],
-  query:'', category:'', panels:{}, filters:{}
+  query:'', category:'', panels:{}, filters:{}, showPronunciation:true
 };
 const copyValue = value => value === undefined ? undefined : JSON.parse(JSON.stringify(value));
 export const storage = {
@@ -36,6 +36,7 @@ const texts = {
   lang:['인터페이스 언어','表示言語','界面语言','Interface language'],
   theme:['테마','テーマ','主题','Theme'],
   light:['라이트','ライト','浅色','Light'], dark:['다크','ダーク','深色','Dark'],
+  pronunciation:['로마자 발음 표기 표시 (자동 생성 · 참고용)','ローマ字の読みを表示（自動生成・参考）','显示罗马字读音（自动生成，仅供参考）','Show romanized readings (automatic, reference only)'],
   searches:['검색 기록','検索履歴','搜索历史','Search history'],
   saveSearch:['이 브라우저에 검색 기록 저장','このブラウザーに検索履歴を保存','在此浏览器中保存搜索记录','Save searches on this browser'],
   limit:['최근 검색어 최대 개수','検索履歴の上限','最近搜索数量上限','Recent search limit'],
@@ -122,7 +123,7 @@ function validated(data) {
     const v=data[k]; let valid=false;
     if(k==='lang') valid=langs.includes(v);
     if(k==='theme') valid=['light','dark'].includes(v);
-    if(k==='saveHistory') valid=typeof v==='boolean';
+    if(k==='saveHistory'||k==='showPronunciation') valid=typeof v==='boolean';
     if(k==='historyLimit') valid=bounded(v,1,200);
     if(k==='category'||k==='query')valid=scalarString(v,1000);
     if(k==='pins'||k==='history') valid=Array.isArray(v)&&v.length<=(k==='pins'?10000:200)&&v.every(x=>scalarString(x,1000));
@@ -167,6 +168,7 @@ export function initSettings({root,ui,apply,rows}) {
     const display=section('display');
     select(display,label('lang'),langs.map((x,i)=>[x,languageNames[i]]),lang,x=>{storage.set('lang',x);apply();});
     select(display,label('theme'),['light','dark'].map(x=>[x,label(x)]),storage.get('theme'),x=>{storage.set('theme',x);apply();});
+    check(display,label('pronunciation'),storage.get('showPronunciation',true),v=>{storage.set('showPronunciation',v);apply();});
     check(display,label('saveSearch'),storage.get('saveHistory'),v=>{storage.set('saveHistory',v);if(!v)storage.set('query','');apply();});
     const lim=tag('label',label('limit')+' ',display,'setting-control'),number=tag('input',undefined,lim);
     number.type='number';number.min='1';number.max='200';number.value=storage.get('historyLimit');

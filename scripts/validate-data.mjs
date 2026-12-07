@@ -38,6 +38,9 @@ for (const [i, row] of rows.entries()) {
   if (!Array.isArray(row.sources)) errors.push(`${at}: sources must be an array`);
   else for (const source of row.sources) if (!sources[source]) errors.push(`${at}: unknown source ${source}`);
   if(row.thumbnail && (!Array.isArray(row.thumbnail.urls)||!row.thumbnail.urls.length||row.thumbnail.urls.some(url=>!/^https:\/\/(endfieldtools\.dev|lulush\.microgg\.cn|static\.warfarin\.wiki)\//.test(url)))) errors.push(`${at}: invalid thumbnail URLs`);
+  if (row.pronunciations) for (const [lang,value] of Object.entries(row.pronunciations)) {
+    if (!['ko','ja','zh'].includes(lang)||!row.names?.[lang]||typeof value!=='string'||!value.trim()||/[\u3041-\u30fa\u3400-\u9fff\uac00-\ud7a3]/.test(value)) errors.push(`${at}: invalid pronunciation ${lang}`);
+  }
   if ('image' in row || 'imageSource' in row) errors.push(`${at}: obsolete catalog image metadata remains`);
 }
 
