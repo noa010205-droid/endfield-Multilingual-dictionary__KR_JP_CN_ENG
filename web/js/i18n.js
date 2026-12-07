@@ -312,10 +312,10 @@ const categories={
   "Operators"
  ],
  "class": [
-  "직업",
-  "職業",
-  "职业",
-  "Classes"
+  "직업·속성",
+  "職業・属性",
+  "职业与属性",
+  "Classes & elements"
  ],
  "element": [
   "속성",
@@ -336,7 +336,7 @@ const categories={
   "Skills & talents"
  ],
  "equipment": [
-  "장비 부위",
+  "장비 (방어구·글러브·부품)",
   "装備部位",
   "装备部件",
   "Gear pieces"
@@ -366,37 +366,37 @@ const categories={
   "Bosses"
  ],
  "facility": [
-  "공업 설비",
+  "공장 설비·건축물",
   "工業設備",
   "工业设备",
   "Facilities"
  ],
  "item": [
-  "아이템",
+  "일반 아이템·소모품",
   "アイテム",
   "物品",
   "Items"
  ],
  "industry": [
-  "공업",
+  "공업 시스템·용어",
   "工業",
   "工业",
   "Industry"
  ],
  "resource": [
-  "자원",
+  "채집·채굴 자원",
   "資源",
   "资源",
   "Resources"
  ],
  "material": [
-  "재료",
+  "제작·육성 재료",
   "素材",
   "材料",
   "Materials"
  ],
  "currency": [
-  "재화",
+  "재화·교환권",
   "通貨",
   "货币",
   "Currencies"

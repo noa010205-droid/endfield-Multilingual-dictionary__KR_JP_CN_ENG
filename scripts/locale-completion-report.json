@@ -1,0 +1,324 @@
+{
+  "before": 17,
+  "beforeCells": 51,
+  "changes": [
+    {
+      "id": "wiki-item-aic-luminarite",
+      "ref": "237",
+      "changed": {
+        "ko": {
+          "old": "",
+          "new": "명형 식양"
+        },
+        "ja": {
+          "old": "",
+          "new": "息壌・明"
+        },
+        "zh": {
+          "old": "",
+          "new": "明状息壤"
+        }
+      }
+    },
+    {
+      "id": "wiki-item-aic-turbidarite",
+      "ref": "238",
+      "changed": {
+        "ko": {
+          "old": "",
+          "new": "회형 식양"
+        },
+        "ja": {
+          "old": "",
+          "new": "息壌・晦"
+        },
+        "zh": {
+          "old": "",
+          "new": "晦状息壤"
+        }
+      }
+    },
+    {
+      "id": "wiki-item-aic-equiranite",
+      "ref": "239",
+      "changed": {
+        "ko": {
+          "old": "",
+          "new": "형식양"
+        },
+        "ja": {
+          "old": "",
+          "new": "衡息壌"
+        },
+        "zh": {
+          "old": "",
+          "new": "衡息壤"
+        }
+      }
+    },
+    {
+      "id": "wiki-item-aic-cupkg-luminarite-component",
+      "ref": "288",
+      "changed": {
+        "ko": {
+          "old": "",
+          "new": "적동 명양 부품"
+        },
+        "ja": {
+          "old": "",
+          "new": "銅封明壌部品"
+        },
+        "zh": {
+          "old": "",
+          "new": "铜封明壤元件"
+        }
+      }
+    },
+    {
+      "id": "wiki-item-aic-cupkg-heavy-ic",
+      "ref": "289",
+      "changed": {
+        "ko": {
+          "old": "",
+          "new": "적동 중장갑 부품"
+        },
+        "ja": {
+          "old": "",
+          "new": "銅封重モジュール"
+        },
+        "zh": {
+          "old": "",
+          "new": "铜封重装组件"
+        }
+      }
+    },
+    {
+      "id": "wiki-item-aic-seed-oil",
+      "ref": "313",
+      "changed": {
+        "ko": {
+          "old": "",
+          "new": "유채기름"
+        },
+        "ja": {
+          "old": "",
+          "new": "アブラ花オイル"
+        },
+        "zh": {
+          "old": "",
+          "new": "菜籽油"
+        }
+      }
+    },
+    {
+      "id": "wiki-item-aic-pingtuber-leaf-powder",
+      "ref": "315",
+      "changed": {
+        "ko": {
+          "old": "",
+          "new": "납작 감자 잎 가루"
+        },
+        "ja": {
+          "old": "",
+          "new": "ひらいもの葉粉末"
+        },
+        "zh": {
+          "old": "",
+          "new": "平薯叶粉末"
+        }
+      }
+    },
+    {
+      "id": "wiki-item-aic-ballpea-pod-powder",
+      "ref": "316",
+      "changed": {
+        "ko": {
+          "old": "",
+          "new": "둥근 콩 껍질 가루"
+        },
+        "ja": {
+          "old": "",
+          "new": "丸豆の殻粉末"
+        },
+        "zh": {
+          "old": "",
+          "new": "球豆壳粉末"
+        }
+      }
+    },
+    {
+      "id": "wiki-item-aic-cuprium-canister",
+      "ref": "263",
+      "changed": {
+        "ko": {
+          "old": "",
+          "new": "적동 내압 캔"
+        },
+        "ja": {
+          "old": "",
+          "new": "赤銅圧力タンク"
+        },
+        "zh": {
+          "old": "",
+          "new": "赤铜耐压罐"
+        }
+      }
+    },
+    {
+      "id": "wiki-item-aic-hc-wuling-battery",
+      "ref": "286",
+      "changed": {
+        "ko": {
+          "old": "",
+          "new": "대용량 무릉 배터리"
+        },
+        "ja": {
+          "old": "",
+          "new": "大容量武陵バッテリー"
+        },
+        "zh": {
+          "old": "",
+          "new": "高容武陵电池"
+        }
+      }
+    },
+    {
+      "id": "wiki-item-aic-proto-cuprium-frame",
+      "ref": "300",
+      "changed": {
+        "ko": {
+          "old": "",
+          "new": "실험용 구리 골격"
+        },
+        "ja": {
+          "old": "",
+          "new": "実験用銅フレーム"
+        },
+        "zh": {
+          "old": "",
+          "new": "实验铜骨骼"
+        }
+      }
+    },
+    {
+      "id": "wiki-item-aic-proto-xiran-cuprium-frame",
+      "ref": "306",
+      "changed": {
+        "ko": {
+          "old": "",
+          "new": "실험용 식양 구리 골격"
+        },
+        "ja": {
+          "old": "",
+          "new": "実験用息壌銅フレーム"
+        },
+        "zh": {
+          "old": "",
+          "new": "实验息壤铜骨骼"
+        }
+      }
+    },
+    {
+      "id": "wiki-item-aic-xiranite-chubby-lung",
+      "ref": "307",
+      "changed": {
+        "ko": {
+          "old": "",
+          "new": "식양 드래곤 버블"
+        },
+        "ja": {
+          "old": "",
+          "new": "息壌龍泡泡"
+        },
+        "zh": {
+          "old": "",
+          "new": "息壤龙泡泡"
+        }
+      }
+    },
+    {
+      "id": "wiki-item-aic-heavy-xiranite-chubby-lung",
+      "ref": "308",
+      "changed": {
+        "ko": {
+          "old": "",
+          "new": "중식양 드래곤 버블"
+        },
+        "ja": {
+          "old": "",
+          "new": "重息壌龍泡泡"
+        },
+        "zh": {
+          "old": "",
+          "new": "重息壤龙泡泡"
+        }
+      }
+    },
+    {
+      "id": "wiki-item-aic-proto-xiranite",
+      "ref": "298",
+      "changed": {
+        "ko": {
+          "old": "",
+          "new": "실험용 식양 덩어리"
+        },
+        "ja": {
+          "old": "",
+          "new": "実験用息壌ブロック"
+        },
+        "zh": {
+          "old": "",
+          "new": "实验息壤块"
+        }
+      }
+    },
+    {
+      "id": "wiki-item-aic-proto-heavy-xiranite",
+      "ref": "301",
+      "changed": {
+        "ko": {
+          "old": "",
+          "new": "실험용 중식양 덩어리"
+        },
+        "ja": {
+          "old": "",
+          "new": "実験用重息壌ブロック"
+        },
+        "zh": {
+          "old": "",
+          "new": "实验重息壤块"
+        }
+      }
+    },
+    {
+      "id": "water-treatment-node",
+      "ref": "sm2l5m3",
+      "changed": {
+        "ja": {
+          "old": "",
+          "new": "浄水装置"
+        },
+        "zh": {
+          "old": "",
+          "new": "净水节点"
+        },
+        "en": {
+          "old": "",
+          "new": "Purification Node"
+        }
+      }
+    },
+    {
+      "id": "wiki-item-aic-spice-mix-130",
+      "ref": "314",
+      "changed": {
+        "ko": {
+          "old": "백삼십 가지 향신료",
+          "new": "백삼십향"
+        }
+      }
+    }
+  ],
+  "after": 0,
+  "afterCells": 0
+}

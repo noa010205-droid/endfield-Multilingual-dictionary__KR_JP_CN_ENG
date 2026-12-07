@@ -91,7 +91,7 @@ for r in rows:
     r['pronunciations']=out
     r['pronunciationMode']='preview' if args.offline_preview else 'automatic'
 path.write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-versionpath=root/'web/data/version.json'; version=json.loads(versionpath.read_text()); version.update(version='2026.12.07.16',pronunciationMode='preview' if args.offline_preview else 'automatic',pronunciationCoverage=dict(coverage)); versionpath.write_text(json.dumps(version,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+versionpath=root/'web/data/version.json'; version=json.loads(versionpath.read_text()); version.update(version='2026.12.07.18',pronunciationMode='preview' if args.offline_preview else 'automatic',pronunciationCoverage=dict(coverage)); versionpath.write_text(json.dumps(version,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 report={'mode':version['pronunciationMode'],'entries':len(rows),'eligible':dict(eligible),'coverage':dict(coverage),'missing':len(missing),'notes':'Generated readings are approximations; game-specific readings are not official. English deliberately omitted.'}
 (root/'scripts/pronunciation-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 (root/'scripts/unresolved-pronunciation.tsv').write_text('id\tlang\tname\n'+'\n'.join('\t'.join(x) for x in missing)+'\n',encoding='utf-8')

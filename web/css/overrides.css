@@ -30,3 +30,12 @@
 /* Romanization is a display-only secondary label; original names remain copyable. */
 .word-block .pronunciation,.detail-dl .pronunciation{display:block;margin-top:.18rem;color:var(--secondary);font:400 .72rem/1.4 system-ui,sans-serif;letter-spacing:.015em;overflow-wrap:anywhere;user-select:text}
 @media(max-width:720px){.word-block .pronunciation{font-size:.68rem}}
+
+/* Keep the copy control beside the start of each localized name. */
+.entry .cell{justify-content:flex-start;align-items:center;gap:.3rem}
+.entry .cell .word-block{flex:1 1 auto;min-width:0}
+.entry .cell .entry-meta:empty{display:none}
+.entry .cell .copy-btn{flex:0 0 24px;width:24px;margin:0}
+.col-head>span:nth-child(n+2):nth-child(-n+5){padding-inline-start:calc(24px + .3rem)}
+@media(max-width:720px){.entry .cell{align-items:flex-start;gap:.2rem}.entry .cell .copy-btn{margin-top:.9rem}}
+@media(max-width:400px){.entry .cell .copy-btn{flex-basis:20px;width:20px}.entry .cell{gap:.12rem}}

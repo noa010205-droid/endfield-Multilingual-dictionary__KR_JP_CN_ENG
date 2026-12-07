@@ -113,5 +113,20 @@
     "name": "Warfarin Wiki v1.7 — facility catalog / game assets © GRYPHLINE",
     "url": "https://warfarin.wiki/kr/facilities",
     "license": "Fan wiki; 112 listed names checked against dictionary English/Korean; building IDs from individual pages. Some image URLs are candidates following verified CDN pattern, not individually tested."
+  },
+  "warfarin-item-locales": {
+    "name": "Warfarin Wiki v1.7 — 아이템 다국어 색인",
+    "url": "https://warfarin.wiki/kr/items",
+    "license": "Fan wiki; KR/JP/CN/EN catalog names cross-referenced by matching list entries. Not official API data."
+  },
+  "warfarin-mission-locales": {
+    "name": "Warfarin Wiki v1.7 — Spring’s Return III 다국어 임무 목표",
+    "url": "https://warfarin.wiki/kr/missions/sm2l5m3",
+    "license": "Same mission ID and objective in KR/JP/CN/EN."
+  },
+  "warfarin-rift-trekker": {
+    "name": "Warfarin Wiki v1.7 — Rift Trekker / 심연을 건너는 자",
+    "url": "https://warfarin.wiki/kr/gear",
+    "license": "Fan wiki: same numbered entries in KR/JP/CN/EN gear catalog. Individual gear page IDs; game asset © GRYPHLINE. CDN paths follow item ID convention."
   }
 }

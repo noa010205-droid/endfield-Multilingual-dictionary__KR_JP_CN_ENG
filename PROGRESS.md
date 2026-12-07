@@ -148,3 +148,23 @@
 
 ## Build 16: pronunciation
 Added romanization display, settings switch, accent-insensitive search and detail view. Offline preview generated locally, full generation configured on GitHub Pages via pinned packages. No official voice verification. Original names, IDs, thumbnail mappings and categories unchanged.
+
+## Build 17 — 다국어 미확인 명칭 보완 (2026-12-07)
+
+- 1,895개 항목 유지, 17개 미완성 항목의 51개 언어 필드를 보완.
+- 와파린 위키 v1.7의 동일 목록 항목을 한국어/일본어/중국어/영어로 대조. 정수 노드는 동일 임무 sm2l5m3의 목표에서 확인.
+- Spice Mix 130 한국어 명칭을 백삼십향으로 수정, 기존 명칭은 검색 별칭 유지.
+- `scripts/locale-completion.tsv` 및 `scripts/complete-locales.mjs`를 배포 파이프라인에 포함.
+- 데이터 무결성, JS 구문, HTTP 스모크 검사 통과. 기존 이미지 주소는 유지했으며 새로운 이미지 검증은 하지 않음.
+- 일본어 로마자 일부는 오프라인 미리보기에서 누락될 수 있고, GitHub Actions가 전용 라이브러리로 재생성함. 자동 발음은 공식 음성 검증을 거치지 않음.
+- 자료는 팬 위키 기반이며 SKPORT 공식 API나 최신 클라이언트로 전 항목의 정확성을 직접 검증한 것은 아님.
+
+
+## Build 18 — 기타 카테고리 재정렬 / 별칭 검색
+- 기타: 장비·육성 → 공장·제작 → 아이템·재화 → 임무·콘텐츠, 그룹 전체 또는 개별 분류 선택, 분류 내 현재 UI 언어 기준 이름 정렬.
+- 심연을 건너는 자 장비 15종 추가 (4개 언어, 총 1,910개). 절망 및 절망+부위 별칭. 유령수정(탈로사이트), 매립형 파이프(암관) 별칭. 기존 ID/명칭/이미지 보존.
+- 실제 앱 검색·필터 함수 테스트 및 데이터 재생성 검사 통과. 브라우저 탐색은 실행 환경 정책에 의해 차단되어 렌더링 검사 미완료. 신규 이미지 15개 중 1개 직접 확인, 나머지 14개는 실제 장비 ID와 CDN 규칙 기반 후보. 발음은 자동 생성 참고용.
+
+
+### Build 19
+- Move each language copy button to the left of its name in search results and pinned entries. Preserve original copy behavior, pronunciation, data and category filters. Update the cache version.

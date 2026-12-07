@@ -39,8 +39,11 @@ jobs:
       - run: node scripts/add-localized-catalog.mjs
       - run: node scripts/add-thumbnails.mjs
       - run: node scripts/review-catalog.mjs
+      - run: node scripts/complete-locales.mjs
+      - run: node scripts/reorganize-catalog.mjs
       - run: python scripts/add-pronunciation.py
       - run: node scripts/validate-data.mjs
+      - run: node scripts/check-category-rework.mjs
       - run: for file in web/js/*.js; do node --check "$file"; done
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4

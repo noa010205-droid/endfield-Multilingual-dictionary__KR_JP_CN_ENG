@@ -1,0 +1,28 @@
+{
+  "count": 1910,
+  "added": [
+    "wiki-gear-item_equip_t4_parts_wuling02_body_06",
+    "wiki-gear-item_equip_t4_parts_wuling02_body_01",
+    "wiki-gear-item_equip_t4_parts_wuling02_body_02",
+    "wiki-gear-item_equip_t4_parts_wuling02_body_03",
+    "wiki-gear-item_equip_t4_parts_wuling02_body_04",
+    "wiki-gear-item_equip_t4_parts_wuling02_body_05",
+    "wiki-gear-item_equip_t4_parts_wuling02_hand_01",
+    "wiki-gear-item_equip_t4_parts_wuling02_hand_06",
+    "wiki-gear-item_equip_t4_parts_wuling02_hand_04",
+    "wiki-gear-item_equip_t4_parts_wuling02_hand_05",
+    "wiki-gear-item_equip_t4_parts_wuling02_hand_02",
+    "wiki-gear-item_equip_t4_parts_wuling02_hand_03",
+    "wiki-gear-item_equip_t4_parts_wuling02_edc_01",
+    "wiki-gear-item_equip_t4_parts_wuling02_edc_02",
+    "wiki-gear-item_equip_t4_parts_wuling02_edc_03"
+  ],
+  "riftTrekkerCount": 15,
+  "pipeAliases": [
+    "legacy-industry-conduit-inlet-062",
+    "legacy-industry-conduit-outlet-063",
+    "wiki-facility-conduit-inlet-manifold",
+    "wiki-facility-conduit-outlet-manifold"
+  ],
+  "talosite": "talosite"
+}

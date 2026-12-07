@@ -3140,7 +3140,9 @@
     "aliases": {
       "ko": [
         "매립형 파이프 입구",
-        "암관 입구"
+        "암관 입구",
+        "암관",
+        "매립형 입구"
       ],
       "ja": [],
       "zh": [],
@@ -3206,7 +3208,9 @@
     "aliases": {
       "ko": [
         "매립형 파이프 출구",
-        "암관 출구"
+        "암관 출구",
+        "암관",
+        "매립형 출구"
       ],
       "ja": [],
       "zh": [],
@@ -7921,23 +7925,26 @@
     "category": "facility",
     "names": {
       "ko": "정수 노드",
-      "ja": "",
-      "zh": "",
-      "en": ""
+      "ja": "浄水装置",
+      "zh": "净水节点",
+      "en": "Purification Node"
     },
     "sources": [
       "warfarin-ko",
-      "talos-wiki"
+      "talos-wiki",
+      "warfarin-mission-locales"
     ],
     "verified": {
-      "ko": "database",
-      "ja": "unverified",
-      "zh": "unverified",
-      "en": "unverified"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
-    "notes": "스토리 구역의 오염수 정화 설비. 다른 언어의 정식 표기는 확인되지 않아 비워 둡니다.",
+    "notes": "동일 임무 ID sm2l5m3의 네 언어 임무 목표에서 확인. 팬 위키 기반 대조, 공식 API 직접 검증 아님.",
     "pronunciations": {
-      "ko": "jeongsu nodeu"
+      "ko": "jeongsu nodeu",
+      "ja": "jousui souchi",
+      "zh": "jìng shuǐ jié diǎn"
     },
     "pronunciationMode": "preview"
   },
@@ -9347,7 +9354,9 @@
     "aliases": {
       "ko": [
         "다중 매립형 파이프 입구",
-        "다중 암관 입구"
+        "다중 암관 입구",
+        "암관",
+        "다중 매립형 입구"
       ],
       "ja": [],
       "zh": [],
@@ -9412,7 +9421,9 @@
     "aliases": {
       "ko": [
         "다중 매립형 파이프 출구",
-        "다중 암관 출구"
+        "다중 암관 출구",
+        "암관",
+        "다중 매립형 출구"
       ],
       "ja": [],
       "zh": [],
@@ -16628,9 +16639,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "명형 식양",
+      "ja": "息壌・明",
+      "zh": "明状息壤",
       "en": "Luminarite"
     },
     "aliases": {
@@ -16640,20 +16651,24 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-item-locales"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
-    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "notes": "와파린 위키 v1.7 아이템 목록 네 언어 대응 (목록 번호 237). 팬 위키 기반 대조, 공식 API 직접 검증 아님.",
     "gameVersion": "1.7",
     "updated": "2026-12-07",
-    "pronunciations": {},
+    "pronunciations": {
+      "ko": "myeonghyeong sig-yang",
+      "zh": "míng zhuàng xīrǎng"
+    },
     "pronunciationMode": "preview"
   },
   {
@@ -16661,9 +16676,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "회형 식양",
+      "ja": "息壌・晦",
+      "zh": "晦状息壤",
       "en": "Turbidarite"
     },
     "aliases": {
@@ -16673,20 +16688,25 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-item-locales"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
-    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "notes": "와파린 위키 v1.7 아이템 목록 네 언어 대응 (목록 번호 238). 팬 위키 기반 대조, 공식 API 직접 검증 아님.",
     "gameVersion": "1.7",
     "updated": "2026-12-07",
-    "pronunciations": {},
+    "pronunciations": {
+      "ko": "hoehyeong sig-yang",
+      "ja": "sokujou ・ kai",
+      "zh": "huì zhuàng xīrǎng"
+    },
     "pronunciationMode": "preview"
   },
   {
@@ -16732,9 +16752,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "형식양",
+      "ja": "衡息壌",
+      "zh": "衡息壤",
       "en": "Equiranite"
     },
     "aliases": {
@@ -16744,20 +16764,24 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-item-locales"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
-    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "notes": "와파린 위키 v1.7 아이템 목록 네 언어 대응 (목록 번호 239). 팬 위키 기반 대조, 공식 API 직접 검증 아님.",
     "gameVersion": "1.7",
     "updated": "2026-12-07",
-    "pronunciations": {},
+    "pronunciations": {
+      "ko": "hyeongsig-yang",
+      "zh": "héng xīrǎng"
+    },
     "pronunciationMode": "preview"
   },
   {
@@ -16765,9 +16789,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "적동 명양 부품",
+      "ja": "銅封明壌部品",
+      "zh": "铜封明壤元件",
       "en": "CuPKG Luminarite Component"
     },
     "aliases": {
@@ -16777,20 +16801,24 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-item-locales"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
-    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "notes": "와파린 위키 v1.7 아이템 목록 네 언어 대응 (목록 번호 288). 팬 위키 기반 대조, 공식 API 직접 검증 아님.",
     "gameVersion": "1.7",
     "updated": "2026-12-07",
-    "pronunciations": {},
+    "pronunciations": {
+      "ko": "jeogdong myeong-yang bupum",
+      "zh": "tóng fēng míng rǎng yuán jiàn"
+    },
     "pronunciationMode": "preview"
   },
   {
@@ -16798,9 +16826,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "적동 중장갑 부품",
+      "ja": "銅封重モジュール",
+      "zh": "铜封重装组件",
       "en": "CuPKG Heavy IC"
     },
     "aliases": {
@@ -16810,20 +16838,24 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-item-locales"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
-    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "notes": "와파린 위키 v1.7 아이템 목록 네 언어 대응 (목록 번호 289). 팬 위키 기반 대조, 공식 API 직접 검증 아님.",
     "gameVersion": "1.7",
     "updated": "2026-12-07",
-    "pronunciations": {},
+    "pronunciations": {
+      "ko": "jeogdong jungjang-gab bupum",
+      "zh": "tóng fēng zhòng zhuāng zǔ jiàn"
+    },
     "pronunciationMode": "preview"
   },
   {
@@ -16945,9 +16977,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "유채기름",
+      "ja": "アブラ花オイル",
+      "zh": "菜籽油",
       "en": "Seed Oil"
     },
     "aliases": {
@@ -16957,41 +16989,8 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
-    ],
-    "official": false,
-    "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
-      "en": "wiki"
-    },
-    "glossary": true,
-    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
-    "gameVersion": "1.7",
-    "updated": "2026-12-07",
-    "pronunciations": {},
-    "pronunciationMode": "preview"
-  },
-  {
-    "id": "wiki-item-aic-spice-mix-130",
-    "category": "material",
-    "subcategory": "AIC Products",
-    "names": {
-      "ko": "백삼십 가지 향신료",
-      "ja": "百三十味",
-      "zh": "一百三十香",
-      "en": "Spice Mix 130"
-    },
-    "aliases": {
-      "ko": [],
-      "ja": [],
-      "zh": [],
-      "en": []
-    },
-    "sources": [
       "talos-wiki-items",
-      "talos-locales"
+      "warfarin-item-locales"
     ],
     "official": false,
     "verified": {
@@ -17001,11 +17000,52 @@
       "en": "wiki"
     },
     "glossary": true,
-    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "notes": "와파린 위키 v1.7 아이템 목록 네 언어 대응 (목록 번호 313). 팬 위키 기반 대조, 공식 API 직접 검증 아님.",
     "gameVersion": "1.7",
     "updated": "2026-12-07",
     "pronunciations": {
-      "ko": "baegsamsib gaji hyangsinlyo",
+      "ko": "yuchaegileum",
+      "ja": "aburabana oiru",
+      "zh": "cài zǐyóu"
+    },
+    "pronunciationMode": "preview"
+  },
+  {
+    "id": "wiki-item-aic-spice-mix-130",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "백삼십향",
+      "ja": "百三十味",
+      "zh": "一百三十香",
+      "en": "Spice Mix 130"
+    },
+    "aliases": {
+      "ko": [
+        "백삼십 가지 향신료"
+      ],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items",
+      "talos-locales",
+      "warfarin-item-locales"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "와파린 위키 v1.7 아이템 목록 네 언어 대응 (목록 번호 314). 팬 위키 기반 대조, 공식 API 직접 검증 아님.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "pronunciations": {
+      "ko": "baegsamsibhyang",
       "zh": "yī bǎisān shí xiāng"
     },
     "pronunciationMode": "preview"
@@ -17091,9 +17131,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "납작 감자 잎 가루",
+      "ja": "ひらいもの葉粉末",
+      "zh": "平薯叶粉末",
       "en": "Pingtuber Leaf Powder"
     },
     "aliases": {
@@ -17103,20 +17143,25 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-item-locales"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
-    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "notes": "와파린 위키 v1.7 아이템 목록 네 언어 대응 (목록 번호 315). 팬 위키 기반 대조, 공식 API 직접 검증 아님.",
     "gameVersion": "1.7",
     "updated": "2026-12-07",
-    "pronunciations": {},
+    "pronunciations": {
+      "ko": "nabjag gamja ip galu",
+      "ja": "hiraimo no ha funmatsu",
+      "zh": "píng shǔ yè fěn mò"
+    },
     "pronunciationMode": "preview"
   },
   {
@@ -17124,9 +17169,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "둥근 콩 껍질 가루",
+      "ja": "丸豆の殻粉末",
+      "zh": "球豆壳粉末",
       "en": "Ballpea Pod Powder"
     },
     "aliases": {
@@ -17136,20 +17181,25 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-item-locales"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
-    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "notes": "와파린 위키 v1.7 아이템 목록 네 언어 대응 (목록 번호 316). 팬 위키 기반 대조, 공식 API 직접 검증 아님.",
     "gameVersion": "1.7",
     "updated": "2026-12-07",
-    "pronunciations": {},
+    "pronunciations": {
+      "ko": "dung-geun kong kkeobjil galu",
+      "ja": "marumame no kara funmatsu",
+      "zh": "qiú dòu ké fěn mò"
+    },
     "pronunciationMode": "preview"
   },
   {
@@ -17280,9 +17330,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "적동 내압 캔",
+      "ja": "赤銅圧力タンク",
+      "zh": "赤铜耐压罐",
       "en": "Cuprium Canister"
     },
     "aliases": {
@@ -17292,20 +17342,24 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-item-locales"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
-    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "notes": "와파린 위키 v1.7 아이템 목록 네 언어 대응 (목록 번호 263). 팬 위키 기반 대조, 공식 API 직접 검증 아님.",
     "gameVersion": "1.7",
     "updated": "2026-12-07",
-    "pronunciations": {},
+    "pronunciations": {
+      "ko": "jeogdong naeab kaen",
+      "zh": "chì tóng nài yā guàn"
+    },
     "pronunciationMode": "preview"
   },
   {
@@ -17313,9 +17367,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "대용량 무릉 배터리",
+      "ja": "大容量武陵バッテリー",
+      "zh": "高容武陵电池",
       "en": "HC Wuling Battery"
     },
     "aliases": {
@@ -17325,20 +17379,25 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-item-locales"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
-    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "notes": "와파린 위키 v1.7 아이템 목록 네 언어 대응 (목록 번호 286). 팬 위키 기반 대조, 공식 API 직접 검증 아님.",
     "gameVersion": "1.7",
     "updated": "2026-12-07",
-    "pronunciations": {},
+    "pronunciations": {
+      "ko": "daeyonglyang muleung baeteoli",
+      "ja": "daiyouryou buryou batterii",
+      "zh": "gāo róng wǔ líng diàn chí"
+    },
     "pronunciationMode": "preview"
   },
   {
@@ -17793,9 +17852,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "실험용 구리 골격",
+      "ja": "実験用銅フレーム",
+      "zh": "实验铜骨骼",
       "en": "Proto Cuprium Frame"
     },
     "aliases": {
@@ -17805,20 +17864,24 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-item-locales"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
-    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "notes": "와파린 위키 v1.7 아이템 목록 네 언어 대응 (목록 번호 300). 팬 위키 기반 대조, 공식 API 직접 검증 아님.",
     "gameVersion": "1.7",
     "updated": "2026-12-07",
-    "pronunciations": {},
+    "pronunciations": {
+      "ko": "silheom-yong guli golgyeog",
+      "zh": "shí yàn tóng gǔ gé"
+    },
     "pronunciationMode": "preview"
   },
   {
@@ -17826,9 +17889,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "실험용 식양 구리 골격",
+      "ja": "実験用息壌銅フレーム",
+      "zh": "实验息壤铜骨骼",
       "en": "Proto Xiran-Cuprium Frame"
     },
     "aliases": {
@@ -17838,20 +17901,24 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-item-locales"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
-    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "notes": "와파린 위키 v1.7 아이템 목록 네 언어 대응 (목록 번호 306). 팬 위키 기반 대조, 공식 API 직접 검증 아님.",
     "gameVersion": "1.7",
     "updated": "2026-12-07",
-    "pronunciations": {},
+    "pronunciations": {
+      "ko": "silheom-yong sig-yang guli golgyeog",
+      "zh": "shí yàn xīrǎng tóng gǔ gé"
+    },
     "pronunciationMode": "preview"
   },
   {
@@ -17859,9 +17926,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "식양 드래곤 버블",
+      "ja": "息壌龍泡泡",
+      "zh": "息壤龙泡泡",
       "en": "Xiranite Chubby Lung"
     },
     "aliases": {
@@ -17871,20 +17938,24 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-item-locales"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
-    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "notes": "와파린 위키 v1.7 아이템 목록 네 언어 대응 (목록 번호 307). 팬 위키 기반 대조, 공식 API 직접 검증 아님.",
     "gameVersion": "1.7",
     "updated": "2026-12-07",
-    "pronunciations": {},
+    "pronunciations": {
+      "ko": "sig-yang deulaegon beobeul",
+      "zh": "xīrǎng lóng pào pào"
+    },
     "pronunciationMode": "preview"
   },
   {
@@ -17892,9 +17963,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "중식양 드래곤 버블",
+      "ja": "重息壌龍泡泡",
+      "zh": "重息壤龙泡泡",
       "en": "Heavy Xiranite Chubby Lung"
     },
     "aliases": {
@@ -17904,20 +17975,24 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-item-locales"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
-    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "notes": "와파린 위키 v1.7 아이템 목록 네 언어 대응 (목록 번호 308). 팬 위키 기반 대조, 공식 API 직접 검증 아님.",
     "gameVersion": "1.7",
     "updated": "2026-12-07",
-    "pronunciations": {},
+    "pronunciations": {
+      "ko": "jungsig-yang deulaegon beobeul",
+      "zh": "zhòng xīrǎng lóng pào pào"
+    },
     "pronunciationMode": "preview"
   },
   {
@@ -17925,9 +18000,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "실험용 식양 덩어리",
+      "ja": "実験用息壌ブロック",
+      "zh": "实验息壤块",
       "en": "Proto Xiranite"
     },
     "aliases": {
@@ -17937,20 +18012,25 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-item-locales"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
-    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "notes": "와파린 위키 v1.7 아이템 목록 네 언어 대응 (목록 번호 298). 팬 위키 기반 대조, 공식 API 직접 검증 아님.",
     "gameVersion": "1.7",
     "updated": "2026-12-07",
-    "pronunciations": {},
+    "pronunciations": {
+      "ko": "silheom-yong sig-yang deongeoli",
+      "ja": "jikken'you sokujou burokku",
+      "zh": "shí yàn xīrǎng kuài"
+    },
     "pronunciationMode": "preview"
   },
   {
@@ -17958,9 +18038,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "실험용 중식양 덩어리",
+      "ja": "実験用重息壌ブロック",
+      "zh": "实验重息壤块",
       "en": "Proto Heavy Xiranite"
     },
     "aliases": {
@@ -17970,20 +18050,24 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-item-locales"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
-    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "notes": "와파린 위키 v1.7 아이템 목록 네 언어 대응 (목록 번호 301). 팬 위키 기반 대조, 공식 API 직접 검증 아님.",
     "gameVersion": "1.7",
     "updated": "2026-12-07",
-    "pronunciations": {},
+    "pronunciations": {
+      "ko": "silheom-yong jungsig-yang deongeoli",
+      "zh": "shí yàn zhòng xīrǎng kuài"
+    },
     "pronunciationMode": "preview"
   },
   {
@@ -105996,6 +106080,756 @@
       "ko": "jan-yeong",
       "ja": "iisaruu",
       "zh": "biǎo xiàng"
+    },
+    "pronunciationMode": "preview"
+  },
+  {
+    "id": "wiki-gear-item_equip_t4_parts_wuling02_body_06",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "심연을 건너는 자 경량 방어구",
+      "ja": "渡淵ライトアーマー",
+      "zh": "涉渊轻护甲",
+      "en": "Rift Trekker LITE Armor"
+    },
+    "aliases": {
+      "ko": [
+        "절망",
+        "절망 경량 방어구",
+        "심연을 건너는 자"
+      ],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-rift-trekker"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "와파린 위키 1.7의 4개 언어 장비 명칭 대조. 세트 효과 없는 장비군. 절망은 사용자 지정 검색 별칭.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_body_06",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_body_06.webp",
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_parts_wuling02_body_06.png"
+      ],
+      "source": "warfarin-rift-trekker",
+      "match": "catalog-image-verified"
+    },
+    "pronunciations": {
+      "ko": "sim-yeon-eul geonneoneun ja gyeonglyang bangeogu",
+      "ja": "toen raito aamaa",
+      "zh": "shè yuān qīng hù jiǎ"
+    },
+    "pronunciationMode": "preview"
+  },
+  {
+    "id": "wiki-gear-item_equip_t4_parts_wuling02_body_01",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "심연을 건너는 자 중갑",
+      "ja": "渡淵重防具",
+      "zh": "涉渊重甲",
+      "en": "Rift Trekker Heavy Armor"
+    },
+    "aliases": {
+      "ko": [
+        "절망",
+        "절망 중갑",
+        "심연을 건너는 자"
+      ],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-rift-trekker"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "와파린 위키 1.7의 4개 언어 장비 명칭 대조. 세트 효과 없는 장비군. 절망은 사용자 지정 검색 별칭.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_body_01",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_body_01.webp",
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_parts_wuling02_body_01.png"
+      ],
+      "source": "warfarin-rift-trekker",
+      "match": "item-id-candidate"
+    },
+    "pronunciations": {
+      "ko": "sim-yeon-eul geonneoneun ja jung-gab",
+      "ja": "toen juubougu",
+      "zh": "shè yuān zhòng jiǎ"
+    },
+    "pronunciationMode": "preview"
+  },
+  {
+    "id": "wiki-gear-item_equip_t4_parts_wuling02_body_02",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "심연을 건너는 자 경갑",
+      "ja": "渡淵軽防具",
+      "zh": "涉渊轻甲",
+      "en": "Rift Trekker Light Armor"
+    },
+    "aliases": {
+      "ko": [
+        "절망",
+        "절망 경갑",
+        "심연을 건너는 자"
+      ],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-rift-trekker"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "와파린 위키 1.7의 4개 언어 장비 명칭 대조. 세트 효과 없는 장비군. 절망은 사용자 지정 검색 별칭.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_body_02",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_body_02.webp",
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_parts_wuling02_body_02.png"
+      ],
+      "source": "warfarin-rift-trekker",
+      "match": "item-id-candidate"
+    },
+    "pronunciations": {
+      "ko": "sim-yeon-eul geonneoneun ja gyeonggab",
+      "ja": "toen keibougu",
+      "zh": "shè yuān qīng jiǎ"
+    },
+    "pronunciationMode": "preview"
+  },
+  {
+    "id": "wiki-gear-item_equip_t4_parts_wuling02_body_03",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "심연을 건너는 자 강철 방어구",
+      "ja": "渡淵鋼製防具",
+      "zh": "涉渊钢甲",
+      "en": "Rift Trekker Steel Armor"
+    },
+    "aliases": {
+      "ko": [
+        "절망",
+        "절망 강철 방어구",
+        "심연을 건너는 자"
+      ],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-rift-trekker"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "와파린 위키 1.7의 4개 언어 장비 명칭 대조. 세트 효과 없는 장비군. 절망은 사용자 지정 검색 별칭.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_body_03",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_body_03.webp",
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_parts_wuling02_body_03.png"
+      ],
+      "source": "warfarin-rift-trekker",
+      "match": "item-id-candidate"
+    },
+    "pronunciations": {
+      "ko": "sim-yeon-eul geonneoneun ja gangcheol bangeogu",
+      "ja": "toen kousei bougu",
+      "zh": "shè yuān gāng jiǎ"
+    },
+    "pronunciationMode": "preview"
+  },
+  {
+    "id": "wiki-gear-item_equip_t4_parts_wuling02_body_04",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "심연을 건너는 자 방호복",
+      "ja": "渡淵防護服",
+      "zh": "涉渊防护服",
+      "en": "Rift Trekker Overalls"
+    },
+    "aliases": {
+      "ko": [
+        "절망",
+        "절망 방호복",
+        "심연을 건너는 자"
+      ],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-rift-trekker"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "와파린 위키 1.7의 4개 언어 장비 명칭 대조. 세트 효과 없는 장비군. 절망은 사용자 지정 검색 별칭.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_body_04",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_body_04.webp",
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_parts_wuling02_body_04.png"
+      ],
+      "source": "warfarin-rift-trekker",
+      "match": "item-id-candidate"
+    },
+    "pronunciations": {
+      "ko": "sim-yeon-eul geonneoneun ja banghobog",
+      "ja": "toen bougofuku",
+      "zh": "shè yuān fáng hù fú"
+    },
+    "pronunciationMode": "preview"
+  },
+  {
+    "id": "wiki-gear-item_equip_t4_parts_wuling02_body_05",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "심연을 건너는 자 중형 강철 방어구",
+      "ja": "渡淵鋼製重防具",
+      "zh": "涉渊重钢甲",
+      "en": "Rift Trekker HVY Plate"
+    },
+    "aliases": {
+      "ko": [
+        "절망",
+        "절망 중형 강철 방어구",
+        "심연을 건너는 자"
+      ],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-rift-trekker"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "와파린 위키 1.7의 4개 언어 장비 명칭 대조. 세트 효과 없는 장비군. 절망은 사용자 지정 검색 별칭.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_body_05",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_body_05.webp",
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_parts_wuling02_body_05.png"
+      ],
+      "source": "warfarin-rift-trekker",
+      "match": "item-id-candidate"
+    },
+    "pronunciations": {
+      "ko": "sim-yeon-eul geonneoneun ja junghyeong gangcheol bangeogu",
+      "ja": "toen kousei juubougu",
+      "zh": "shè yuān zhòng gāng jiǎ"
+    },
+    "pronunciationMode": "preview"
+  },
+  {
+    "id": "wiki-gear-item_equip_t4_parts_wuling02_hand_01",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "심연을 건너는 자 보호 장갑",
+      "ja": "渡淵プロテクター",
+      "zh": "涉渊护手",
+      "en": "Rift Trekker Gloves"
+    },
+    "aliases": {
+      "ko": [
+        "절망",
+        "절망 보호 장갑",
+        "심연을 건너는 자"
+      ],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-rift-trekker"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "와파린 위키 1.7의 4개 언어 장비 명칭 대조. 세트 효과 없는 장비군. 절망은 사용자 지정 검색 별칭.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_hand_01",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_hand_01.webp",
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_parts_wuling02_hand_01.png"
+      ],
+      "source": "warfarin-rift-trekker",
+      "match": "item-id-candidate"
+    },
+    "pronunciations": {
+      "ko": "sim-yeon-eul geonneoneun ja boho jang-gab",
+      "ja": "toen purotekutaa",
+      "zh": "shè yuān hù shǒu"
+    },
+    "pronunciationMode": "preview"
+  },
+  {
+    "id": "wiki-gear-item_equip_t4_parts_wuling02_hand_06",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "심연을 건너는 자 중형 금속 장갑",
+      "ja": "渡淵ヘビーガントレット",
+      "zh": "涉渊重手甲",
+      "en": "Rift Trekker HVY Gauntlets"
+    },
+    "aliases": {
+      "ko": [
+        "절망",
+        "절망 중형 금속 장갑",
+        "심연을 건너는 자"
+      ],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-rift-trekker"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "와파린 위키 1.7의 4개 언어 장비 명칭 대조. 세트 효과 없는 장비군. 절망은 사용자 지정 검색 별칭.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_hand_06",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_hand_06.webp",
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_parts_wuling02_hand_06.png"
+      ],
+      "source": "warfarin-rift-trekker",
+      "match": "item-id-candidate"
+    },
+    "pronunciations": {
+      "ko": "sim-yeon-eul geonneoneun ja junghyeong geumsog jang-gab",
+      "ja": "toen hebii gantoretto",
+      "zh": "shè yuān zhòng shǒu jiǎ"
+    },
+    "pronunciationMode": "preview"
+  },
+  {
+    "id": "wiki-gear-item_equip_t4_parts_wuling02_hand_04",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "심연을 건너는 자 금속 장갑",
+      "ja": "渡淵ガントレット",
+      "zh": "涉渊手甲",
+      "en": "Rift Trekker Gauntlets"
+    },
+    "aliases": {
+      "ko": [
+        "절망",
+        "절망 금속 장갑",
+        "심연을 건너는 자"
+      ],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-rift-trekker"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "와파린 위키 1.7의 4개 언어 장비 명칭 대조. 세트 효과 없는 장비군. 절망은 사용자 지정 검색 별칭.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_hand_04",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_hand_04.webp",
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_parts_wuling02_hand_04.png"
+      ],
+      "source": "warfarin-rift-trekker",
+      "match": "item-id-candidate"
+    },
+    "pronunciations": {
+      "ko": "sim-yeon-eul geonneoneun ja geumsog jang-gab",
+      "ja": "toen gantoretto",
+      "zh": "shè yuān shǒu jiǎ"
+    },
+    "pronunciationMode": "preview"
+  },
+  {
+    "id": "wiki-gear-item_equip_t4_parts_wuling02_hand_05",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "심연을 건너는 자 경량 보호대",
+      "ja": "渡淵ライトハンドガード",
+      "zh": "涉渊轻裹手",
+      "en": "Rift Trekker LITE Wraps"
+    },
+    "aliases": {
+      "ko": [
+        "절망",
+        "절망 경량 보호대",
+        "심연을 건너는 자"
+      ],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-rift-trekker"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "와파린 위키 1.7의 4개 언어 장비 명칭 대조. 세트 효과 없는 장비군. 절망은 사용자 지정 검색 별칭.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_hand_05",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_hand_05.webp",
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_parts_wuling02_hand_05.png"
+      ],
+      "source": "warfarin-rift-trekker",
+      "match": "item-id-candidate"
+    },
+    "pronunciations": {
+      "ko": "sim-yeon-eul geonneoneun ja gyeonglyang bohodae",
+      "ja": "toen raito handogaado",
+      "zh": "shè yuān qīng guǒ shǒu"
+    },
+    "pronunciationMode": "preview"
+  },
+  {
+    "id": "wiki-gear-item_equip_t4_parts_wuling02_hand_02",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "심연을 건너는 자 장갑",
+      "ja": "渡淵グローブ",
+      "zh": "涉渊手套",
+      "en": "Rift Trekker Hands"
+    },
+    "aliases": {
+      "ko": [
+        "절망",
+        "절망 장갑",
+        "심연을 건너는 자"
+      ],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-rift-trekker"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "와파린 위키 1.7의 4개 언어 장비 명칭 대조. 세트 효과 없는 장비군. 절망은 사용자 지정 검색 별칭.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_hand_02",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_hand_02.webp",
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_parts_wuling02_hand_02.png"
+      ],
+      "source": "warfarin-rift-trekker",
+      "match": "item-id-candidate"
+    },
+    "pronunciations": {
+      "ko": "sim-yeon-eul geonneoneun ja jang-gab",
+      "ja": "toen guroobu",
+      "zh": "shè yuān shǒu tào"
+    },
+    "pronunciationMode": "preview"
+  },
+  {
+    "id": "wiki-gear-item_equip_t4_parts_wuling02_hand_03",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "심연을 건너는 자 보호대",
+      "ja": "渡淵ハンドガード",
+      "zh": "涉渊裹手",
+      "en": "Rift Trekker Wraps"
+    },
+    "aliases": {
+      "ko": [
+        "절망",
+        "절망 보호대",
+        "심연을 건너는 자"
+      ],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-rift-trekker"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "와파린 위키 1.7의 4개 언어 장비 명칭 대조. 세트 효과 없는 장비군. 절망은 사용자 지정 검색 별칭.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_hand_03",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_hand_03.webp",
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_parts_wuling02_hand_03.png"
+      ],
+      "source": "warfarin-rift-trekker",
+      "match": "item-id-candidate"
+    },
+    "pronunciations": {
+      "ko": "sim-yeon-eul geonneoneun ja bohodae",
+      "ja": "toen handogaado",
+      "zh": "shè yuān guǒ shǒu"
+    },
+    "pronunciationMode": "preview"
+  },
+  {
+    "id": "wiki-gear-item_equip_t4_parts_wuling02_edc_01",
+    "category": "equipment",
+    "subcategory": "부품",
+    "names": {
+      "ko": "심연을 건너는 자 방탄 방어구",
+      "ja": "渡淵装甲板",
+      "zh": "涉渊护甲板",
+      "en": "Rift Trekker Armor Slab"
+    },
+    "aliases": {
+      "ko": [
+        "절망",
+        "절망 방탄 방어구",
+        "심연을 건너는 자"
+      ],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-rift-trekker"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "와파린 위키 1.7의 4개 언어 장비 명칭 대조. 세트 효과 없는 장비군. 절망은 사용자 지정 검색 별칭.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_edc_01",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_edc_01.webp",
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_parts_wuling02_edc_01.png"
+      ],
+      "source": "warfarin-rift-trekker",
+      "match": "item-id-candidate"
+    },
+    "pronunciations": {
+      "ko": "sim-yeon-eul geonneoneun ja bangtan bangeogu",
+      "ja": "toen soukouban",
+      "zh": "shè yuān hù jiǎ bǎn"
+    },
+    "pronunciationMode": "preview"
+  },
+  {
+    "id": "wiki-gear-item_equip_t4_parts_wuling02_edc_02",
+    "category": "equipment",
+    "subcategory": "부품",
+    "names": {
+      "ko": "심연을 건너는 자 검날",
+      "ja": "渡淵白刃",
+      "zh": "涉渊白刃",
+      "en": "Rift Trekker Silver Blade"
+    },
+    "aliases": {
+      "ko": [
+        "절망",
+        "절망 검날",
+        "심연을 건너는 자"
+      ],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-rift-trekker"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "와파린 위키 1.7의 4개 언어 장비 명칭 대조. 세트 효과 없는 장비군. 절망은 사용자 지정 검색 별칭.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_edc_02",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_edc_02.webp",
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_parts_wuling02_edc_02.png"
+      ],
+      "source": "warfarin-rift-trekker",
+      "match": "item-id-candidate"
+    },
+    "pronunciations": {
+      "ko": "sim-yeon-eul geonneoneun ja geomnal",
+      "ja": "toen hakujin",
+      "zh": "shè yuān báirèn"
+    },
+    "pronunciationMode": "preview"
+  },
+  {
+    "id": "wiki-gear-item_equip_t4_parts_wuling02_edc_03",
+    "category": "equipment",
+    "subcategory": "부품",
+    "names": {
+      "ko": "심연을 건너는 자 암석 파쇄추",
+      "ja": "渡淵破岩錐",
+      "zh": "涉渊破岩锥",
+      "en": "Rift Trekker Rock Pick"
+    },
+    "aliases": {
+      "ko": [
+        "절망",
+        "절망 암석 파쇄추",
+        "심연을 건너는 자"
+      ],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-rift-trekker"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "와파린 위키 1.7의 4개 언어 장비 명칭 대조. 세트 효과 없는 장비군. 절망은 사용자 지정 검색 별칭.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_edc_03",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_edc_03.webp",
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_parts_wuling02_edc_03.png"
+      ],
+      "source": "warfarin-rift-trekker",
+      "match": "item-id-candidate"
+    },
+    "pronunciations": {
+      "ko": "sim-yeon-eul geonneoneun ja amseog paswaechu",
+      "ja": "toen hagan sui",
+      "zh": "shè yuān pò yán zhuī"
     },
     "pronunciationMode": "preview"
   }
