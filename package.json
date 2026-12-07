@@ -1,15 +1,13 @@
 {
   "name": "endfield-dictionary",
-  "version": "1.0.1",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "build:data": "node scripts/prepare-data.mjs && node scripts/add-industry.mjs && node scripts/add-wiki-catalog.mjs && node scripts/add-client-items.mjs && node scripts/add-localized-catalog.mjs && node scripts/add-thumbnails.mjs && node scripts/review-catalog.mjs && node scripts/complete-locales.mjs && node scripts/reorganize-catalog.mjs && python scripts/add-pronunciation.py && node scripts/validate-data.mjs",
+    "build:data": "node scripts/prepare-data.mjs && node scripts/add-industry.mjs && node scripts/add-wiki-catalog.mjs && node scripts/add-client-items.mjs && node scripts/add-localized-catalog.mjs && node scripts/add-thumbnails.mjs && node scripts/review-catalog.mjs && node scripts/update-catalog-1.7.mjs && node scripts/review-classification-1.7.mjs && node scripts/validate-data.mjs",
     "validate": "node scripts/validate-data.mjs",
     "check:js": "node --check web/js/app.js && node --check web/js/i18n.js && node --check web/js/settings.js",
     "smoke:http": "node scripts/smoke-http.mjs",
-    "check": "npm run check:js && npm run validate && node scripts/check-category-rework.mjs && npm run smoke:http",
-    "build:pronunciation": "python scripts/add-pronunciation.py",
-    "build:pronunciation:preview": "python scripts/add-pronunciation.py --offline-preview"
+    "check": "npm run check:js && npm run validate && npm run smoke:http"
   }
 }

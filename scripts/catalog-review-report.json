@@ -1,5 +1,5 @@
 {
-  "total": 1910,
+  "total": 1895,
   "renamed": 4,
   "changes": [
     {
@@ -25,98 +25,98 @@
   "facilityCatalogSize": 112,
   "catalogMissing": [],
   "counts": {
+    "operator": {
+      "total": 36,
+      "images": 35,
+      "complete": 36
+    },
     "class": {
       "total": 11,
       "images": 0,
       "complete": 11
-    },
-    "content": {
-      "total": 11,
-      "images": 0,
-      "complete": 11
-    },
-    "currency": {
-      "total": 23,
-      "images": 21,
-      "complete": 23
-    },
-    "enemy": {
-      "total": 95,
-      "images": 0,
-      "complete": 95
-    },
-    "equipment": {
-      "total": 250,
-      "images": 250,
-      "complete": 250
-    },
-    "facility": {
-      "total": 217,
-      "images": 208,
-      "complete": 217
-    },
-    "industry": {
-      "total": 16,
-      "images": 4,
-      "complete": 16
-    },
-    "item": {
-      "total": 342,
-      "images": 342,
-      "complete": 342
     },
     "lore": {
       "total": 7,
       "images": 0,
       "complete": 7
     },
-    "material": {
-      "total": 362,
-      "images": 333,
-      "complete": 362
+    "industry": {
+      "total": 16,
+      "images": 4,
+      "complete": 16
     },
-    "medal": {
-      "total": 115,
-      "images": 115,
-      "complete": 115
-    },
-    "operator": {
-      "total": 36,
-      "images": 35,
-      "complete": 36
-    },
-    "recipe": {
-      "total": 146,
-      "images": 146,
-      "complete": 146
+    "facility": {
+      "total": 217,
+      "images": 208,
+      "complete": 216
     },
     "recruitment": {
       "total": 24,
       "images": 22,
       "complete": 24
     },
+    "set": {
+      "total": 24,
+      "images": 24,
+      "complete": 24
+    },
+    "equipment": {
+      "total": 235,
+      "images": 235,
+      "complete": 235
+    },
+    "content": {
+      "total": 11,
+      "images": 0,
+      "complete": 11
+    },
     "resource": {
       "total": 35,
       "images": 35,
       "complete": 35
     },
-    "set": {
-      "total": 24,
-      "images": 24,
-      "complete": 24
+    "material": {
+      "total": 362,
+      "images": 333,
+      "complete": 346
+    },
+    "currency": {
+      "total": 23,
+      "images": 21,
+      "complete": 23
+    },
+    "weapon": {
+      "total": 86,
+      "images": 71,
+      "complete": 86
     },
     "story": {
       "total": 110,
       "images": 105,
       "complete": 110
     },
-    "weapon": {
-      "total": 86,
-      "images": 71,
-      "complete": 86
+    "item": {
+      "total": 342,
+      "images": 342,
+      "complete": 342
+    },
+    "recipe": {
+      "total": 146,
+      "images": 146,
+      "complete": 146
+    },
+    "medal": {
+      "total": 115,
+      "images": 115,
+      "complete": 115
+    },
+    "enemy": {
+      "total": 95,
+      "images": 0,
+      "complete": 95
     }
   },
-  "missingLocaleRows": 0,
+  "missingLocaleRows": 17,
   "missingImageRows": 199,
   "notes": "Image candidate URLs do not guarantee HTTP availability. SKPORT dynamic list not readable. 112 Warfarin facility names matched; no direct SKPORT completeness claim."
 }

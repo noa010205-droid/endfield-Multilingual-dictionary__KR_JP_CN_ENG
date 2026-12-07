@@ -1,0 +1,3426 @@
+{
+  "before": 2062,
+  "after": 2094,
+  "legacyReviewed": 146,
+  "legacyCurrent": 113,
+  "legacyClientOnly": 25,
+  "legacyUnconfirmed": 8,
+  "categoryChanges": [
+    {
+      "id": "legacy-class-heat-043",
+      "name": "열기",
+      "en": "Heat",
+      "from": "class",
+      "to": "element"
+    },
+    {
+      "id": "legacy-class-cryo-044",
+      "name": "냉기",
+      "en": "Cryo",
+      "from": "class",
+      "to": "element"
+    },
+    {
+      "id": "legacy-class-electric-045",
+      "name": "전기",
+      "en": "Electric",
+      "from": "class",
+      "to": "element"
+    },
+    {
+      "id": "legacy-class-nature-046",
+      "name": "자연",
+      "en": "Nature",
+      "from": "class",
+      "to": "element"
+    },
+    {
+      "id": "legacy-class-physical-047",
+      "name": "물리",
+      "en": "Physical",
+      "from": "class",
+      "to": "element"
+    },
+    {
+      "id": "legacy-lore-talos-ii-049",
+      "name": "탈로스 II",
+      "en": "Talos-II",
+      "from": "lore",
+      "to": "region"
+    },
+    {
+      "id": "legacy-lore-automated-industry-complex-aic-054",
+      "name": "통합 공업 시스템",
+      "en": "Automated Industry Complex (AIC)",
+      "from": "lore",
+      "to": "industry"
+    },
+    {
+      "id": "legacy-industry-valley-iv-055",
+      "name": "4번 협곡",
+      "en": "Valley IV",
+      "from": "industry",
+      "to": "region"
+    },
+    {
+      "id": "legacy-industry-wuling-056",
+      "name": "무릉",
+      "en": "Wuling",
+      "from": "industry",
+      "to": "region"
+    },
+    {
+      "id": "legacy-industry-origin-lodespring-057",
+      "name": "광맥 구역",
+      "en": "Origin Lodespring",
+      "from": "industry",
+      "to": "region"
+    },
+    {
+      "id": "legacy-industry-sky-king-flats-construction-site-058",
+      "name": "천왕 평지 건설 지원소",
+      "en": "Sky King Flats Construction Site",
+      "from": "industry",
+      "to": "region"
+    },
+    {
+      "id": "legacy-industry-blueprint-059",
+      "name": "청사진",
+      "en": "Blueprint",
+      "from": "industry",
+      "to": "recipe"
+    },
+    {
+      "id": "legacy-industry-system-blueprint-060",
+      "name": "시스템 청사진",
+      "en": "System Blueprint",
+      "from": "industry",
+      "to": "recipe"
+    },
+    {
+      "id": "legacy-industry-cuprium-ore-066",
+      "name": "적동 광석",
+      "en": "Cuprium Ore",
+      "from": "industry",
+      "to": "resource"
+    },
+    {
+      "id": "legacy-industry-essence-067",
+      "name": "기질",
+      "en": "Essence",
+      "from": "industry",
+      "to": "essence"
+    },
+    {
+      "id": "legacy-industry-stock-redistribution-068",
+      "name": "물자 관리",
+      "en": "Stock Redistribution",
+      "from": "industry",
+      "to": "shop"
+    },
+    {
+      "id": "legacy-industry-depot-node-069",
+      "name": "저장고 노드",
+      "en": "Depot Node",
+      "from": "industry",
+      "to": "facility"
+    },
+    {
+      "id": "legacy-industry-environment-monitoring-070",
+      "name": "환경 관측",
+      "en": "Environment Monitoring",
+      "from": "industry",
+      "to": "content"
+    },
+    {
+      "id": "legacy-industry-aurylene-072",
+      "name": "오리렌",
+      "en": "Aurylene",
+      "from": "industry",
+      "to": "resource"
+    },
+    {
+      "id": "legacy-industry-sanity-073",
+      "name": "이성",
+      "en": "Sanity",
+      "from": "industry",
+      "to": "currency"
+    },
+    {
+      "id": "legacy-industry-sanity-meds-074",
+      "name": "이성 약제",
+      "en": "Sanity Meds",
+      "from": "industry",
+      "to": "item"
+    },
+    {
+      "id": "legacy-industry-oroberyl-075",
+      "name": "오로베릴",
+      "en": "Oroberyl",
+      "from": "industry",
+      "to": "currency"
+    },
+    {
+      "id": "cuprium-part",
+      "name": "적동 부품",
+      "en": "Cuprium Part",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "cuprium-ingot",
+      "name": "적동 조각",
+      "en": "Cuprium",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "origocrust",
+      "name": "오리고 크러스트",
+      "en": "Origocrust",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "hetonite-part",
+      "name": "혁동 부품",
+      "en": "Hetonite Part",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-originium-powder",
+      "name": "오리지늄 가루",
+      "en": "Originium Powder",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-ferrium-part",
+      "name": "페리움 부품",
+      "en": "Ferrium Part",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-amethyst-fiber",
+      "name": "자수정 섬유",
+      "en": "Amethyst Fiber",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-ground-citrome-powder",
+      "name": "고운 시트론 가루",
+      "en": "Ground Citrome Powder",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-siegeknuckles-gauntlets",
+      "name": "파괴자의 권갑",
+      "en": "Siegeknuckles Gauntlets",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "wiki-item-t-cuprium",
+      "name": "회형 적동",
+      "en": "T-Cuprium",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-t-cuprium-part",
+      "name": "회형 적동 부품",
+      "en": "T-Cuprium Part",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-cuprium-solution",
+      "name": "적동 용액",
+      "en": "Cuprium Solution",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-cuprium-bottle",
+      "name": "적동 병",
+      "en": "Cuprium Bottle",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-xiranite-component",
+      "name": "식양 장비 부품",
+      "en": "Xiranite Component",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-ferrium",
+      "name": "페리움 조각",
+      "en": "Ferrium",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-carbon",
+      "name": "카본 조각",
+      "en": "Carbon",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-carbon-powder",
+      "name": "카본 가루",
+      "en": "Carbon Powder",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-ferrium-powder",
+      "name": "페리움 가루",
+      "en": "Ferrium Powder",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-flour",
+      "name": "밀가루",
+      "en": "Flour",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-xiranite",
+      "name": "식양",
+      "en": "Xiranite",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-cryston-fiber",
+      "name": "크리스톤 섬유",
+      "en": "Cryston Fiber",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-steel",
+      "name": "강철 조각",
+      "en": "Steel",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-xircon",
+      "name": "양정",
+      "en": "Xircon",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-heavy-xiranite",
+      "name": "중식양",
+      "en": "Heavy Xiranite",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-luminarite",
+      "name": "명형 식양",
+      "en": "Luminarite",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-turbidarite",
+      "name": "회형 식양",
+      "en": "Turbidarite",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-equprium",
+      "name": "형동",
+      "en": "Equprium",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-equiranite",
+      "name": "형식양",
+      "en": "Equiranite",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-cupkg-luminarite-component",
+      "name": "적동 명양 부품",
+      "en": "CuPKG Luminarite Component",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-cupkg-heavy-ic",
+      "name": "적동 중장갑 부품",
+      "en": "CuPKG Heavy IC",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-ground-pepper",
+      "name": "고춧가루",
+      "en": "Ground Pepper",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-starch",
+      "name": "전분",
+      "en": "Starch",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-sugar",
+      "name": "설탕",
+      "en": "Sugar",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-seed-oil",
+      "name": "유채기름",
+      "en": "Seed Oil",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-spice-mix-130",
+      "name": "백삼십향",
+      "en": "Spice Mix 130",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-bumper-speed",
+      "name": "가속 팽지박",
+      "en": "Bumper-Speed",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-bumper-supreme",
+      "name": "진품 팽지박",
+      "en": "Bumper-Supreme",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-pingtuber-leaf-powder",
+      "name": "납작 감자 잎 가루",
+      "en": "Pingtuber Leaf Powder",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-ballpea-pod-powder",
+      "name": "둥근 콩 껍질 가루",
+      "en": "Ballpea Pod Powder",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-hetonite-bottle",
+      "name": "혁동 병",
+      "en": "Hetonite Bottle",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-cuprium-canister",
+      "name": "적동 내압 캔",
+      "en": "Cuprium Canister",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-hc-wuling-battery",
+      "name": "대용량 무릉 배터리",
+      "en": "HC Wuling Battery",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-amethyst-part",
+      "name": "자수정 부품",
+      "en": "Amethyst Part",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-cryston-part",
+      "name": "크리스톤 부품",
+      "en": "Cryston Part",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-experimental-heavy-xiranite-part",
+      "name": "실험용 중식양 부품",
+      "en": "Experimental Heavy Xiranite Part",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-experimental-xiran-hue-atomizer",
+      "name": "실험용 옥동 발산기",
+      "en": "Experimental Xiran-Hue Atomizer",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-xiranite-gourd",
+      "name": "식양 호리병",
+      "en": "Xiranite Gourd",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-xiranite-jade-gourd",
+      "name": "식양 옥 호리병",
+      "en": "Xiranite Jade Gourd",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-experimental-heavy-xiranite-bottle",
+      "name": "실험용 중식양 병",
+      "en": "Experimental Heavy Xiranite Bottle",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-experimental-heavy-xiranite-bottle-yazhen-solution",
+      "name": "실험용 중식양 병",
+      "en": "Experimental Heavy Xiranite Bottle (Yazhen Solution)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-proto-cuprium-frame",
+      "name": "실험용 구리 골격",
+      "en": "Proto Cuprium Frame",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-proto-xiran-cuprium-frame",
+      "name": "실험용 식양 구리 골격",
+      "en": "Proto Xiran-Cuprium Frame",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-xiranite-chubby-lung",
+      "name": "식양 드래곤 버블",
+      "en": "Xiranite Chubby Lung",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-heavy-xiranite-chubby-lung",
+      "name": "중식양 드래곤 버블",
+      "en": "Heavy Xiranite Chubby Lung",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-proto-xiranite",
+      "name": "실험용 식양 덩어리",
+      "en": "Proto Xiranite",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "wiki-item-aic-proto-heavy-xiranite",
+      "name": "실험용 중식양 덩어리",
+      "en": "Proto Heavy Xiranite",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-aketine",
+      "name": "아케톤",
+      "en": "Aketine",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "endfieldgg-recipes-aketine-powder",
+      "name": "아케톤 가루",
+      "en": "Aketine Powder",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-aketine-seed",
+      "name": "아케톤 씨앗",
+      "en": "Aketine Seed",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "endfieldgg-recipes-amber-rice-seed",
+      "name": "금석벼 씨앗",
+      "en": "Amber Rice Seeds",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "endfieldgg-recipes-amethyst-bottle",
+      "name": "자수정 병",
+      "en": "Amethyst Bottle",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-amethyst-component",
+      "name": "자수정 장비 부품",
+      "en": "Amethyst Component",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-amethyst-powder",
+      "name": "자수정 가루",
+      "en": "Amethyst Powder",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-arts-tube",
+      "name": "아츠를 각인한 금속 병",
+      "en": "Arts Tube",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-arts-vial",
+      "name": "아츠를 각인한 병",
+      "en": "Arts Vial",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-bizarro-chili",
+      "name": "이상한 고기 소스",
+      "en": "Bizarro Chili",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-buck-capsule-a",
+      "name": "메밀꽃 치유 캡슐(대)",
+      "en": "Buck Capsule [A]",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-buck-capsule-b",
+      "name": "메밀꽃 치유 캡슐(중)",
+      "en": "Buck Capsule [B]",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-buck-capsule-c",
+      "name": "메밀꽃 치유 캡슐",
+      "en": "Buck Capsule [C]",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-buckflower-powder",
+      "name": "메밀꽃 가루",
+      "en": "Buckflower Powder",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-buckpill-rf",
+      "name": "메밀꽃 회복제(특)",
+      "en": "Buckpill [Rf.]",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-bumper-rich",
+      "name": "팽지박",
+      "en": "Bumper-Rich",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-canned-citrome-a",
+      "name": "시트론 통조림(대)",
+      "en": "Canned Citrome [A]",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-canned-citrome-b",
+      "name": "시트론 통조림(중)",
+      "en": "Canned Citrome [B]",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-canned-citrome-c",
+      "name": "시트론 통조림",
+      "en": "Canned Citrome [C]",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-cartilage-tack",
+      "name": "연골 과자",
+      "en": "Cartilage Tack",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-chubby-lung-jellied-greens",
+      "name": "드래곤 버블 채소 젤리",
+      "en": "Chubby Lung Jellied Greens",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-citromix",
+      "name": "다크 시트론 가루",
+      "en": "Citromix",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-citromix-l",
+      "name": "시트론 혼합제(대)",
+      "en": "Citromix [L]",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-citromix-rf",
+      "name": "시트론 혼합제(특)",
+      "en": "Citromix [Rf.]",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-citromix-s",
+      "name": "시트론 혼합제(소)",
+      "en": "Citromix [S]",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-cosmo-melto-jelly",
+      "name": "스타 퓨전 젤리",
+      "en": "Cosmo-Melto Jelly",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-cryston-bottle",
+      "name": "크리스톤 병",
+      "en": "Cryston Bottle",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-cryston-component",
+      "name": "크리스톤 장비 부품",
+      "en": "Cryston Component",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-cryston-powder",
+      "name": "크리스톤 가루",
+      "en": "Cryston Powder",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-dense-carbon-powder",
+      "name": "고밀도 카본 가루",
+      "en": "Dense Carbon Powder",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-dense-ferrium-powder",
+      "name": "고밀도 페리움 가루",
+      "en": "Dense Ferrium Powder",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-dense-originium-powder",
+      "name": "고밀도 오리지늄 가루",
+      "en": "Dense Originium Powder",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-dense-origocrust-powder",
+      "name": "고밀도 오리고 크러스트 가루",
+      "en": "Dense Origocrust Powder",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-edible-denstack",
+      "name": "식용 지옥의 용광로",
+      "en": "Edible Denstack",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-ferrium-bottle",
+      "name": "페리움 병",
+      "en": "Ferrium Bottle",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-ferrium-component",
+      "name": "페리움 장비 부품",
+      "en": "Ferrium Component",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-firebuckle-powder",
+      "name": "화염 메밀꽃 가루",
+      "en": "Firebuckle Powder",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-fluffed-jincao-powder",
+      "name": "우거진 금초 가루",
+      "en": "Fluffed Jincao Powder",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-fortifying-infusion",
+      "name": "원기 회복 탕약",
+      "en": "Fortifying Infusion",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-garden-fried-rice",
+      "name": "채소 볶음밥",
+      "en": "Garden Fried Rice",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-ginseng-meat-stew",
+      "name": "푹 삶은 갈비 미삼탕",
+      "en": "Ginseng Meat Stew",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-ground-buckflower-powder",
+      "name": "고운 메밀꽃 가루",
+      "en": "Ground Buckflower Powder",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-handmade-weirdrop",
+      "name": "이상한 수제 사탕",
+      "en": "Handmade Weirdrop",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-hazefyre-blossom",
+      "name": "안갯불에 물든 꽃",
+      "en": "Hazefyre Blossom",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-hc-valley-battery",
+      "name": "대용량 협곡 배터리",
+      "en": "HC Valley Battery",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-hub-emergency-ration",
+      "name": "거점 지역의 비상식량",
+      "en": "Hub Emergency Ration",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-instant-bone-soup",
+      "name": "즉석 곰탕",
+      "en": "Instant Bone Soup",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-jakub-s-legacy",
+      "name": "제이컵의 유산",
+      "en": "Jakub's Legacy",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-jincao",
+      "name": "금초",
+      "en": "Jincao",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "endfieldgg-recipes-jincao-drink",
+      "name": "금초 청량음료",
+      "en": "Jincao Drink",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-jincao-infusion",
+      "name": "금초 냉차(대)",
+      "en": "Jincao Infusion",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-jincao-powder",
+      "name": "금초 가루",
+      "en": "Jincao Powder",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-jincao-seed",
+      "name": "금초 씨앗",
+      "en": "Jincao Seed",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "endfieldgg-recipes-jincao-solution",
+      "name": "금초 용액",
+      "en": "Jincao Solution",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-jincao-tisane",
+      "name": "금초 냉차",
+      "en": "Jincao Tisane",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-kunst-tube",
+      "name": "아츠가 부여된 금속 병",
+      "en": "Kunst Tube",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-kunst-vial",
+      "name": "아츠가 부여된 병",
+      "en": "Kunst Vial",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-lc-valley-battery",
+      "name": "저용량 협곡 배터리",
+      "en": "LC Valley Battery",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-lc-wuling-battery",
+      "name": "저용량 무릉 배터리",
+      "en": "LC Wuling Battery",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-liquid-xiranite",
+      "name": "액체 식양",
+      "en": "Liquid Xiranite",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-meat-stir-fry",
+      "name": "매운 볶음 고기",
+      "en": "Meat Stir-Fry",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-meaty-buckflower-stew",
+      "name": "대체육 메밀꽃 볶음",
+      "en": "Meaty Buckflower Stew",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-mini-honey-slugpudding",
+      "name": "꿀벌레 푸딩",
+      "en": "Mini Honey Slugpudding",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-mini-sugar-painting",
+      "name": "작은 설탕 그림",
+      "en": "Mini Sugar Painting",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-mystery-soda",
+      "name": "신비한 탄산음료",
+      "en": "Mystery Soda",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-old-man-john-s-burger",
+      "name": "존 어르신의 햄버거",
+      "en": "Old Man John's Burger",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-origocrust-powder",
+      "name": "오리고 크러스트 가루",
+      "en": "Origocrust Powder",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-packed-origocrust",
+      "name": "정련된 오리고 크러스트",
+      "en": "Packed Origocrust",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-pan-fried-double-crisp",
+      "name": "기름 폭발 볶음",
+      "en": "Pan-Fried Double Crisp",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-perplexing-medication",
+      "name": "혼란의 약제",
+      "en": "Perplexing Medication",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-pulled-slug-meat",
+      "name": "손으로 찢은 벌레 고기",
+      "en": "Pulled Slug Meat",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-redjade-ginseng-seed",
+      "name": "홍옥 인삼 씨앗",
+      "en": "Redjade Ginseng Seeds",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "endfieldgg-recipes-reed-rye-seed",
+      "name": "회보리 씨앗",
+      "en": "Reed Rye Seeds",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "endfieldgg-recipes-sandleaf",
+      "name": "샌드리프",
+      "en": "Sandleaf",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "endfieldgg-recipes-sandleaf-powder",
+      "name": "샌드리프 가루",
+      "en": "Sandleaf Powder",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-sandleaf-seed",
+      "name": "샌드리프 씨앗",
+      "en": "Sandleaf Seed",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "endfieldgg-recipes-sc-valley-battery",
+      "name": "중용량 협곡 배터리",
+      "en": "SC Valley Battery",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-secret-stimulating-tisane",
+      "name": "비법의 성신차",
+      "en": "Secret Stimulating Tisane",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-ses-qa-style-fillet",
+      "name": "세쉬카풍 스테이크",
+      "en": "Seš'qa Style Fillet",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-simmered-xiranite-ball",
+      "name": "삶은 식양 완자",
+      "en": "Simmered Xiranite Ball",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-simple-pain-relief-salve",
+      "name": "간편 진통 연고",
+      "en": "Simple Pain Relief Salve",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-sod-turning-meat-soup",
+      "name": "개업일 고깃국",
+      "en": "Sod-Turning Meat Soup",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-stabilized-carbon",
+      "name": "안정된 카본 조각",
+      "en": "Stabilized Carbon",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-steel-bottle",
+      "name": "강철 병",
+      "en": "Steel Bottle",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-steel-part",
+      "name": "강철 부품",
+      "en": "Steel Part",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-stew-meeting",
+      "name": "고기들의 회의",
+      "en": "Stew Meeting",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-superhot-fruit-preserves",
+      "name": "매운 절임 과일",
+      "en": "Superhot Fruit Preserves",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-superhot-slug-gratin",
+      "name": "매운 원석충 구이",
+      "en": "Superhot Slug Gratin",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-tartpepper-seed",
+      "name": "쓴맛 나는 고추 씨앗",
+      "en": "Tartpepper Seeds",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "endfieldgg-recipes-thorny-yazhen-powder",
+      "name": "가시 야침 가루",
+      "en": "Thorny Yazhen Powder",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-valley-pie",
+      "name": "협곡 파이",
+      "en": "Valley Pie",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-wuling-flame-boyance",
+      "name": "무릉 볶음",
+      "en": "Wuling Flame-Boyance",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-wuling-fried-rice",
+      "name": "무릉 볶음밥",
+      "en": "Wuling Fried Rice",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-yazhen",
+      "name": "야침",
+      "en": "Yazhen",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "endfieldgg-recipes-yazhen-powder",
+      "name": "야침 가루",
+      "en": "Yazhen Powder",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-yazhen-seed",
+      "name": "야침 씨앗",
+      "en": "Yazhen Seeds",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "endfieldgg-recipes-yazhen-solution",
+      "name": "야침 용액",
+      "en": "Yazhen Solution",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-yazhen-spray-l",
+      "name": "야침 스프레이(대)",
+      "en": "Yazhen Spray [L]",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-yazhen-spray-s",
+      "name": "야침 스프레이",
+      "en": "Yazhen Spray [S]",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "endfieldgg-recipes-yazhen-syringe-c",
+      "name": "야침 주사약",
+      "en": "Yazhen Syringe [C]",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "client-item-item_expcard_stage1_high",
+      "name": "고급 작전 기록",
+      "en": "Advanced Combat Record",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_expcard_stage1_low",
+      "name": "초급 작전 기록",
+      "en": "Elementary Combat Record",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_expcard_stage1_mid",
+      "name": "중급 작전 기록",
+      "en": "Intermediate Combat Record",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_expcard_stage2_high",
+      "name": "고급 인지 매개체",
+      "en": "Advanced Cognitive Carrier",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_expcard_stage2_low",
+      "name": "초급 인지 매개체",
+      "en": "Elementary Cognitive Carrier",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_activity_xiranite_bottle",
+      "name": "실험용 식양 병",
+      "en": "Experimental Xiranite Bottle",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "client-item-item_activity_xiranite_cmpt",
+      "name": "실험용 식양 부품",
+      "en": "Experimental Xiranite Part",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "client-item-item_copper_enr",
+      "name": "혁동 조각",
+      "en": "Hetonite",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "client-item-item_copper_powder",
+      "name": "적동 가루",
+      "en": "Cuprium Powder",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "client-item-item_drop_agdisk_1",
+      "name": "전도 초상석",
+      "en": "Conductive Effigy Stone",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_agfly_1",
+      "name": "구멍이 뚫린 이향석",
+      "en": "Hollow Aggagrit",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_agmelee_1",
+      "name": "굳은 상태의 이향석",
+      "en": "Hard Aggagrit",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_agrange_1",
+      "name": "활성 상태의 이향석",
+      "en": "Energized Aggagrit",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_agshield_1",
+      "name": "천연 결정 덩어리",
+      "en": "Natural Chrysopolis Ingot",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_dog_1",
+      "name": "비스트의 고기",
+      "en": "Fillet",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_erhound_1",
+      "name": "향이 강한 육포",
+      "en": "Pungent Jerky",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_ethillu_1",
+      "name": "메아리의 먼지",
+      "en": "Echoing Dust",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_firebat_1",
+      "name": "특수 기름",
+      "en": "Chromatic Lipids",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_hsbear_1",
+      "name": "하울러비스트의 털 묶음",
+      "en": "Howlerbeast Braid",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_hscrane_1",
+      "name": "죽림충 번데기",
+      "en": "Grovenymph Pupa",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_hsfly_1",
+      "name": "수등충 등추",
+      "en": "Waterlamp Glowbulb",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_hshog_1",
+      "name": "프릭비스트의 내장",
+      "en": "Quillbeast Liver",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_hsmino_1",
+      "name": "청파죽령",
+      "en": "Qingbo Bamboo Chimes",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_hsmob_1",
+      "name": "파릇파릇한 죽순",
+      "en": "Young Bamboo Sprout",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_hstiger_1",
+      "name": "레이커비스트의 긴 털",
+      "en": "Rakerbeast Longfur",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_hvybow_1",
+      "name": "대형 안개의 쇠뇌",
+      "en": "Haze-Soaked Ballista",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_jzmonk_1",
+      "name": "백년 숙성 진피",
+      "en": "Century Rind",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_lbmob_1",
+      "name": "풀 씨앗 가루",
+      "en": "Powdered Grass Seed",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_lbshamman_1",
+      "name": "연골 분말",
+      "en": "Cartilage Bit",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_lbshield_1",
+      "name": "쓴맛 나는 밀가루",
+      "en": "Bitter Flour",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_lbtough_1",
+      "name": "산산조각 난 도끼날",
+      "en": "Shattered Axe Blade",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_mimicw_1",
+      "name": "니드웜의 수염",
+      "en": "Nidwyrm Whiskers",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_sandb_1",
+      "name": "큰 도끼뿔",
+      "en": "Axehorn",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_slimeml_1",
+      "name": "벌레의 고기",
+      "en": "Slug Meat",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_wgabyss_1",
+      "name": "속성 발효주",
+      "en": "Instant Vintage",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_wgshoal_1",
+      "name": "검고 달콤한 물",
+      "en": "Black Treacle",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_wgslime_1",
+      "name": "진득한 물",
+      "en": "Resilient Water",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_drop_wgthorns_1",
+      "name": "천연 탄산수",
+      "en": "Natural Sparkling Water",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_equip_script_4_1",
+      "name": "적동 장비 부품",
+      "en": "Cuprium Component",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "client-item-item_equip_script_4_2",
+      "name": "혁동 장비 부품",
+      "en": "Hetonite Component",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "client-item-item_liquid_acid",
+      "name": "산성 침적물",
+      "en": "Precipitation Acid",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_liquid_copper_enr",
+      "name": "혁동 용액",
+      "en": "Hetonite Solution",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "client-item-item_liquid_sewage",
+      "name": "오염수",
+      "en": "Sewage",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "client-item-item_liquid_water",
+      "name": "청정수",
+      "en": "Clean Water",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_liquid_xiranite_enr",
+      "name": "액체 중식양",
+      "en": "Liquid Heavy Xiranite",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "client-item-item_liquid_xiranite_lowpoly",
+      "name": "불활성 양정 폐액",
+      "en": "Inert Xircon Effluent",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "client-item-item_muck_feces_1",
+      "name": "버든비스트의 배설물",
+      "en": "Burdo-Muck",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_originium_ore",
+      "name": "오리지늄 광물",
+      "en": "Originium Ore",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_plant_crylplant_1_1",
+      "name": "칼코덴드라",
+      "en": "Kalkodendra",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_plant_crylplant_1_2",
+      "name": "크리소덴드라",
+      "en": "Chrysodendra",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_plant_crylplant_1_3",
+      "name": "비트로덴드라",
+      "en": "Vitrodendra",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_plant_crylplant_2_1",
+      "name": "침식된 옥 잎",
+      "en": "Blighted Jadeleaf",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_plant_crylplant_2_2",
+      "name": "바위아겔로스 잎",
+      "en": "False Aggela",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_plant_grass_spc_1",
+      "name": "우거진 금초",
+      "en": "Fluffed Jincao",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_plant_grass_spc_2",
+      "name": "가시 야침",
+      "en": "Thorny Yazhen",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_plant_moss_spc_1",
+      "name": "화염 메밀꽃",
+      "en": "Firebuckle",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_plant_mushroom_1_1",
+      "name": "연한 붉은 기둥 버섯",
+      "en": "Pink Bolete",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_plant_mushroom_1_2",
+      "name": "보통 붉은 기둥 버섯",
+      "en": "Red Bolete",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_plant_mushroom_1_3",
+      "name": "진한 붉은 기둥 버섯",
+      "en": "Ruby Bolete",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_plant_mushroom_2_1",
+      "name": "피버섯",
+      "en": "Bloodcap",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_plant_mushroom_2_2",
+      "name": "스타게이트 버섯",
+      "en": "Cosmagaric",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_plant_sp_1",
+      "name": "회보리",
+      "en": "Reed Rye",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_plant_sp_2",
+      "name": "쓴맛 나는 고추",
+      "en": "Tartpepper",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_plant_sp_3",
+      "name": "홍옥 인삼",
+      "en": "Redjade Ginseng",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_plant_sp_4",
+      "name": "금석벼",
+      "en": "Amber Rice",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_plant_spcstone_1_1",
+      "name": "연한 흑암석",
+      "en": "Kalkonyx",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_plant_spcstone_1_2",
+      "name": "일반 흑암석",
+      "en": "Auronyx",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_plant_spcstone_1_3",
+      "name": "진한 흑암석",
+      "en": "Umbronyx",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_plant_spcstone_2_1",
+      "name": "화염석",
+      "en": "Igneosite",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_plant_spcstone_2_2",
+      "name": "무릉석",
+      "en": "Wulingstone",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_plant_tundra_insect_1",
+      "name": "야광 풍뎅이",
+      "en": "Glowbug",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_plant_tundra_insect_2",
+      "name": "화염 풍뎅이",
+      "en": "Scorchbug",
+      "from": "material",
+      "to": "resource"
+    },
+    {
+      "id": "client-item-item_plant_tundra_insect_powder_1",
+      "name": "야광 풍뎅이 가루",
+      "en": "Glowbug Powder",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "client-item-item_plant_tundra_insect_powder_2",
+      "name": "화염 풍뎅이 가루",
+      "en": "Scorchbug Powder",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "client-item-item_proc_battery_5",
+      "name": "중용량 무릉 배터리",
+      "en": "SC Wuling Battery",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "client-item-item_xiranite_lowpoly",
+      "name": "경양정",
+      "en": "Light Xircon",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "client-item-gem_claym_0003_442",
+      "name": "무결 기질",
+      "en": "Flawless Essence",
+      "from": "material",
+      "to": "essence"
+    },
+    {
+      "id": "client-item-gem_claym_0010_42",
+      "name": "순수 기질",
+      "en": "Pure Essence",
+      "from": "material",
+      "to": "essence"
+    },
+    {
+      "id": "client-item-item_gem_rarity_1",
+      "name": "혼탁 기질",
+      "en": "Turbid Essence",
+      "from": "material",
+      "to": "essence"
+    },
+    {
+      "id": "client-item-item_gem_rarity_2",
+      "name": "안정 기질",
+      "en": "Stable Essence",
+      "from": "material",
+      "to": "essence"
+    },
+    {
+      "id": "client-item-item_gem_rarity_3",
+      "name": "세련 기질",
+      "en": "Clean Essence",
+      "from": "material",
+      "to": "essence"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_break",
+      "name": "무결 기질 · 잔혹",
+      "en": "Flawless Essence: Brutality",
+      "from": "material",
+      "to": "essence"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_burst",
+      "name": "무결 기질 · 방출",
+      "en": "Flawless Essence: Detonate",
+      "from": "material",
+      "to": "essence"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_combo",
+      "name": "무결 기질 · 추격",
+      "en": "Flawless Essence: Pursuit",
+      "from": "material",
+      "to": "essence"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_crit",
+      "name": "무결 기질 · 골절",
+      "en": "Flawless Essence: Fracture",
+      "from": "material",
+      "to": "essence"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_force",
+      "name": "무결 기질 · 강공",
+      "en": "Flawless Essence: Assault",
+      "from": "material",
+      "to": "essence"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_heal",
+      "name": "무결 기질 · 의료",
+      "en": "Flawless Essence: Medicant",
+      "from": "material",
+      "to": "essence"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_keyword",
+      "name": "무결 기질 · 효율",
+      "en": "Flawless Essence: Efficacy",
+      "from": "material",
+      "to": "essence"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_magabn",
+      "name": "무결 기질 · 고통",
+      "en": "Flawless Essence: Infliction",
+      "from": "material",
+      "to": "essence"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_phyabn",
+      "name": "무결 기질 · 기예",
+      "en": "Flawless Essence: Combative",
+      "from": "material",
+      "to": "essence"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_smash",
+      "name": "무결 기질 · 분쇄",
+      "en": "Flawless Essence: Crusher",
+      "from": "material",
+      "to": "essence"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_spirit",
+      "name": "무결 기질 · 사기",
+      "en": "Flawless Essence: Inspiring",
+      "from": "material",
+      "to": "essence"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_tacafter",
+      "name": "무결 기질 · 흐름",
+      "en": "Flawless Essence: Flow",
+      "from": "material",
+      "to": "essence"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_tactic",
+      "name": "무결 기질 · 억제",
+      "en": "Flawless Essence: Suppression",
+      "from": "material",
+      "to": "essence"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_ult",
+      "name": "무결 기질 · 어둠",
+      "en": "Flawless Essence: Twilight",
+      "from": "material",
+      "to": "essence"
+    },
+    {
+      "id": "client-item-item_weapon_expcard_high",
+      "name": "무기 점검 세트",
+      "en": "Arms INSP Set",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_weapon_expcard_low",
+      "name": "무기 점검 유닛",
+      "en": "Arms Inspector",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_weapon_expcard_mid",
+      "name": "무기 점검 장치",
+      "en": "Arms INSP Kit",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_weapon_break_high",
+      "name": "중형 모형 틀",
+      "en": "Heavy Cast Die",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_weapon_break_low",
+      "name": "모형 틀",
+      "en": "Cast Die",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_char_break_stage_1_2",
+      "name": "프로토콜 디스크",
+      "en": "Protodisk",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_char_break_stage_3_4",
+      "name": "프로토콜 디스크 세트",
+      "en": "Protoset",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_char_skill_level_10_12",
+      "name": "프로토콜 추출물",
+      "en": "Proto-Extract",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_char_skill_level_1_6",
+      "name": "프로토콜 프리즘",
+      "en": "Protoprism",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_char_skill_level_7_12",
+      "name": "프로토콜 프리즘 세트",
+      "en": "Protohedron",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0002_endminm",
+      "name": "관리자의 증표",
+      "en": "Endministrator's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0004_pelica",
+      "name": "펠리카의 증표",
+      "en": "Perlica's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0005_chen",
+      "name": "진천우의 증표",
+      "en": "Chen Qianyu's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0006_wolfgd",
+      "name": "울프가드의 증표",
+      "en": "Wulfgard's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0007_ikut",
+      "name": "아크라이트의 증표",
+      "en": "Arclight's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0009_azrila",
+      "name": "엠버의 증표",
+      "en": "Ember's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0011_seraph",
+      "name": "자이히의 증표",
+      "en": "Xaihi's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0012_avywen",
+      "name": "아비웨나의 증표",
+      "en": "Avywenna's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0013_aglina",
+      "name": "질베르타의 증표",
+      "en": "Gilberta's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0014_aurora",
+      "name": "스노우샤인의 증표",
+      "en": "Snowshine's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0015_lifeng",
+      "name": "여풍의 증표",
+      "en": "Lifeng's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0016_laevat",
+      "name": "레바테인의 증표",
+      "en": "Laevatain's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0017_yvonne",
+      "name": "이본의 증표",
+      "en": "Yvonne's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0018_dapan",
+      "name": "판의 증표",
+      "en": "Da Pan's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0019_karin",
+      "name": "아케쿠리의 증표",
+      "en": "Akekuri's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0020_meurs",
+      "name": "카치르의 증표",
+      "en": "Catcher's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0021_whiten",
+      "name": "에스텔라의 증표",
+      "en": "Estella's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0022_bounda",
+      "name": "플루라이트의 증표",
+      "en": "Fluorite's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0023_antal",
+      "name": "안탈의 증표",
+      "en": "Antal's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0024_deepfin",
+      "name": "알레쉬의 증표",
+      "en": "Alesh's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0025_ardelia",
+      "name": "아델리아의 증표",
+      "en": "Ardelia's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0026_lastrite",
+      "name": "라스트 라이트의 증표",
+      "en": "Last Rite's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0027_tangtang",
+      "name": "탕탕의 증표",
+      "en": "Tangtang's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0028_wulfa",
+      "name": "로시의 증표",
+      "en": "Rossi's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0029_pograni",
+      "name": "포그라니치니크의 증표",
+      "en": "Pogranichnik's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0030_zhuangfy",
+      "name": "장방이의 증표",
+      "en": "Zhuang Fangyi's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0031_mifu",
+      "name": "미브의 증표",
+      "en": "Mi Fu's Token",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_spaceship_intelligence",
+      "name": "정보 파일",
+      "en": "Clue Dossier",
+      "from": "story",
+      "to": "lore"
+    },
+    {
+      "id": "client-item-item_gemcustomization_tundra_4",
+      "name": "협곡 다중 흔적 각인 상자",
+      "en": "Valley Multi-Line Engraving Kit",
+      "from": "item",
+      "to": "essence"
+    },
+    {
+      "id": "client-item-item_wpngem_enhance_dust",
+      "name": "냉각제",
+      "en": "Coolant Gel",
+      "from": "material",
+      "to": "essence"
+    },
+    {
+      "id": "client-item-item_gem_stable_energy_point_tundra",
+      "name": "협곡 각인권",
+      "en": "Valley Engraving Permit",
+      "from": "item",
+      "to": "essence"
+    },
+    {
+      "id": "client-item-item_gem_stable_energy_point_wuling",
+      "name": "무릉 각인권",
+      "en": "Wuling Engraving Permit",
+      "from": "item",
+      "to": "essence"
+    },
+    {
+      "id": "client-item-item_wpnpotentialup_bp",
+      "name": "프로토콜 무기 프로토타입",
+      "en": "Protocolized Weapon Pattern",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_equip_enhance_wuling",
+      "name": "무릉 정밀 단조제",
+      "en": "Wuling Artificing Catalyst",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_char_skill_specialize_1",
+      "name": "초거리 빛 반사 파이프",
+      "en": "Metadiastima Photoemission Tube",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_char_skill_specialize_2",
+      "name": "D96강 시제품 4번",
+      "en": "D96 Steel Sample 4",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_char_skill_specialize_3",
+      "name": "타키온 차폐 구조체",
+      "en": "Tachyon Screening Lattice",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_char_skill_specialize_4",
+      "name": "정합용 유체",
+      "en": "Quadrant Fitting Fluid",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_char_skill_specialize_5",
+      "name": "3상 나노 플레이크 칩",
+      "en": "Triphasic Nanoflake",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-item_char_skill_crown",
+      "name": "존속의 흔적",
+      "en": "Mark of Perseverance",
+      "from": "item",
+      "to": "growth"
+    },
+    {
+      "id": "client-item-nar_paper_map01_110_1",
+      "name": "<4번 협곡의 맛을 찾아서: 공단 잡탕 수프 편>",
+      "en": "Tastes of V4: Workers' Borscht",
+      "from": "story",
+      "to": "lore"
+    },
+    {
+      "id": "client-item-nar_paper_map01_111_1",
+      "name": "아겔로스의 선물(제15편)",
+      "en": "Bounties from the Aggeloi (Issue 15)",
+      "from": "story",
+      "to": "lore"
+    },
+    {
+      "id": "client-item-nar_paper_map01_112_1",
+      "name": "행상인의 회고록(1)",
+      "en": "Memoirs: A Peddler (1)",
+      "from": "story",
+      "to": "lore"
+    },
+    {
+      "id": "client-item-nar_paper_map01_112_2",
+      "name": "행상인의 회고록(2)",
+      "en": "Memoirs: A Peddler (2)",
+      "from": "story",
+      "to": "lore"
+    },
+    {
+      "id": "client-item-nar_paper_map01_113_1",
+      "name": "누렇게 바랜 <재활용 꿀팁>",
+      "en": "Old Pamphlet: Recycling Tips",
+      "from": "story",
+      "to": "lore"
+    },
+    {
+      "id": "client-item-nar_paper_map01_114_1",
+      "name": "회수 가이드",
+      "en": "Recycling Guide",
+      "from": "story",
+      "to": "lore"
+    },
+    {
+      "id": "client-item-nar_paper_map01_115_1",
+      "name": "<리비스 주간> 밴드 뉴스 섹션",
+      "en": "Reeves Weekly: Band News Section",
+      "from": "story",
+      "to": "lore"
+    },
+    {
+      "id": "client-item-nar_paper_map01_116_1",
+      "name": "<4번 협곡 업무 가이드: 아부레이 채석장 편>",
+      "en": "V4 Worker's Guide: Aburrey Quarry",
+      "from": "story",
+      "to": "lore"
+    },
+    {
+      "id": "client-item-nar_paper_map01_5_1",
+      "name": "엔드필드 공업 신입 오퍼레이터가 알아야 할 필수 지식: 아겔로스",
+      "en": "Onboarding Essentials for Endfield Operators — Aggeloi",
+      "from": "story",
+      "to": "lore"
+    },
+    {
+      "id": "client-item-nar_paper_map01_research3_2_1",
+      "name": "훈련 재료: 위험한 야생동물, 그리고 아겔로스",
+      "en": "Training Material: Dangerous Wildlife and Aggeloi",
+      "from": "story",
+      "to": "lore"
+    },
+    {
+      "id": "client-item-nar_paper_map01_research3_3_1",
+      "name": "긴급 방송 기록",
+      "en": "Emergency Broadcast Log",
+      "from": "story",
+      "to": "lore"
+    },
+    {
+      "id": "client-item-nar_paper_map01_research3_4_1",
+      "name": "비전문가의 연구",
+      "en": "Notes: Amateur Scientist",
+      "from": "story",
+      "to": "lore"
+    },
+    {
+      "id": "client-item-nar_paper_map02_67_1",
+      "name": "비료 조합 공식 전단",
+      "en": "Fertilizer Formula Flyer",
+      "from": "story",
+      "to": "lore"
+    },
+    {
+      "id": "archive-enemy-alleikhreos-chiliarch",
+      "name": "알레이크레오스, 천부장",
+      "en": "Alleikhreos, Chiliarch",
+      "from": "enemy",
+      "to": "boss"
+    },
+    {
+      "id": "archive-enemy-marble-aggelomoirai",
+      "name": "마블 아겔로미레",
+      "en": "Marble Aggelomoirai",
+      "from": "enemy",
+      "to": "boss"
+    },
+    {
+      "id": "archive-enemy-marble-appendage",
+      "name": "마블 부속체",
+      "en": "Marble Appendage",
+      "from": "enemy",
+      "to": "boss"
+    },
+    {
+      "id": "archive-enemy-nefarith-bonekrusher",
+      "name": "'본 크러셔' 네파리스",
+      "en": "Nefarith, \"Bonekrusher\"",
+      "from": "enemy",
+      "to": "boss"
+    },
+    {
+      "id": "archive-enemy-nefarith-conqueror",
+      "name": "'정복자' 네파리스",
+      "en": "Nefarith, \"Conqueror\"",
+      "from": "enemy",
+      "to": "boss"
+    },
+    {
+      "id": "archive-enemy-rhodagn-the-bonekrushing-fist",
+      "name": "'본 크러셔의 주먹' 로댄",
+      "en": "Rhodagn the Bonekrushing Fist",
+      "from": "enemy",
+      "to": "boss"
+    },
+    {
+      "id": "archive-enemy-ruan-yi",
+      "name": "원일",
+      "en": "Ruan Yi",
+      "from": "enemy",
+      "to": "boss"
+    },
+    {
+      "id": "archive-enemy-si",
+      "name": "사",
+      "en": "Si",
+      "from": "enemy",
+      "to": "boss"
+    },
+    {
+      "id": "archive-enemy-triaggelos",
+      "name": "트리아겔로스",
+      "en": "Triaggelos",
+      "from": "enemy",
+      "to": "boss"
+    },
+    {
+      "id": "catalog17-talos-cap",
+      "name": "탈로스 버섯",
+      "en": "Talos Cap",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "catalog17-crimson-spearleaf",
+      "name": "붉은 창 잎",
+      "en": "Crimson Spearleaf",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "catalog17-protocolith",
+      "name": "프로토콜 문양석",
+      "en": "Protocolith",
+      "from": "material",
+      "to": "growth"
+    },
+    {
+      "id": "catalog17-aquagen",
+      "name": "수증기",
+      "en": "Aquagen",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-acridgen",
+      "name": "기체 산성",
+      "en": "Acridgen",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-heavy-xiragen",
+      "name": "기체 중식양",
+      "en": "Heavy Xiragen",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cuprium-gas",
+      "name": "기체 적동",
+      "en": "Cuprium Gas",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-hetonite-gas",
+      "name": "기체 혁동",
+      "en": "Hetonite Gas",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-pyrrolite-gas",
+      "name": "기체 작동",
+      "en": "Pyrrolite Gas",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-equprium-gas",
+      "name": "기체 형동",
+      "en": "Equprium Gas",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-equiragen",
+      "name": "기체 형식양",
+      "en": "Equiragen",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-turbid-lucidolite-gas",
+      "name": "탁한 기체 휘동",
+      "en": "Turbid Lucidolite Gas",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-clean-lucidolite-gas",
+      "name": "맑은 기체 휘동",
+      "en": "Clean Lucidolite Gas",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-pyrrolite",
+      "name": "작동 조각",
+      "en": "Pyrrolite",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-l-cuprium",
+      "name": "명형 적동",
+      "en": "L-Cuprium",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-lucidolite",
+      "name": "휘동",
+      "en": "Lucidolite",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-pyrrolite-part",
+      "name": "작동 부품",
+      "en": "Pyrrolite Part",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-l-cuprium-part",
+      "name": "명형 적동 부품",
+      "en": "L-Cuprium Part",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-lucidolite-part",
+      "name": "휘동 부품",
+      "en": "Lucidolite Part",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-pyrrolite-component",
+      "name": "작동 장비 부품",
+      "en": "Pyrrolite Component",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-separator-core",
+      "name": "분리 필터",
+      "en": "Separator Core",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-lucidolite-energy-brick",
+      "name": "휘동 에너지 블록",
+      "en": "Lucidolite Energy Brick",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-proto-chubby-lung-shell",
+      "name": "실험용 드래곤 버블 외피",
+      "en": "Proto Chubby Lung Shell",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-proto-chubby-lung-heavy-shell",
+      "name": "실험용 드래곤 버블 중외피",
+      "en": "Proto Chubby Lung Heavy Shell",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-proto-xiran-cuprium-gas",
+      "name": "실험용 기체 식양 구리",
+      "en": "Proto Xiran-Cuprium Gas",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-proto-xiran-cuprium",
+      "name": "실험용 식양 구리 덩어리",
+      "en": "Proto Xiran-Cuprium",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-proto-xiran-cuprium-part",
+      "name": "실험용 식양 구리 부품",
+      "en": "Proto Xiran-Cuprium Part",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-yummy-feed",
+      "name": "포만 사료",
+      "en": "Yummy Feed",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-double-yummy-feed",
+      "name": "복합 포만 사료",
+      "en": "Double-Yummy Feed",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-amethyst-bottle-clean-water",
+      "name": "자수정 병 (청정수)",
+      "en": "Amethyst Bottle (Clean Water)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-amethyst-bottle-cuprium-solution",
+      "name": "자수정 병 (적동 용액)",
+      "en": "Amethyst Bottle (Cuprium Solution)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-amethyst-bottle-hetonite-solution",
+      "name": "자수정 병 (혁동 용액)",
+      "en": "Amethyst Bottle (Hetonite Solution)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-amethyst-bottle-inert-xircon-effluent",
+      "name": "자수정 병 (불활성 양정 폐액)",
+      "en": "Amethyst Bottle (Inert Xircon Effluent)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-amethyst-bottle-jincao-solution",
+      "name": "자수정 병 (금초 용액)",
+      "en": "Amethyst Bottle (Jincao Solution)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-amethyst-bottle-liquid-heavy-xiranite",
+      "name": "자수정 병 (액체 중식양)",
+      "en": "Amethyst Bottle (Liquid Heavy Xiranite)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-amethyst-bottle-liquid-xiranite",
+      "name": "자수정 병 (액체 식양)",
+      "en": "Amethyst Bottle (Liquid Xiranite)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-amethyst-bottle-precipitation-acid",
+      "name": "자수정 병 (산성 침적물)",
+      "en": "Amethyst Bottle (Precipitation Acid)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-amethyst-bottle-sewage",
+      "name": "자수정 병 (오염수)",
+      "en": "Amethyst Bottle (Sewage)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-amethyst-bottle-xircon-effluent",
+      "name": "자수정 병 (양정 폐액)",
+      "en": "Amethyst Bottle (Xircon Effluent)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-amethyst-bottle-yazhen-solution",
+      "name": "자수정 병 (야침 용액)",
+      "en": "Amethyst Bottle (Yazhen Solution)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-bumper-double",
+      "name": "",
+      "en": "Bumper-Double",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-bumper-excel",
+      "name": "",
+      "en": "Bumper-Excel",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cryston-bottle-clean-water",
+      "name": "크리스톤 병 (청정수)",
+      "en": "Cryston Bottle (Clean Water)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cryston-bottle-cuprium-solution",
+      "name": "크리스톤 병 (적동 용액)",
+      "en": "Cryston Bottle (Cuprium Solution)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cryston-bottle-hetonite-solution",
+      "name": "크리스톤 병 (혁동 용액)",
+      "en": "Cryston Bottle (Hetonite Solution)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cryston-bottle-inert-xircon-effluent",
+      "name": "크리스톤 병 (불활성 양정 폐액)",
+      "en": "Cryston Bottle (Inert Xircon Effluent)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cryston-bottle-jincao-solution",
+      "name": "크리스톤 병 (금초 용액)",
+      "en": "Cryston Bottle (Jincao Solution)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cryston-bottle-liquid-heavy-xiranite",
+      "name": "크리스톤 병 (액체 중식양)",
+      "en": "Cryston Bottle (Liquid Heavy Xiranite)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cryston-bottle-liquid-xiranite",
+      "name": "크리스톤 병 (액체 식양)",
+      "en": "Cryston Bottle (Liquid Xiranite)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cryston-bottle-precipitation-acid",
+      "name": "크리스톤 병 (산성 침적물)",
+      "en": "Cryston Bottle (Precipitation Acid)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cryston-bottle-sewage",
+      "name": "크리스톤 병 (오염수)",
+      "en": "Cryston Bottle (Sewage)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cryston-bottle-xircon-effluent",
+      "name": "크리스톤 병 (양정 폐액)",
+      "en": "Cryston Bottle (Xircon Effluent)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cryston-bottle-yazhen-solution",
+      "name": "크리스톤 병 (야침 용액)",
+      "en": "Cryston Bottle (Yazhen Solution)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cuprium-bottle-clean-water",
+      "name": "적동 병 (청정수)",
+      "en": "Cuprium Bottle (Clean Water)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cuprium-bottle-cuprium-solution",
+      "name": "적동 병 (적동 용액)",
+      "en": "Cuprium Bottle (Cuprium Solution)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cuprium-bottle-hetonite-solution",
+      "name": "적동 병 (혁동 용액)",
+      "en": "Cuprium Bottle (Hetonite Solution)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cuprium-bottle-inert-xircon-effluent",
+      "name": "적동 병 (불활성 양정 폐액)",
+      "en": "Cuprium Bottle (Inert Xircon Effluent)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cuprium-bottle-jincao-solution",
+      "name": "적동 병 (금초 용액)",
+      "en": "Cuprium Bottle (Jincao Solution)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cuprium-bottle-liquid-heavy-xiranite",
+      "name": "적동 병 (액체 중식양)",
+      "en": "Cuprium Bottle (Liquid Heavy Xiranite)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cuprium-bottle-liquid-xiranite",
+      "name": "적동 병 (액체 식양)",
+      "en": "Cuprium Bottle (Liquid Xiranite)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cuprium-bottle-precipitation-acid",
+      "name": "적동 병 (산성 침적물)",
+      "en": "Cuprium Bottle (Precipitation Acid)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cuprium-bottle-sewage",
+      "name": "적동 병 (오염수)",
+      "en": "Cuprium Bottle (Sewage)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cuprium-bottle-xircon-effluent",
+      "name": "적동 병 (양정 폐액)",
+      "en": "Cuprium Bottle (Xircon Effluent)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cuprium-bottle-yazhen-solution",
+      "name": "적동 병 (야침 용액)",
+      "en": "Cuprium Bottle (Yazhen Solution)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cuprium-canister-acridgen",
+      "name": "적동 내압 캔 (기체 산성)",
+      "en": "Cuprium Canister (Acridgen)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cuprium-canister-aquagen",
+      "name": "적동 내압 캔 (수증기)",
+      "en": "Cuprium Canister (Aquagen)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cuprium-canister-clean-lucidolite-gas",
+      "name": "적동 내압 캔 (맑은 기체 휘동)",
+      "en": "Cuprium Canister (Clean Lucidolite Gas)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cuprium-canister-cuprium-gas",
+      "name": "적동 내압 캔 (기체 적동)",
+      "en": "Cuprium Canister (Cuprium Gas)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cuprium-canister-equiragen",
+      "name": "적동 내압 캔 (기체 형식양)",
+      "en": "Cuprium Canister (Equiragen)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cuprium-canister-equprium-gas",
+      "name": "적동 내압 캔 (기체 형동)",
+      "en": "Cuprium Canister (Equprium Gas)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cuprium-canister-heavy-xiragen",
+      "name": "적동 내압 캔 (기체 중식양)",
+      "en": "Cuprium Canister (Heavy Xiragen)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cuprium-canister-hetonite-gas",
+      "name": "적동 내압 캔 (기체 혁동)",
+      "en": "Cuprium Canister (Hetonite Gas)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cuprium-canister-inergen",
+      "name": "적동 내압 캔 (비활성 기체)",
+      "en": "Cuprium Canister (Inergen)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cuprium-canister-pyrrolite-gas",
+      "name": "적동 내압 캔 (기체 작동)",
+      "en": "Cuprium Canister (Pyrrolite Gas)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cuprium-canister-turbid-lucidolite-gas",
+      "name": "적동 내압 캔 (탁한 기체 휘동)",
+      "en": "Cuprium Canister (Turbid Lucidolite Gas)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-cuprium-canister-xiragen",
+      "name": "적동 내압 캔 (기체 식양)",
+      "en": "Cuprium Canister (Xiragen)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-ferrium-bottle-clean-water",
+      "name": "페리움 병 (청정수)",
+      "en": "Ferrium Bottle (Clean Water)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-ferrium-bottle-cuprium-solution",
+      "name": "페리움 병 (적동 용액)",
+      "en": "Ferrium Bottle (Cuprium Solution)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-ferrium-bottle-hetonite-solution",
+      "name": "페리움 병 (혁동 용액)",
+      "en": "Ferrium Bottle (Hetonite Solution)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-ferrium-bottle-inert-xircon-effluent",
+      "name": "페리움 병 (불활성 양정 폐액)",
+      "en": "Ferrium Bottle (Inert Xircon Effluent)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-ferrium-bottle-jincao-solution",
+      "name": "페리움 병 (금초 용액)",
+      "en": "Ferrium Bottle (Jincao Solution)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-ferrium-bottle-liquid-heavy-xiranite",
+      "name": "페리움 병 (액체 중식양)",
+      "en": "Ferrium Bottle (Liquid Heavy Xiranite)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-ferrium-bottle-liquid-xiranite",
+      "name": "페리움 병 (액체 식양)",
+      "en": "Ferrium Bottle (Liquid Xiranite)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-ferrium-bottle-precipitation-acid",
+      "name": "페리움 병 (산성 침적물)",
+      "en": "Ferrium Bottle (Precipitation Acid)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-ferrium-bottle-sewage",
+      "name": "페리움 병 (오염수)",
+      "en": "Ferrium Bottle (Sewage)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-ferrium-bottle-xircon-effluent",
+      "name": "페리움 병 (양정 폐액)",
+      "en": "Ferrium Bottle (Xircon Effluent)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-ferrium-bottle-yazhen-solution",
+      "name": "페리움 병 (야침 용액)",
+      "en": "Ferrium Bottle (Yazhen Solution)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-hetonite-bottle-clean-water",
+      "name": "혁동 병 (청정수)",
+      "en": "Hetonite Bottle (Clean Water)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-hetonite-bottle-cuprium-solution",
+      "name": "혁동 병 (적동 용액)",
+      "en": "Hetonite Bottle (Cuprium Solution)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-hetonite-bottle-hetonite-solution",
+      "name": "혁동 병 (혁동 용액)",
+      "en": "Hetonite Bottle (Hetonite Solution)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-hetonite-bottle-inert-xircon-effluent",
+      "name": "혁동 병 (불활성 양정 폐액)",
+      "en": "Hetonite Bottle (Inert Xircon Effluent)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-hetonite-bottle-jincao-solution",
+      "name": "혁동 병 (금초 용액)",
+      "en": "Hetonite Bottle (Jincao Solution)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-hetonite-bottle-liquid-heavy-xiranite",
+      "name": "혁동 병 (액체 중식양)",
+      "en": "Hetonite Bottle (Liquid Heavy Xiranite)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-hetonite-bottle-liquid-xiranite",
+      "name": "혁동 병 (액체 식양)",
+      "en": "Hetonite Bottle (Liquid Xiranite)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-hetonite-bottle-precipitation-acid",
+      "name": "혁동 병 (산성 침적물)",
+      "en": "Hetonite Bottle (Precipitation Acid)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-hetonite-bottle-sewage",
+      "name": "혁동 병 (오염수)",
+      "en": "Hetonite Bottle (Sewage)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-hetonite-bottle-xircon-effluent",
+      "name": "혁동 병 (양정 폐액)",
+      "en": "Hetonite Bottle (Xircon Effluent)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-hetonite-bottle-yazhen-solution",
+      "name": "혁동 병 (야침 용액)",
+      "en": "Hetonite Bottle (Yazhen Solution)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-steel-bottle-clean-water",
+      "name": "강철 병 (청정수)",
+      "en": "Steel Bottle (Clean Water)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-steel-bottle-cuprium-solution",
+      "name": "강철 병 (적동 용액)",
+      "en": "Steel Bottle (Cuprium Solution)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-steel-bottle-hetonite-solution",
+      "name": "강철 병 (혁동 용액)",
+      "en": "Steel Bottle (Hetonite Solution)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-steel-bottle-inert-xircon-effluent",
+      "name": "강철 병 (불활성 양정 폐액)",
+      "en": "Steel Bottle (Inert Xircon Effluent)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-steel-bottle-jincao-solution",
+      "name": "강철 병 (금초 용액)",
+      "en": "Steel Bottle (Jincao Solution)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-steel-bottle-liquid-heavy-xiranite",
+      "name": "강철 병 (액체 중식양)",
+      "en": "Steel Bottle (Liquid Heavy Xiranite)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-steel-bottle-liquid-xiranite",
+      "name": "강철 병 (액체 식양)",
+      "en": "Steel Bottle (Liquid Xiranite)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-steel-bottle-precipitation-acid",
+      "name": "강철 병 (산성 침적물)",
+      "en": "Steel Bottle (Precipitation Acid)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-steel-bottle-sewage",
+      "name": "강철 병 (오염수)",
+      "en": "Steel Bottle (Sewage)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-steel-bottle-xircon-effluent",
+      "name": "강철 병 (양정 폐액)",
+      "en": "Steel Bottle (Xircon Effluent)",
+      "from": "material",
+      "to": "product"
+    },
+    {
+      "id": "catalog17-steel-bottle-yazhen-solution",
+      "name": "강철 병 (야침 용액)",
+      "en": "Steel Bottle (Yazhen Solution)",
+      "from": "material",
+      "to": "product"
+    }
+  ],
+  "newEntries": [
+    "review17-loquacious-shroom",
+    "review17-pingtuber",
+    "review17-pingtuber-cutting",
+    "review17-pingtuber-leaf",
+    "review17-matoberry",
+    "review17-matoberry-seeds",
+    "review17-cabbage",
+    "review17-cabbage-seeds",
+    "review17-cabbage-a",
+    "review17-crunchcane",
+    "review17-crunchcane-cutting",
+    "review17-ballpea",
+    "review17-ballpea-seeds",
+    "review17-ballpea-pod",
+    "review17-relishroom",
+    "review17-relishroom-spores",
+    "review17-relishroom-a",
+    "review17-sourberry",
+    "review17-sourberry-seeds",
+    "review17-sourberry-a",
+    "review17-whitemelon",
+    "review17-whitemelon-seeds",
+    "review17-oilseed-bloom",
+    "review17-oilseeds",
+    "review17-meat",
+    "review17-meat-a",
+    "review17-milk",
+    "review17-milk-a",
+    "review17-egg",
+    "review17-egg-a",
+    "review17-fin-fillet",
+    "review17-fin-fillet-a"
+  ],
+  "nameChanges": 11,
+  "newThumbnailRows": 156,
+  "missingImages": 153,
+  "unconfirmedLegacy": [
+    {
+      "id": "legacy-lore-talos-ii-049",
+      "en": "Talos-II",
+      "ko": "탈로스 II",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-lore-endfield-industries-050",
+      "en": "Endfield Industries",
+      "ko": "엔드필드 공업",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-lore-omv-dijiang-051",
+      "en": "OMV Dijiang",
+      "ko": "제강호",
+      "status": "current-unconfirmed"
+    },
+    {
+      "id": "legacy-lore-protocol-originium-052",
+      "en": "Protocol-Originium",
+      "ko": "프로토콜 오리지늄",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-lore-tele-protocol-tp-053",
+      "en": "Tele-Protocol (TP)",
+      "ko": "프로토콜 전송",
+      "status": "current-unconfirmed"
+    },
+    {
+      "id": "legacy-lore-automated-industry-complex-aic-054",
+      "en": "Automated Industry Complex (AIC)",
+      "ko": "통합 공업 시스템",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-valley-iv-055",
+      "en": "Valley IV",
+      "ko": "4번 협곡",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-wuling-056",
+      "en": "Wuling",
+      "ko": "무릉",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-origin-lodespring-057",
+      "en": "Origin Lodespring",
+      "ko": "광맥 구역",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-sky-king-flats-construction-site-058",
+      "en": "Sky King Flats Construction Site",
+      "ko": "천왕 평지 건설 지원소",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-blueprint-059",
+      "en": "Blueprint",
+      "ko": "청사진",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-system-blueprint-060",
+      "en": "System Blueprint",
+      "ko": "시스템 청사진",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-essence-067",
+      "en": "Essence",
+      "ko": "기질",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-stock-redistribution-068",
+      "en": "Stock Redistribution",
+      "ko": "물자 관리",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-depot-node-069",
+      "en": "Depot Node",
+      "ko": "저장고 노드",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-environment-monitoring-070",
+      "en": "Environment Monitoring",
+      "ko": "환경 관측",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-aic-steward-071",
+      "en": "AIC Steward",
+      "ko": "통합 관리 도우미",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-aurylene-072",
+      "en": "Aurylene",
+      "ko": "오리렌",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-sanity-073",
+      "en": "Sanity",
+      "ko": "이성",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-sanity-meds-074",
+      "en": "Sanity Meds",
+      "ko": "이성 약제",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-oroberyl-075",
+      "en": "Oroberyl",
+      "ko": "오로베릴",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-recruitment-chartered-headhunting-076",
+      "en": "Chartered Headhunting",
+      "ko": "특별 허가 헤드헌팅",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-recruitment-winter-hunt-077",
+      "en": "Winter Hunt",
+      "ko": "겨울 사냥",
+      "status": "current-unconfirmed"
+    },
+    {
+      "id": "legacy-content-echoes-of-war-137",
+      "en": "Echoes of War",
+      "ko": "전쟁의 메아리",
+      "status": "current-unconfirmed"
+    },
+    {
+      "id": "legacy-content-contingency-contract-138",
+      "en": "Contingency Contract",
+      "ko": "위기 협약",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-content-contingency-contract-indigo-experimental-operation-139",
+      "en": "Contingency Contract: Indigo Experimental Operation",
+      "ko": "위기 협약 · 잿빛 실험 작전",
+      "status": "current-unconfirmed"
+    },
+    {
+      "id": "legacy-content-umbral-monument-140",
+      "en": "Umbral Monument",
+      "ko": "그림자 이정표",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-content-murmurs-of-the-deep-forest-141",
+      "en": "Murmurs of the Deep Forest",
+      "ko": "깊은 숲의 잠꼬대",
+      "status": "current-unconfirmed"
+    },
+    {
+      "id": "legacy-content-delver-of-the-cryptic-142",
+      "en": "Delver of the Cryptic",
+      "ko": "숨겨진 구역의 여행자",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-content-contingency-readiness-143",
+      "en": "Contingency Readiness",
+      "ko": "위기 대응 준비",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-content-sanity-supply-144",
+      "en": "Sanity Supply",
+      "ko": "이성 보급",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-content-arena-of-games-145",
+      "en": "Arena of Games",
+      "ko": "다채로운 연무",
+      "status": "current-unconfirmed"
+    },
+    {
+      "id": "legacy-content-carly-s-verdant-anthology-146",
+      "en": "Carly's Verdant Anthology",
+      "ko": "칼리의 꽃과 풀 동화",
+      "status": "current-unconfirmed"
+    }
+  ],
+  "additionalThumbnailRows": 97
+}

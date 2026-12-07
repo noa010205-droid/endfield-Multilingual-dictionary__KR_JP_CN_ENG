@@ -100,31 +100,10 @@ node scripts/smoke-http.mjs
 전체/오퍼레이터/무기/위협/기타 탭을 사용하고, 기타에서는 상세 분류를 선택할 수 있습니다. 기존 개별 장비 235개 및 세트 24개에 이미지 후보를 연결했습니다. 세트 이미지는 대표 장비이며 외부 서버의 가용성에 의존합니다. 매립형 파이프 4종의 현행 한국어 표기와 이전 명칭 검색 별칭을 반영했습니다. 재빌드 시 review-catalog.mjs가 자동 적용됩니다. 확인 범위와 잔여 문제는 CATALOG_REVIEW.md 및 scripts/catalog-review-report.json 참고.
 
 
-## Build 16 — 로마자 발음 표기
+## 1.7 카탈로그 갱신 (빌드 16)
 
-- 한국어, 일본어, 중국어 명칭 아래에 자동 생성 발음 표시. 영어는 제외. 원본 명칭과 복사 결과는 그대로 유지.
-- 발음으로 검색할 때 성조 기호, 공백, 하이픈을 생략할 수 있음. 설정에서 숨기기 가능.
-- 배포 전 `python -m pip install -r scripts/requirements-pronunciation.txt` 실행. GitHub Actions는 자동 설치 후 전체 발음 생성.
-- 현재 ZIP은 인터넷 제한 때문에 ICU 및 수동 일본어 용어표를 활용한 오프라인 미리보기 데이터 포함. 일본어 미변환 항목은 배포 때 PyKakasi를 사용해 생성.
-- 모든 발음은 자동 생성 참고값이며 공식 보이스/후리가나로 검증되지 않음. 게임 고유명사 및 다독음 한자는 틀릴 수 있음.
-- `scripts/pronunciation-report.json`, `scripts/unresolved-pronunciation.tsv`에 실제 생성 결과 기록.
+최신 작업 결과는 [CATALOG_UPDATE_1.7.md](CATALOG_UPDATE_1.7.md)를 참고하세요. 이전 기록의 개수는 과거 버전 기준입니다.
 
-## Build 17 — 다국어 미확인 명칭 보완 (2026-12-07)
+## Build 17 (2026-12-07)
 
-- 1,895개 항목 유지, 17개 미완성 항목의 51개 언어 필드를 보완.
-- 와파린 위키 v1.7의 동일 목록 항목을 한국어/일본어/중국어/영어로 대조. 정수 노드는 동일 임무 sm2l5m3의 목표에서 확인.
-- Spice Mix 130 한국어 명칭을 백삼십향으로 수정, 기존 명칭은 검색 별칭 유지.
-- `scripts/locale-completion.tsv` 및 `scripts/complete-locales.mjs`를 배포 파이프라인에 포함.
-- 데이터 무결성, JS 구문, HTTP 스모크 검사 통과. 기존 이미지 주소는 유지했으며 새로운 이미지 검증은 하지 않음.
-- 일본어 로마자 일부는 오프라인 미리보기에서 누락될 수 있고, GitHub Actions가 전용 라이브러리로 재생성함. 자동 발음은 공식 음성 검증을 거치지 않음.
-- 자료는 팬 위키 기반이며 SKPORT 공식 API나 최신 클라이언트로 전 항목의 정확성을 직접 검증한 것은 아님.
-
-
-## Build 18 — 기타 카테고리 재정렬 / 별칭 검색
-- 기타: 장비·육성 → 공장·제작 → 아이템·재화 → 임무·콘텐츠, 그룹 전체 또는 개별 분류 선택, 분류 내 현재 UI 언어 기준 이름 정렬.
-- 심연을 건너는 자 장비 15종 추가 (4개 언어, 총 1,910개). 절망 및 절망+부위 별칭. 유령수정(탈로사이트), 매립형 파이프(암관) 별칭. 기존 ID/명칭/이미지 보존.
-- 실제 앱 검색·필터 함수 테스트 및 데이터 재생성 검사 통과. 브라우저 탐색은 실행 환경 정책에 의해 차단되어 렌더링 검사 미완료. 신규 이미지 15개 중 1개 직접 확인, 나머지 14개는 실제 장비 ID와 CDN 규칙 기반 후보. 발음은 자동 생성 참고용.
-
-
-### Build 19
-- Move each language copy button to the left of its name in search results and pinned entries. Preserve original copy behavior, pronunciation, data and category filters. Update the cache version.
+최신 분류 검토 및 썸네일 보완: [CLASSIFICATION_REVIEW_1.7.md](CLASSIFICATION_REVIEW_1.7.md). 전체 2,094개, 1,941개 이미지 URL 연결. 기존 ID 및 별칭 보존. 구형 자료 검증 수준을 명시.

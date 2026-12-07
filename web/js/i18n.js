@@ -312,10 +312,10 @@ const categories={
   "Operators"
  ],
  "class": [
-  "직업·속성",
-  "職業・属性",
-  "职业与属性",
-  "Classes & elements"
+  "직업",
+  "職業",
+  "职业",
+  "Classes"
  ],
  "element": [
   "속성",
@@ -336,7 +336,7 @@ const categories={
   "Skills & talents"
  ],
  "equipment": [
-  "장비 (방어구·글러브·부품)",
+  "장비 부위",
   "装備部位",
   "装备部件",
   "Gear pieces"
@@ -366,37 +366,40 @@ const categories={
   "Bosses"
  ],
  "facility": [
-  "공장 설비·건축물",
+  "공업 설비",
   "工業設備",
   "工业设备",
   "Facilities"
  ],
  "item": [
-  "일반 아이템·소모품",
+  "아이템",
   "アイテム",
   "物品",
   "Items"
  ],
  "industry": [
-  "공업 시스템·용어",
-  "工業",
-  "工业",
-  "Industry"
+  "공업 시스템",
+  "工業システム",
+  "工业系统",
+  "Industry system"
  ],
  "resource": [
-  "채집·채굴 자원",
-  "資源",
-  "资源",
-  "Resources"
+  "천연자원·채집물",
+  "天然資源・採集物",
+  "自然资源与采集物",
+  "Natural resources & gatherables"
  ],
+ "product": ["공업 생산품", "工業生産品", "工业产物", "AIC products"],
+ "growth": ["육성 재료", "育成素材", "养成材料", "Progression materials"],
+ "essence": ["기질·각인", "基質・刻印", "基质与刻印", "Essences & engraving"],
  "material": [
-  "제작·육성 재료",
+  "재료",
   "素材",
   "材料",
   "Materials"
  ],
  "currency": [
-  "재화·교환권",
+  "재화",
   "通貨",
   "货币",
   "Currencies"

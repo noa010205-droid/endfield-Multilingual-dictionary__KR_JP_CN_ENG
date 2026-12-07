@@ -97,15 +97,11 @@ Talos Wiki Item 안내 페이지는 Under Construction 상태이며 항목별 �
 - 공식 한국어 업데이트 안내에서 암관 → 매립형 파이프 명칭 변경 확인. 이름 변경 전 검색 별칭 보존. 기계 번역 없음.
 - 실제 매핑 자료: scripts/review-image-map.json, scripts/facility-review-names.json. 이미지 후보의 확인 여부 및 출처는 매핑 자료에 기록.
 
-## Build 17 출처
 
-- https://warfarin.wiki/kr/items
-- https://warfarin.wiki/jp/items
-- https://warfarin.wiki/cn/items
-- https://warfarin.wiki/en/items
-- https://warfarin.wiki/kr/missions/sm2l5m3 (jp/cn/en 동일 임무 ID)
+## 1.7 추가 출처
 
+Warfarin Wiki 4개 언어 장비/아이템 카탈로그, Talos Wiki 영문 AIC Products 목록. 상세 출처와 한계: [CATALOG_UPDATE_1.7.md](CATALOG_UPDATE_1.7.md).
 
-## Build 18
-- https://warfarin.wiki/kr/gear · /jp/gear · /cn/gear · /en/gear : 동일 색인 번호 266, 269–273, 286–291, 306–308 대응.
-- https://endfield.gryphline.com/ko-kr/news/0740 : 심연을 건너는 자 공식 명칭. 절망은 사용자 지정 검색 별칭.
+## Build 17 sources
+
+See CLASSIFICATION_REVIEW_1.7.md and web/data/sources.json. External thumbnail links are candidates unless explicitly image-verified.

@@ -114,19 +114,49 @@
     "url": "https://warfarin.wiki/kr/facilities",
     "license": "Fan wiki; 112 listed names checked against dictionary English/Korean; building IDs from individual pages. Some image URLs are candidates following verified CDN pattern, not individually tested."
   },
-  "warfarin-item-locales": {
-    "name": "Warfarin Wiki v1.7 — 아이템 다국어 색인",
-    "url": "https://warfarin.wiki/kr/items",
-    "license": "Fan wiki; KR/JP/CN/EN catalog names cross-referenced by matching list entries. Not official API data."
-  },
-  "warfarin-mission-locales": {
-    "name": "Warfarin Wiki v1.7 — Spring’s Return III 다국어 임무 목표",
-    "url": "https://warfarin.wiki/kr/missions/sm2l5m3",
-    "license": "Same mission ID and objective in KR/JP/CN/EN."
-  },
-  "warfarin-rift-trekker": {
-    "name": "Warfarin Wiki v1.7 — Rift Trekker / 심연을 건너는 자",
+  "warfarin-gear-17": {
+    "name": "Warfarin Wiki v1.7 — four-language gear catalog",
     "url": "https://warfarin.wiki/kr/gear",
-    "license": "Fan wiki: same numbered entries in KR/JP/CN/EN gear catalog. Individual gear page IDs; game asset © GRYPHLINE. CDN paths follow item ID convention."
+    "license": "Fan wiki; localized catalog labels matched by item order. Game assets © GRYPHLINE. Cross-checked with /en/gear, /jp/gear, /cn/gear."
+  },
+  "warfarin-items-17": {
+    "name": "Warfarin Wiki v1.7 — four-language item catalog (2026-11-25)",
+    "url": "https://warfarin.wiki/kr/items",
+    "license": "Fan wiki; localized item labels matched by item order across /kr/items, /jp/items, /cn/items, /en/items. Game assets © GRYPHLINE."
+  },
+  "talos-aic-index-en": {
+    "name": "Talos Wiki AIC Products — English index",
+    "url": "https://endfield.wiki.gg/wiki/Category:AIC_Products",
+    "license": "Compared with saved 200-entry English list. Parenthetical container labels combine known localized base and contents; not independently verified in-game names. English-only entries may lack current localizations."
+  },
+  "official-operators-review": {
+    "name": "Official operator catalog (KO/JA/EN)",
+    "url": "https://endfield.gryphline.com/",
+    "license": "Official operator names; Chinese separately checked where available."
+  },
+  "warfarin-operators-review": {
+    "name": "Warfarin Wiki v1.7 — operators (Chinese)",
+    "url": "https://warfarin.wiki/cn/operators",
+    "license": "Fan catalog, game names and images © respective owners."
+  },
+  "mimino-announced-review": {
+    "name": "Mimino v1.7 announced operator / promotional image",
+    "url": "https://endfieldtools.dev/",
+    "license": "Promotional image, not a character portrait; announcement status retained."
+  },
+  "client-localization-review": {
+    "name": "Client localization export (2026-06-22)",
+    "url": "https://github.com/3aKHP/EndFieldGameData/releases",
+    "license": "Provided client tables. Historical evidence, not a current version confirmation."
+  },
+  "enemy-image-review": {
+    "name": "Warfarin enemy entity IDs / EndfieldTools icon paths",
+    "url": "https://warfarin.wiki/en/enemies",
+    "license": "Exact enemy IDs; individual image URLs may be untested. Game artwork © respective owners."
+  },
+  "warfarin-weapons-review": {
+    "name": "Warfarin Wiki v1.7 — weapon images",
+    "url": "https://warfarin.wiki/en/weapons",
+    "license": "Individual weapon image links confirmed. Game artwork © respective owners."
   }
 }
