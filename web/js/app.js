@@ -1,6 +1,5 @@
 import {languages,native,t,categoryName} from './i18n.js';
 import {storage,initSettings,renderFooter} from './settings.js';
-import {initTranslator} from './translator.js';
 
 const $=s=>document.querySelector(s), ui=()=>storage.get('lang','ko');
 const el={
@@ -8,11 +7,11 @@ const el={
  form:$('#search-form'),query:$('#q'),clear:$('#clear-query'),recent:$('#recent'),history:$('#history-list'),
  clearHistory:$('#clear-history'),pinned:$('#pinned'),
  pinCount:$('#pin-count'),pinList:$('#pin-list'),title:$('#section-title'),columns:$('#column-head'),
- results:$('#results'),pager:$('#pager'),translate:$('#translate'),settings:$('#settings'),
+ results:$('#results'),pager:$('#pager'),settings:$('#settings'),
  footer:$('#footer'),toast:$('#toast'),dialog:$('#entry-detail'),detail:$('#detail-content')
 };
 const labels=['ko','ja','zh','en'];
-const state={rows:[],version:null,page:1,tab:storage.get('tab','dictionary'),translator:null,refreshSettings:null,toastTimer:0};
+const state={rows:[],version:null,page:1,tab:storage.get('tab','dictionary')==='settings'?'settings':'dictionary',refreshSettings:null,toastTimer:0};
 const clean=v=>String(v??'').normalize('NFKC').toLocaleLowerCase().trim();
 const safe=fn=>{try{return fn()}catch{return undefined}};
 
@@ -134,6 +133,7 @@ function showDetails(row){
  const list=document.createElement('dl');list.className='detail-dl';
  const add=(label,value)=>{const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=label;dd.textContent=value||'—';list.append(dt,dd);};
  for(const lang of languages){add(native[lang],row.names?.[lang]||'');const als=row.aliases?.[lang]||[];if(als.length)add(t(ui(),'aliases'),native[lang]+': '+als.join(', '));}
+ add(t(ui(),'categories'),categoryName(ui(),row.category));
  add(t(ui(),'status'),row.official?t(ui(),'official'):row.glossary===false?t(ui(),'unchecked'):t(ui(),'community'));
  add(t(ui(),'game'),row.gameVersion||'—');add(t(ui(),'updated'),row.updated||'—');if(row.notes)add(t(ui(),'details'),row.notes);
  el.detail.append(list);
@@ -152,17 +152,16 @@ function apply(){
  for(const node of document.querySelectorAll('[data-t]'))node.textContent=t(lang,node.dataset.t);
  el.query.placeholder=t(lang,'placeholder');el.query.setAttribute('aria-label',t(lang,'searchLabel'));el.clear.setAttribute('aria-label',t(lang,'clear'));
  el.tabs.replaceChildren();
- for(const [id,key] of [['dictionary','dictionary'],['translate','translate'],['settings','settings']]){
+ for(const [id,key] of [['dictionary','dictionary'],['settings','settings']]){
   const b=document.createElement('button');b.type='button';b.textContent=t(lang,key);b.setAttribute('aria-current',state.tab===id?'page':'false');b.onclick=()=>switchTab(id);el.tabs.append(b);
  }
- el.dictionary.hidden=state.tab!=='dictionary';el.translate.hidden=state.tab!=='translate';el.settings.hidden=state.tab!=='settings';
+ el.dictionary.hidden=state.tab!=='dictionary';el.settings.hidden=state.tab!=='settings';
  renderColumns();renderResults();renderHistory();
- if(state.translator?.refresh)state.translator.refresh();
  renderFooter(el.footer,lang);
  if(state.version){const status=document.createElement('p');status.className='database-meta';status.textContent=String(state.version.updated||'')+' · '+String(state.version.gameVersion||'')+' · '+String(state.version.count||state.rows.length);el.footer.append(status);}
  state.refreshSettings?.();
 }
-function switchTab(id){state.tab=id;storage.set('tab',id);apply();if(id==='translate')el.translate.scrollIntoView({block:'start',behavior:'smooth'});}
+function switchTab(id){state.tab=id;storage.set('tab',id);apply();}
 function handleSearch(){
  const value=el.query.value.trim();storage.set('query',el.query.value);state.page=1;
  if(value&&storage.get('saveHistory',true)){const prior=storage.get('history',[]),history=[value,...prior.filter(x=>clean(x)!==clean(value))].slice(0,storage.get('historyLimit',30));storage.set('history',history);}
@@ -179,8 +178,7 @@ async function load(){
   window.endfieldSources=await fetch(new URL('../data/sources.json',import.meta.url)).then(r=>r.ok?r.json():{}).catch(()=>({}));
   if(!state.rows.length)throw new Error('Empty dictionary');
   el.query.value=storage.get('query','');
-  state.translator=initTranslator({root:el.translate,rows:state.rows,ui,storage,onPin:id=>togglePin(id),onLookup:id=>{const r=byId(id);if(r)showDetails(r);},copy,categoryName:(c)=>categoryName(ui(),c)});
-  state.refreshSettings=initSettings({root:el.settings,ui,apply,rows:state.rows,translator:state.translator});
+  state.refreshSettings=initSettings({root:el.settings,ui,apply,rows:state.rows});
   apply();
   if('serviceWorker'in navigator&&location.protocol.startsWith('http')){
    navigator.serviceWorker.register(new URL('../sw.js',import.meta.url),{scope:new URL('../',import.meta.url).pathname}).then(reg=>{

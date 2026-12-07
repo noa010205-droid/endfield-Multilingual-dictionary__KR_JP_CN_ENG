@@ -1,7 +1,7 @@
 $ErrorActionPreference = 'Stop'
 $root = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
 $outDir = Join-Path $root 'outputs'
-$archivePath = [IO.Path]::GetFullPath((Join-Path $outDir 'Endfield-Dictionary-GitHub-Pages.zip'))
+$archivePath = [IO.Path]::GetFullPath((Join-Path $outDir 'Endfield-Dictionary-Recipes-Weapons.zip'))
 if (-not $archivePath.StartsWith($root + [IO.Path]::DirectorySeparatorChar, [StringComparison]::OrdinalIgnoreCase)) {
   throw 'Archive target resolved outside the project directory.'
 }

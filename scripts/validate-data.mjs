@@ -40,6 +40,13 @@ for (const [i, row] of rows.entries()) {
   if ('image' in row || 'imageSource' in row) errors.push(`${at}: obsolete catalog image metadata remains`);
 }
 
+const clientGroups = JSON.parse(fs.readFileSync(path.join(root,'scripts','client-items.json'),'utf8'));
+const importedIds = new Set(rows.flatMap(row=>(row.clientItems||[]).map(i=>i.id)));
+if(importedIds.size!==2348) errors.push(`Client coverage mismatch: ${importedIds.size}`);
+for(const group of clientGroups) {
+  const match=rows.find(row=>langs.every(l=>row.names?.[l]===group.names[l])&&group.items.every(item=>row.clientItems?.some(i=>i.id===item.id&&i.textId===item.textId)));
+  if(!match) errors.push(`Missing exact client group: ${group.names.en}`);
+}
 if (!rows.length) errors.push('dictionary is empty');
 if (new Set(rows.map(x => x.id)).size !== rows.length) errors.push('duplicate IDs detected');
 for (const row of categories) {

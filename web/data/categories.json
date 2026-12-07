@@ -9,19 +9,23 @@
   },
   {
     "id": "currency",
-    "count": 1
+    "count": 23
   },
   {
     "id": "equipment",
-    "count": 35
+    "count": 235
   },
   {
     "id": "facility",
-    "count": 129
+    "count": 211
   },
   {
     "id": "industry",
     "count": 16
+  },
+  {
+    "id": "item",
+    "count": 342
   },
   {
     "id": "lore",
@@ -29,22 +33,38 @@
   },
   {
     "id": "material",
-    "count": 60
+    "count": 362
+  },
+  {
+    "id": "medal",
+    "count": 115
   },
   {
     "id": "operator",
     "count": 36
   },
   {
+    "id": "recipe",
+    "count": 146
+  },
+  {
     "id": "recruitment",
-    "count": 2
+    "count": 24
   },
   {
     "id": "resource",
-    "count": 9
+    "count": 35
   },
   {
     "id": "set",
     "count": 24
+  },
+  {
+    "id": "story",
+    "count": 110
+  },
+  {
+    "id": "weapon",
+    "count": 86
   }
 ]

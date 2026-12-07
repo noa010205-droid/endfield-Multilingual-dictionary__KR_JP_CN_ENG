@@ -17,7 +17,7 @@ const server = http.createServer((req,res) => {
 });
 await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
 const base = `http://127.0.0.1:${server.address().port}`;
-const checks = ['/', '/index.html', '/js/app.js', '/js/translator.js', '/data/dictionary.json', '/data/categories.json', '/data/sources.json', '/data/version.json', '/manifest.webmanifest', '/sw.js'];
+const checks = ['/', '/index.html', '/js/app.js', '/js/settings.js', '/data/dictionary.json', '/data/categories.json', '/data/sources.json', '/data/version.json', '/manifest.webmanifest', '/sw.js'];
 const results = [];
 try {
   for (const route of checks) {

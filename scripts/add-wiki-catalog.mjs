@@ -131,6 +131,33 @@ for (const en of aicNames) {
   if (rows.some(row => row.id === id)) throw new Error(`Duplicate generated ID: ${id}`);
   rows.push({ id, category: 'material', subcategory: 'AIC Products', names: { ko: '', ja: '', zh: '', en }, aliases: { ko: [], ja: [], zh: [], en: [] }, sources: ['talos-wiki-items'], official: false, verified: { ko: false, ja: false, zh: false, en: 'wiki' }, glossary: true, notes: 'Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products', gameVersion: '1.7', updated: '2026-12-07' });
 }
+const ggCatalog = JSON.parse(fs.readFileSync(path.join(root, 'scripts', 'endfieldgg-catalog.json'), 'utf8'));
+for (const [group, names] of Object.entries(ggCatalog)) {
+  const source = group === 'weapons' ? 'endfieldgg-weapons' : 'endfieldgg-recipes';
+  const category = group === 'weapons' ? 'equipment' : 'material';
+  for (const en of names) {
+    const existing = rows.find(row => row.names?.en?.normalize('NFKC').toLowerCase() === en.normalize('NFKC').toLowerCase());
+    if (existing) { if (!existing.sources.includes(source)) existing.sources.push(source); continue; }
+    const id = 'endfieldgg-' + group + '-' + en.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    if (rows.some(row => row.id === id)) throw new Error(`Duplicate generated ID: ${id}`);
+    rows.push({ id, category, subcategory: group === 'weapons' ? 'Weapons' : 'Recipe products', names: { ko: '', ja: '', zh: '', en }, aliases: { ko: [], ja: [], zh: [], en: [] }, sources: [source], official: false, verified: { ko: false, ja: false, zh: false, en: 'database' }, glossary: true, notes: 'Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다.', gameVersion: '1.7', updated: '2026-12-07' });
+  }
+}
+// Korean names matched by the site's stable item-page URL; preserve prior alternatives.
+const endfieldtoolsNames = [
+  ['Steel Bottle', '강철 병'], ['Steel Part', '강철 부품'], ['Fitting Unit', '부품 가공기'],
+  ['Shredding Unit', '분쇄기'], ['Moulding Unit', '성형기'], ['Fluid Pump', '양수기'],
+  ['Grinding Unit', '연마기'], ['Planting Unit', '재배기'], ['Memo Beacon', '전언 신호기'],
+  ['Refining Unit', '정련로'], ['Relay Tower', '중계기'], ['Filling Unit', '충진기'],
+  ['Waste Treatment Unit', '폐기물 처리기'], ['Packaging Unit', '포장기']
+];
+for (const [en, ko] of endfieldtoolsNames) {
+  const row = rows.find(x => x.names?.en === en);
+  if (!row) throw new Error(`Missing existing term ${en}`);
+  if (row.names.ko && row.names.ko !== ko && !row.aliases.ko.includes(ko)) row.aliases.ko.push(ko);
+  if (!row.names.ko) { row.names.ko = ko; row.verified.ko = 'database'; }
+  if (!row.sources.includes('endfieldtools-items')) row.sources.push('endfieldtools-items');
+}
 // Dictionary catalog art was intentionally removed; retain only the app icon.
 for (const row of rows) { delete row.image; delete row.imageSource; }
 fs.writeFileSync(file, JSON.stringify(rows, null, 2) + '\n', 'utf8');
@@ -138,6 +165,6 @@ const categories = [...new Set(rows.map(row => row.category))].sort().map(id => 
 fs.writeFileSync(path.join(root, 'web', 'data', 'categories.json'), JSON.stringify(categories, null, 2) + '\n', 'utf8');
 const versionFile = path.join(root, 'web', 'data', 'version.json');
 const version = JSON.parse(fs.readFileSync(versionFile, 'utf8'));
-version.version = '2026.12.07.9'; version.updated = '2026-12-07'; version.count = rows.length;
+version.version = '2026.12.07.10'; version.updated = '2026-12-07'; version.count = rows.length;
 fs.writeFileSync(versionFile, JSON.stringify(version, null, 2) + '\n', 'utf8');
 console.log(`Wiki facility entries applied: ${facilities.length}; verified item pages applied: ${itemPages.length + 1}; total dictionary entries: ${rows.length}`);

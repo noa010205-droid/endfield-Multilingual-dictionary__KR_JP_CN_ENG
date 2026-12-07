@@ -6,7 +6,6 @@ const cachePrefix = 'endfield:' + siteRoot.pathname + ':';
 const memory = new Map();
 const defaults = {
   lang:'ko', theme:'light', saveHistory:true, historyLimit:30, history:[], pins:[],
-  translations:[], translatePrefs:{source:'ko',target:'en',official:true,aliases:true,highlight:true,saveHistory:false,historyLimit:20},
   query:'', category:'', panels:{}, filters:{}
 };
 const copyValue = value => value === undefined ? undefined : JSON.parse(JSON.stringify(value));
@@ -22,7 +21,6 @@ export const storage = {
   set(key, value) {
     // A disabled history must never save a search or sentence by another code path.
     if ((key === 'history' || key === 'query') && !this.get('saveHistory',true)) value = key === 'history' ? [] : '';
-    if (key === 'translations' && !this.get('translatePrefs',defaults.translatePrefs).saveHistory) value = [];
     memory.set(key,copyValue(value));
     try { localStorage.setItem(prefix+key,JSON.stringify(value)); } catch {}
   }
@@ -41,9 +39,7 @@ const texts = {
   searches:['검색 기록','検索履歴','搜索历史','Search history'],
   saveSearch:['이 브라우저에 검색 기록 저장','このブラウザーに検索履歴を保存','在此浏览器中保存搜索记录','Save searches on this browser'],
   limit:['최근 검색어 최대 개수','検索履歴の上限','最近搜索数量上限','Recent search limit'],
-  translator:['문장 번역 설정','文章翻訳の設定','句子翻译设置','Translation preferences'],
   data:['로컬 데이터','ローカルデータ','本地数据','Local data'],
-  translations:['번역 기록','翻訳履歴','翻译历史','Translation history'],
   pins:['즐겨찾기 · 상단 고정','お気に入り・ピン留め','收藏与置顶','Favorites and pins'],
   clear:['삭제','消去','清除','Clear'], reset:['설정 초기화','設定をリセット','重置设置','Reset preferences'],
   clearCache:['사이트 캐시 지우기','サイトのキャッシュを消去','清除此站点的缓存','Clear site cache'],
@@ -55,7 +51,6 @@ const texts = {
   usage:['이 브라우저가 보고한 출처 전체 사용량','このオリジン全体の推定使用量','浏览器报告的整个来源估计用量','Estimated usage for this origin'],
   backup:['백업 및 복원','バックアップ・復元','备份与恢复','Backup and restore'],
   includeSearch:['검색 기록 포함','検索履歴を含める','包含搜索历史','Include search history'],
-  includeTrans:['번역 기록 포함','翻訳履歴を含める','包含翻译历史','Include translation history'],
   export:['JSON 내보내기','JSONを書き出す','导出 JSON','Export JSON'],
   merge:['기존 데이터와 병합','既存データと統合','合并现有数据','Merge with current data'],
   replace:['백업 데이터로 교체','バックアップで置き換える','用备份替换','Replace with backup'],
@@ -71,15 +66,9 @@ const texts = {
   version:['자료 확인일','資料確認日','资料核对日期','Data checked'],
   srcOfficial:['공식 사이트 · 패치 노트','公式サイト・アップデート情報','官方网站与更新公告','Official site and patch notes'],
   srcWiki:['도감 데이터 · 게임 이미지','図鑑データ・ゲーム画像','图鉴数据','Catalog data'],
-  srcDocs:['브라우저 번역 기능 문서','ブラウザー翻訳機能のドキュメント','浏览器翻译文档','Browser translation documentation'],
-  privacy:['입력한 문장은 사이트 서버나 외부 번역 서비스로 전송하지 않아. 브라우저가 언어팩을 내려받을 때는 인터넷을 사용할 수 있어.','入力した文章はサイトや外部翻訳サービスに送信されません。言語パックの取得時にはブラウザーがインターネットに接続する場合があります。','输入文本不会发送至网站服务器或第三方翻译服务；浏览器可能联网下载语言包。','The site does not send your text to a server or third-party translation service. Your browser may connect to download language packs.']
 };
 const notices = [
   ['본 용어사전은 AI를 활용하여 제작되었으며, 일부 번역이나 데이터가 부정확하거나 누락되어 있을 수 있습니다. 정확한 정보는 공식 게임 내 표기를 참고해 주세요.','本辞典はAIを利用して制作しています。表記の誤りや不足があるため、正確な情報はゲーム内の公式表記をご確認ください。','本词典借助 AI 制作，可能存在错译或数据缺漏；请以游戏内官方用语为准。','This dictionary was created with AI assistance. Translations and data may contain errors or omissions. Consult official in-game wording for accuracy.'],
-  ['문장 번역 기능은 브라우저 내장 AI 번역 기능과 엔드필드 용어 데이터베이스를 활용합니다. 일부 문장의 의미, 문법 및 게임 내 고유명사가 부정확하게 번역될 수 있으므로 중요한 번역은 사용자가 직접 확인해 주세요.','文章翻訳にはブラウザー内蔵AIとエンドフィールドの用語データを利用します。意味、文法、固有名詞に誤りが生じることがあるため、重要な翻訳はご確認ください。','句子翻译使用浏览器内置 AI 与终末地术语库；语义、语法及专有名词可能有误，请自行核查重要译文。','Sentence translation combines your browser’s built-in AI with Endfield terms. Review important translations for errors in meaning, grammar and names.'],
-  ['문장 번역 기능은 브라우저 내장 Translator API를 지원하는 브라우저 및 기기에서만 사용할 수 있습니다. 브라우저 종류, 버전, 운영체제, 기기 및 언어 조합에 따라 지원 여부가 달라질 수 있습니다. 최신 버전의 호환 브라우저 사용을 권장하며, 최초 사용 시 번역 언어팩 다운로드가 필요할 수 있습니다.','文章翻訳にはTranslator API対応環境が必要です。ブラウザー、バージョン、OS、端末、言語ペアで対応状況が異なります。最新の対応ブラウザーをご利用ください。初回は言語パックのダウンロードが必要な場合があります。','句子翻译仅适用于支持内置 Translator API 的浏览器和设备。支持情况取决于版本、系统、设备和语言组合。建议使用最新兼容版本，首次使用可能需下载语言包。','Sentence translation requires a browser and device with the built-in Translator API. Support varies by version, system, device and language pair. Use an up-to-date compatible browser. First use may require a language pack download.'],
-  ['AI 번역 기능을 지원하지 않는 환경에서도 용어 검색, 복사, 즐겨찾기 등 기본 용어사전 기능은 정상적으로 사용할 수 있습니다.','AI翻訳に未対応でも、用語検索、コピー、お気に入りは利用できます。','即使不支持 AI 翻译，也可使用搜索、复制和收藏等词典功能。','Search, copying and favorites are available even when AI translation is unsupported.'],
-  ['검색 기록, 번역 기록, 즐겨찾기 및 사용자 설정은 현재 사용 중인 브라우저에 저장됩니다. 브라우저 데이터 삭제 또는 저장공간 정리 시 해당 정보가 삭제될 수 있으며, 기기 간 자동 동기화는 지원하지 않습니다. 필요한 경우 설정 백업 기능을 이용해 주세요.','検索・翻訳履歴、お気に入り、設定はこのブラウザーに保存されます。データ削除や容量整理で失われることがあります。端末間の自動同期はありません。必要に応じてバックアップしてください。','搜索历史、翻译历史、收藏和设置只保存在当前浏览器。清理浏览器或存储空间可能导致数据丢失，设备间不会自动同步；如有需要请备份。','Histories, favorites and preferences stay in this browser. Clearing browser data or storage can remove them. Devices do not sync automatically. Export a backup when needed.'],
   ['본 웹사이트는 명일방주: 엔드필드의 공식 웹사이트가 아닌 비공식 팬메이드 용어사전입니다. 게임 및 관련 이미지에 대한 권리는 각 권리자에게 있습니다.','本サイトはアークナイツ：エンドフィールドの非公式ファン辞典です。ゲームと画像の権利は各権利者に帰属します。','本网站是《明日方舟：终末地》非官方玩家词典。游戏及相关图片的权利归各权利人所有。','This is an unofficial fan-made Arknights: Endfield dictionary. The game and its artwork belong to their respective rights holders.']
 ];
 const indexOfLang = lang => Math.max(0,langs.indexOf(lang));
@@ -112,11 +101,11 @@ export function renderFooter(root,lang) {
   const section=tag('details',undefined,root); section.open=open;
   const summary=tag('summary',t('sources',lang),section);
   section.ontoggle=()=>{if(section.isConnected)storage.set('panels',{...storage.get('panels',{}),notices:section.open});};
-  notices.forEach(row=>tag('p',row[indexOfLang(lang)],section)); tag('p',t('privacy',lang),section);
+  notices.forEach(row=>tag('p',row[indexOfLang(lang)],section));
   const region={ko:'ko-kr',ja:'ja-jp',en:'en-us'}[lang];
   const wiki={ko:'kr',ja:'jp',zh:'cn',en:'en'}[lang];
   const sources=tag('p',undefined,section);
-  for(const [key,url] of [['srcOfficial',lang==='zh'?'https://endfield.hypergryph.com/':'https://endfield.gryphline.com/'+region+'/news'],['srcWiki','https://warfarin.wiki/'+wiki],['srcDocs','https://developer.chrome.com/docs/ai/translator-api']]) {
+  for(const [key,url] of [['srcOfficial',lang==='zh'?'https://endfield.hypergryph.com/':'https://endfield.gryphline.com/'+region+'/news'],['srcWiki','https://warfarin.wiki/'+wiki]]) {
     const link=tag('a',t(key,lang),sources);link.href=url;link.target='_blank';link.rel='noopener noreferrer';sources.append(' · ');
   }
   sources.lastChild.remove(); summary.title=t('sources',lang);
@@ -125,7 +114,6 @@ const scalarString=(v,n)=>typeof v==='string' && v.length<=n;
 const plain=v=>v!==null && typeof v==='object' && !Array.isArray(v);
 const bounded=(v,min,max)=>Number.isInteger(v)&&v>=min&&v<=max;
 const keys=Object.keys(defaults);
-const historySign=h=>JSON.stringify([h.source,h.target,h.input,h.output,h.official]);
 function validated(data) {
   if(!plain(data))throw new Error('data');
   const out={};
@@ -139,15 +127,6 @@ function validated(data) {
     if(k==='category'||k==='query')valid=scalarString(v,1000);
     if(k==='pins'||k==='history') valid=Array.isArray(v)&&v.length<=(k==='pins'?10000:200)&&v.every(x=>scalarString(x,1000));
     if(k==='filters'||k==='panels')valid=plain(v)&&Object.keys(v).length<=100&&Object.entries(v).every(([key,val])=>/^[\w.-]{1,64}$/.test(key)&&!['__proto__','prototype','constructor'].includes(key)&&(typeof val==='boolean'||scalarString(val,120)));
-    if(k==='translatePrefs') {
-      valid=plain(v) && Object.entries(v).every(([key,y])=>{
-        if(key==='source')return langs.includes(y)||y==='auto';
-        if(key==='target')return langs.includes(y);
-        if(key==='historyLimit')return bounded(y,1,200);
-        return ['official','aliases','highlight','saveHistory'].includes(key)&&typeof y==='boolean';
-      });
-    }
-    if(k==='translations') valid=Array.isArray(v)&&v.length<=200&&v.every(h=>plain(h)&&langs.includes(h.target)&&(langs.includes(h.source)||h.source==='auto')&&scalarString(h.input,200000)&&scalarString(h.output,400000)&&typeof h.official==='boolean'&&((typeof h.date==='number'&&Number.isFinite(h.date))||scalarString(h.date,80))&&Array.isArray(h.termIds)&&h.termIds.length<=15000&&h.termIds.every(x=>scalarString(x,256)));
     if(!valid)throw new Error(k);
     out[k]=v;
   }
@@ -156,10 +135,9 @@ function validated(data) {
 function unique(items,signature=x=>x) {
   const seen=new Set();return items.filter(x=>{const key=signature(x);if(seen.has(key))return false;seen.add(key);return true;});
 }
-export function exportSettings(search=true,translate=false) {
+export function exportSettings(search=true) {
   const data={};for(const k of keys)data[k]=storage.get(k);
   if(!search||!data.saveHistory){delete data.history;delete data.query;}
-  if(!translate||!data.translatePrefs.saveHistory)delete data.translations;
   return {format:'endfield-lexicon',version:1,created:new Date().toISOString(),data};
 }
 export function importSettings(raw,merge,ids) {
@@ -167,13 +145,12 @@ export function importSettings(raw,merge,ids) {
   const d=validated(raw.data);
   const final=merge?Object.fromEntries(keys.map(k=>[k,storage.get(k)])):copyValue(defaults);
   for(const [k,v] of Object.entries(d)) {
-    if(k==='pins'||k==='history'||k==='translations') final[k]=unique(merge?[...v,...final[k]]:v,k==='translations'?historySign:undefined);
-    else if(k==='translatePrefs'||k==='filters'||k==='panels')final[k]={...final[k],...v};
+    if(k==='pins'||k==='history') final[k]=unique(merge?[...v,...final[k]]:v);
+    else if(k==='filters'||k==='panels')final[k]={...final[k],...v};
     else final[k]=v;
   }
   final.pins=final.pins.filter(id=>ids.has(id)); final.history=final.history.slice(0,final.historyLimit);
-  final.translations.sort((a,b)=>new Date(b.date)-new Date(a.date));final.translations=final.translations.slice(0,final.translatePrefs.historyLimit);
-  storage.set('saveHistory',final.saveHistory);storage.set('translatePrefs',final.translatePrefs);
+  storage.set('saveHistory',final.saveHistory);
   for(const k of keys)storage.set(k,final[k]);
 }
 export async function clearProjectCache() {
@@ -181,8 +158,8 @@ export async function clearProjectCache() {
   const names=await caches.keys();
   await Promise.all(names.filter(s=>s.startsWith(cachePrefix)).map(s=>caches.delete(s)));
 }
-export function initSettings({root,ui,apply,rows,translator}) {
-  let info='', includeSearch=true,includeTrans=false,mode='merge';
+export function initSettings({root,ui,apply,rows}) {
+  let info='', includeSearch=true,mode='merge';
   const refresh=()=>{
     const lang=ui(), label=k=>t(k,lang);
     root.replaceChildren();
@@ -194,11 +171,8 @@ export function initSettings({root,ui,apply,rows,translator}) {
     const lim=tag('label',label('limit')+' ',display,'setting-control'),number=tag('input',undefined,lim);
     number.type='number';number.min='1';number.max='200';number.value=storage.get('historyLimit');
     number.onchange=()=>{const v=Number(number.value);if(!bounded(v,1,200)){number.value=storage.get('historyLimit');return;}storage.set('historyLimit',v);storage.set('history',storage.get('history').slice(0,v));apply();};
-    const ts=section('translator');ts.dataset.translatorSettings='';
-    const host=tag('div',undefined,ts);
-    if(translator?.settings)translator.settings(host);else document.dispatchEvent(new CustomEvent('endfield:translator-settings',{detail:host}));
     const d=section('data'),status=tag('p',info,d);status.setAttribute('role','status');
-    const counts=[['history','searches'],['translations','translations'],['pins','pins']];
+    const counts=[['history','searches'],['pins','pins']];
     for(const [key,name] of counts){
       const line=tag('div',label(name)+' · '+storage.get(key,[]).length+' ',d,'setting-control');
       const b=button(line,label('clear'),()=>{if(confirm(label(name)+' — '+label('confirm'))){storage.set(key,[]);apply();}});b.disabled=!storage.get(key,[]).length;
@@ -224,12 +198,11 @@ export function initSettings({root,ui,apply,rows,translator}) {
         location.reload();
       }catch{status.textContent=label('error');}
     });
-    button(controls,label('reset'),()=>{if(!confirm(label('reset')+' — '+label('confirm')))return;const preserved=['history','translations','pins','translatePrefs','saveHistory'];for(const k of keys.filter(x=>!preserved.includes(x)))storage.set(k,defaults[k]);storage.set('translatePrefs',{...defaults.translatePrefs,saveHistory:storage.get('translatePrefs').saveHistory});apply();});
+    button(controls,label('reset'),()=>{if(!confirm(label('reset')+' — '+label('confirm')))return;const preserved=['history','pins','saveHistory'];for(const k of keys.filter(x=>!preserved.includes(x)))storage.set(k,defaults[k]);apply();});
     button(controls,label('all'),async()=>{if(!confirm(label('all')+' — '+label('confirm')))return;try{await clearProjectCache();wipeAll();location.reload();}catch{status.textContent=label('error');}});
     const b=section('backup');tag('p',label('backupHint'),b);
     check(b,label('includeSearch'),includeSearch,v=>{includeSearch=v;});
-    check(b,label('includeTrans'),includeTrans,v=>{includeTrans=v;});
-    button(b,label('export'),()=>{const json=JSON.stringify(exportSettings(includeSearch,includeTrans),null,2);
+    button(b,label('export'),()=>{const json=JSON.stringify(exportSettings(includeSearch),null,2);
       const url=URL.createObjectURL(new Blob([json],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='endfield-backup-'+new Date().toISOString().slice(0,10)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),5000);});
     select(b,label('import'),[['merge',label('merge')],['replace',label('replace')]],mode,v=>{mode=v;});
     const file=tag('input',undefined,b);file.type='file';file.accept='application/json,.json';file.hidden=true;

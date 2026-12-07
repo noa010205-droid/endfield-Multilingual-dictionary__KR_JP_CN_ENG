@@ -58,3 +58,16 @@ Talos Wiki Item 안내 페이지는 Under Construction 상태이며 항목별 �
 - [Buckpill S](https://endfield.wiki.gg/wiki/Buckpill_%28S%29), [Buckpill L](https://endfield.wiki.gg/wiki/Buckpill_%28L%29)
 
 각 이름은 개별 문서에 게시된 In Other Languages 표에서 옮겼습니다.
+
+
+## 2026-12-07: 클라이언트 아이템 원문 병합 (2026.12.07.12)
+
+- 기존 527개 ID 및 즐겨찾기 참조 유지. 신규 1,267개 명칭 추가 → 총 1,794개.
+- 제공된 `endfield-tables.zip`의 ItemTable.name.id와 i18n/KR,JP,CN,EN 원문을 직접 연결.
+- 2,376개 원본 ID 중 2,348개에서 4개 언어 확보, 1,616개 고유 명칭 조합 전체 반영. 누락 28개는 `scripts/client-items-missing.tsv`에 별도 보관.
+- 기존 351개 행 갱신, 빈 언어 칸 754개 채움. 동일 명칭 원본 ID들은 `clientItems`에 모두 보존. 기존 ID가 다른 중복 행은 고정 용어 호환을 위해 유지.
+- 기존 표기 6건 변경(대소문자 포함); 이전 이름은 검색 별칭으로 유지. 정확한 변경 목록은 `scripts/client-import-report.json`.
+- 원본 type을 보존하고 사전 카테고리로 매핑. 무기는 장비 부위에서 무기 분류로 분리.
+- 원본은 2026-06-22 추출본이며 최신 1.7 데이터와 동일하다고 검증되지 않았음. 테스트·내부용 이름도 포함. 원본에 없는 기존 데이터는 그대로 유지하며, 기존 항목 중 일부 언어는 여전히 비어 있음.
+- `npm run build:data` 또는 GitHub Pages 워크플로에서 자동 재병합되며 PWA 캐시 버전을 갱신.
+- `scripts/client-items.json`에 재빌드에 필요한 명칭 및 ID만 포함. 기계 번역 없음.

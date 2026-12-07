@@ -304,6 +304,7 @@ const messages={
  ]
 };
 const categories={
+ "recipe":["제작 공식·설계도","製作レシピ・設計図","配方与蓝图","Recipes & blueprints"],
  "operator": [
   "오퍼레이터",
   "オペレーター",

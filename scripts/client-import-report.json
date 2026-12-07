@@ -1,0 +1,50 @@
+{
+  "priorCount": 527,
+  "added": 1267,
+  "mergedNameGroups": 349,
+  "updatedExistingRows": 351,
+  "filledNames": 754,
+  "replacedNames": 6,
+  "rawItemIds": 2348,
+  "uniqueClientNames": 1616,
+  "missingRawItems": 28,
+  "total": 1794,
+  "conflicts": [
+    {
+      "id": "legacy-operator-endministrator-003",
+      "language": "en",
+      "previous": "Endministrator",
+      "client": "The Endministrator"
+    },
+    {
+      "id": "cuprium-ore",
+      "language": "ja",
+      "previous": "赤銅鉱石",
+      "client": "赤銅鉱物"
+    },
+    {
+      "id": "gearing-unit",
+      "language": "ja",
+      "previous": "装備部品合成機",
+      "client": "装備部品加工機"
+    },
+    {
+      "id": "gearing-unit",
+      "language": "zh",
+      "previous": "装备部件合成机",
+      "client": "装备原件机"
+    },
+    {
+      "id": "merger",
+      "language": "en",
+      "previous": "Merger",
+      "client": "Converger"
+    },
+    {
+      "id": "legacy-industry-system-blueprint-060",
+      "language": "en",
+      "previous": "system blueprint",
+      "client": "System Blueprint"
+    }
+  ]
+}

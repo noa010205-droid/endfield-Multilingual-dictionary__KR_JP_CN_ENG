@@ -65,9 +65,24 @@
     "license": "Under-construction overview. It links item subcategories but does not enumerate the complete item database."
   },
   "endfield-game-data": {
-    "name": "EndFieldGameData (community mirror of extracted client data)",
+    "name": "EndFieldGameData — 2026-06-22 client localization export",
     "url": "https://github.com/3aKHP/EndFieldGameData/releases",
-    "license": "Contains Hypergryph/Gryphline client data; the v0.2.0 release has ItemTable plus CN/EN/JP/TC/KR localization tables. Release export dated 2026-06-22; confirm freshness before treating as current."
+    "license": "User-provided v0.2.0 export. Names matched using ItemTable name.id and original localization tables; latest live version not verified."
+  },
+  "endfieldtools-items": {
+    "name": "EndfieldTools item database",
+    "url": "https://endfieldtools.dev/items/",
+    "license": "Community database; names checked by item URL and language."
+  },
+  "endfieldgg-recipes": {
+    "name": "Endfield.gg Recipes",
+    "url": "https://endfield.gg/recipes/",
+    "license": "Community database; English names from visible recipe cards."
+  },
+  "endfieldgg-weapons": {
+    "name": "Endfield.gg Weapons",
+    "url": "https://endfield.gg/weapons/",
+    "license": "Community database; English names from visible weapon cards."
   },
   "talos-wiki-item-pages": {
     "name": "Endfield Talos Wiki — individual item pages",

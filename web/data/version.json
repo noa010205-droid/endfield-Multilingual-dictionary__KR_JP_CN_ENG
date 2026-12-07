@@ -1,7 +1,10 @@
 {
-  "version": "2026.12.07.9",
+  "version": "2026.12.07.12",
   "gameVersion": "1.7",
   "updated": "2026-12-07",
-  "count": 341,
-  "sourceRows": 146
+  "count": 1794,
+  "sourceRows": 146,
+  "clientExport": "2026-06-22",
+  "clientItemIds": 2348,
+  "clientNameGroups": 1616
 }
