@@ -1,0 +1,1289 @@
+{
+  "before": 1895,
+  "total": 2062,
+  "gearCount": 291,
+  "gearReviewed": 58,
+  "materialReviewed": 126,
+  "added": [
+    {
+      "id": "catalog17-frontiers-hvy-steel-plate",
+      "en": "Frontiers HVY Steel Plate",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-frontiers-lite-armor",
+      "en": "Frontiers LITE Armor",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-frontiers-hvy-gauntlets",
+      "en": "Frontiers HVY Gauntlets",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-frontiers-lite-gloves",
+      "en": "Frontiers LITE Gloves",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-frontiers-compressed-slab",
+      "en": "Frontiers Compressed Slab",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-frontiers-composite-rha",
+      "en": "Frontiers Composite RHA",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-tide-fall-light-armor-t1",
+      "en": "Tide Fall Light Armor T1",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-wave-swell-heavy-armor",
+      "en": "Wave Swell Heavy Armor",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-deepsink-gloves",
+      "en": "Deepsink Gloves",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-turbid-cutting-torch-t1",
+      "en": "Turbid Cutting Torch T1",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-hot-work-hands-ppe",
+      "en": "Hot Work Hands PPE",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-hot-work-insulation-slab",
+      "en": "Hot Work Insulation Slab",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-aic-fieldwork-armor",
+      "en": "AIC Fieldwork Armor",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-aic-fieldwork-plate",
+      "en": "AIC Fieldwork Plate",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-aic-fieldwork-vest",
+      "en": "AIC Fieldwork Vest",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-aic-fieldwork-assault-armor",
+      "en": "AIC Fieldwork Assault Armor",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-aic-fieldwork-medic-armor",
+      "en": "AIC Fieldwork Medic Armor",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-aic-fieldwork-cqb-armor",
+      "en": "AIC Fieldwork CQB Armor",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-aic-fieldwork-mecha-armor",
+      "en": "AIC Fieldwork Mecha-Armor",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-aic-fieldwork-cqb-gloves",
+      "en": "AIC Fieldwork CQB Gloves",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-aic-fieldwork-gloves",
+      "en": "AIC Fieldwork Gloves",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-aic-fieldwork-hands",
+      "en": "AIC Fieldwork Hands",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-aic-fieldwork-wraps",
+      "en": "AIC Fieldwork Wraps",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-aic-fieldwork-assault-gloves",
+      "en": "AIC Fieldwork Assault Gloves",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-aic-fieldwork-medic-gloves",
+      "en": "AIC Fieldwork Medic Gloves",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-aic-fieldwork-mecha-gloves",
+      "en": "AIC Fieldwork Mecha-Gloves",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-aic-fieldwork-mecha-slab",
+      "en": "AIC Fieldwork Mecha-Slab",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-aic-fieldwork-machete",
+      "en": "AIC Fieldwork Machete",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-aic-fieldwork-ember",
+      "en": "AIC Fieldwork Ember",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-aic-fieldwork-flashlight",
+      "en": "AIC Fieldwork Flashlight",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-aic-fieldwork-assault-push-knife",
+      "en": "AIC Fieldwork Assault Push Knife",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-aic-fieldwork-power-bank",
+      "en": "AIC Fieldwork Power Bank",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-aic-fieldwork-cqb-hacksaw",
+      "en": "AIC Fieldwork CQB Hacksaw",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-lynx-cuirass-t1",
+      "en": "LYNX Cuirass T1",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-lynx-gauntlets-t1",
+      "en": "LYNX Gauntlets T1",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-pulser-labs-light-armor",
+      "en": "Pulser Labs Light Armor",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-pulser-labs-light-gauntlets",
+      "en": "Pulser Labs Light Gauntlets",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-pulser-labs-armor-slab",
+      "en": "Pulser Labs Armor Slab",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-deep-rampart-armor",
+      "en": "Deep Rampart Armor",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-deep-rampart-gauntlets",
+      "en": "Deep Rampart Gauntlets",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-deep-rampart-comms",
+      "en": "Deep Rampart Comms",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-rift-trekker-lite-armor",
+      "en": "Rift Trekker LITE Armor",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-rift-trekker-heavy-armor",
+      "en": "Rift Trekker Heavy Armor",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-rift-trekker-light-armor",
+      "en": "Rift Trekker Light Armor",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-rift-trekker-steel-armor",
+      "en": "Rift Trekker Steel Armor",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-rift-trekker-overalls",
+      "en": "Rift Trekker Overalls",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-rift-trekker-hvy-plate",
+      "en": "Rift Trekker HVY Plate",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-rift-trekker-gloves",
+      "en": "Rift Trekker Gloves",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-rift-trekker-hvy-gauntlets",
+      "en": "Rift Trekker HVY Gauntlets",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-rift-trekker-gauntlets",
+      "en": "Rift Trekker Gauntlets",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-rift-trekker-lite-wraps",
+      "en": "Rift Trekker LITE Wraps",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-rift-trekker-hands",
+      "en": "Rift Trekker Hands",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-rift-trekker-wraps",
+      "en": "Rift Trekker Wraps",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-rift-trekker-armor-slab",
+      "en": "Rift Trekker Armor Slab",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-rift-trekker-silver-blade",
+      "en": "Rift Trekker Silver Blade",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-rift-trekker-rock-pick",
+      "en": "Rift Trekker Rock Pick",
+      "category": "equipment"
+    },
+    {
+      "id": "catalog17-talos-cap",
+      "en": "Talos Cap",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-crimson-spearleaf",
+      "en": "Crimson Spearleaf",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-protocolith",
+      "en": "Protocolith",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-aquagen",
+      "en": "Aquagen",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-acridgen",
+      "en": "Acridgen",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-heavy-xiragen",
+      "en": "Heavy Xiragen",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cuprium-gas",
+      "en": "Cuprium Gas",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-hetonite-gas",
+      "en": "Hetonite Gas",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-pyrrolite-gas",
+      "en": "Pyrrolite Gas",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-equprium-gas",
+      "en": "Equprium Gas",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-equiragen",
+      "en": "Equiragen",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-turbid-lucidolite-gas",
+      "en": "Turbid Lucidolite Gas",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-clean-lucidolite-gas",
+      "en": "Clean Lucidolite Gas",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-pyrrolite",
+      "en": "Pyrrolite",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-l-cuprium",
+      "en": "L-Cuprium",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-lucidolite",
+      "en": "Lucidolite",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-pyrrolite-part",
+      "en": "Pyrrolite Part",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-l-cuprium-part",
+      "en": "L-Cuprium Part",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-lucidolite-part",
+      "en": "Lucidolite Part",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-pyrrolite-component",
+      "en": "Pyrrolite Component",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-separator-core",
+      "en": "Separator Core",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-lucidolite-energy-brick",
+      "en": "Lucidolite Energy Brick",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-proto-chubby-lung-shell",
+      "en": "Proto Chubby Lung Shell",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-proto-chubby-lung-heavy-shell",
+      "en": "Proto Chubby Lung Heavy Shell",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-proto-xiran-cuprium-gas",
+      "en": "Proto Xiran-Cuprium Gas",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-proto-xiran-cuprium",
+      "en": "Proto Xiran-Cuprium",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-proto-xiran-cuprium-part",
+      "en": "Proto Xiran-Cuprium Part",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-yummy-feed",
+      "en": "Yummy Feed",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-double-yummy-feed",
+      "en": "Double-Yummy Feed",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-inergen",
+      "en": "Inergen",
+      "category": "resource"
+    },
+    {
+      "id": "catalog17-xiragen",
+      "en": "Xiragen",
+      "category": "resource"
+    },
+    {
+      "id": "catalog17-amethyst-bottle-clean-water",
+      "en": "Amethyst Bottle (Clean Water)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-amethyst-bottle-cuprium-solution",
+      "en": "Amethyst Bottle (Cuprium Solution)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-amethyst-bottle-hetonite-solution",
+      "en": "Amethyst Bottle (Hetonite Solution)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-amethyst-bottle-inert-xircon-effluent",
+      "en": "Amethyst Bottle (Inert Xircon Effluent)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-amethyst-bottle-jincao-solution",
+      "en": "Amethyst Bottle (Jincao Solution)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-amethyst-bottle-liquid-heavy-xiranite",
+      "en": "Amethyst Bottle (Liquid Heavy Xiranite)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-amethyst-bottle-liquid-xiranite",
+      "en": "Amethyst Bottle (Liquid Xiranite)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-amethyst-bottle-precipitation-acid",
+      "en": "Amethyst Bottle (Precipitation Acid)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-amethyst-bottle-sewage",
+      "en": "Amethyst Bottle (Sewage)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-amethyst-bottle-xircon-effluent",
+      "en": "Amethyst Bottle (Xircon Effluent)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-amethyst-bottle-yazhen-solution",
+      "en": "Amethyst Bottle (Yazhen Solution)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-bumper-double",
+      "en": "Bumper-Double",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-bumper-excel",
+      "en": "Bumper-Excel",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cryston-bottle-clean-water",
+      "en": "Cryston Bottle (Clean Water)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cryston-bottle-cuprium-solution",
+      "en": "Cryston Bottle (Cuprium Solution)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cryston-bottle-hetonite-solution",
+      "en": "Cryston Bottle (Hetonite Solution)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cryston-bottle-inert-xircon-effluent",
+      "en": "Cryston Bottle (Inert Xircon Effluent)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cryston-bottle-jincao-solution",
+      "en": "Cryston Bottle (Jincao Solution)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cryston-bottle-liquid-heavy-xiranite",
+      "en": "Cryston Bottle (Liquid Heavy Xiranite)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cryston-bottle-liquid-xiranite",
+      "en": "Cryston Bottle (Liquid Xiranite)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cryston-bottle-precipitation-acid",
+      "en": "Cryston Bottle (Precipitation Acid)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cryston-bottle-sewage",
+      "en": "Cryston Bottle (Sewage)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cryston-bottle-xircon-effluent",
+      "en": "Cryston Bottle (Xircon Effluent)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cryston-bottle-yazhen-solution",
+      "en": "Cryston Bottle (Yazhen Solution)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cuprium-bottle-clean-water",
+      "en": "Cuprium Bottle (Clean Water)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cuprium-bottle-cuprium-solution",
+      "en": "Cuprium Bottle (Cuprium Solution)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cuprium-bottle-hetonite-solution",
+      "en": "Cuprium Bottle (Hetonite Solution)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cuprium-bottle-inert-xircon-effluent",
+      "en": "Cuprium Bottle (Inert Xircon Effluent)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cuprium-bottle-jincao-solution",
+      "en": "Cuprium Bottle (Jincao Solution)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cuprium-bottle-liquid-heavy-xiranite",
+      "en": "Cuprium Bottle (Liquid Heavy Xiranite)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cuprium-bottle-liquid-xiranite",
+      "en": "Cuprium Bottle (Liquid Xiranite)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cuprium-bottle-precipitation-acid",
+      "en": "Cuprium Bottle (Precipitation Acid)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cuprium-bottle-sewage",
+      "en": "Cuprium Bottle (Sewage)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cuprium-bottle-xircon-effluent",
+      "en": "Cuprium Bottle (Xircon Effluent)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cuprium-bottle-yazhen-solution",
+      "en": "Cuprium Bottle (Yazhen Solution)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cuprium-canister-acridgen",
+      "en": "Cuprium Canister (Acridgen)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cuprium-canister-aquagen",
+      "en": "Cuprium Canister (Aquagen)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cuprium-canister-clean-lucidolite-gas",
+      "en": "Cuprium Canister (Clean Lucidolite Gas)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cuprium-canister-cuprium-gas",
+      "en": "Cuprium Canister (Cuprium Gas)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cuprium-canister-equiragen",
+      "en": "Cuprium Canister (Equiragen)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cuprium-canister-equprium-gas",
+      "en": "Cuprium Canister (Equprium Gas)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cuprium-canister-heavy-xiragen",
+      "en": "Cuprium Canister (Heavy Xiragen)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cuprium-canister-hetonite-gas",
+      "en": "Cuprium Canister (Hetonite Gas)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cuprium-canister-inergen",
+      "en": "Cuprium Canister (Inergen)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cuprium-canister-pyrrolite-gas",
+      "en": "Cuprium Canister (Pyrrolite Gas)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cuprium-canister-turbid-lucidolite-gas",
+      "en": "Cuprium Canister (Turbid Lucidolite Gas)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-cuprium-canister-xiragen",
+      "en": "Cuprium Canister (Xiragen)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-ferrium-bottle-clean-water",
+      "en": "Ferrium Bottle (Clean Water)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-ferrium-bottle-cuprium-solution",
+      "en": "Ferrium Bottle (Cuprium Solution)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-ferrium-bottle-hetonite-solution",
+      "en": "Ferrium Bottle (Hetonite Solution)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-ferrium-bottle-inert-xircon-effluent",
+      "en": "Ferrium Bottle (Inert Xircon Effluent)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-ferrium-bottle-jincao-solution",
+      "en": "Ferrium Bottle (Jincao Solution)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-ferrium-bottle-liquid-heavy-xiranite",
+      "en": "Ferrium Bottle (Liquid Heavy Xiranite)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-ferrium-bottle-liquid-xiranite",
+      "en": "Ferrium Bottle (Liquid Xiranite)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-ferrium-bottle-precipitation-acid",
+      "en": "Ferrium Bottle (Precipitation Acid)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-ferrium-bottle-sewage",
+      "en": "Ferrium Bottle (Sewage)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-ferrium-bottle-xircon-effluent",
+      "en": "Ferrium Bottle (Xircon Effluent)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-ferrium-bottle-yazhen-solution",
+      "en": "Ferrium Bottle (Yazhen Solution)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-hetonite-bottle-clean-water",
+      "en": "Hetonite Bottle (Clean Water)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-hetonite-bottle-cuprium-solution",
+      "en": "Hetonite Bottle (Cuprium Solution)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-hetonite-bottle-hetonite-solution",
+      "en": "Hetonite Bottle (Hetonite Solution)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-hetonite-bottle-inert-xircon-effluent",
+      "en": "Hetonite Bottle (Inert Xircon Effluent)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-hetonite-bottle-jincao-solution",
+      "en": "Hetonite Bottle (Jincao Solution)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-hetonite-bottle-liquid-heavy-xiranite",
+      "en": "Hetonite Bottle (Liquid Heavy Xiranite)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-hetonite-bottle-liquid-xiranite",
+      "en": "Hetonite Bottle (Liquid Xiranite)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-hetonite-bottle-precipitation-acid",
+      "en": "Hetonite Bottle (Precipitation Acid)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-hetonite-bottle-sewage",
+      "en": "Hetonite Bottle (Sewage)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-hetonite-bottle-xircon-effluent",
+      "en": "Hetonite Bottle (Xircon Effluent)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-hetonite-bottle-yazhen-solution",
+      "en": "Hetonite Bottle (Yazhen Solution)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-steel-bottle-clean-water",
+      "en": "Steel Bottle (Clean Water)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-steel-bottle-cuprium-solution",
+      "en": "Steel Bottle (Cuprium Solution)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-steel-bottle-hetonite-solution",
+      "en": "Steel Bottle (Hetonite Solution)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-steel-bottle-inert-xircon-effluent",
+      "en": "Steel Bottle (Inert Xircon Effluent)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-steel-bottle-jincao-solution",
+      "en": "Steel Bottle (Jincao Solution)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-steel-bottle-liquid-heavy-xiranite",
+      "en": "Steel Bottle (Liquid Heavy Xiranite)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-steel-bottle-liquid-xiranite",
+      "en": "Steel Bottle (Liquid Xiranite)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-steel-bottle-precipitation-acid",
+      "en": "Steel Bottle (Precipitation Acid)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-steel-bottle-sewage",
+      "en": "Steel Bottle (Sewage)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-steel-bottle-xircon-effluent",
+      "en": "Steel Bottle (Xircon Effluent)",
+      "category": "material"
+    },
+    {
+      "id": "catalog17-steel-bottle-yazhen-solution",
+      "en": "Steel Bottle (Yazhen Solution)",
+      "category": "material"
+    }
+  ],
+  "changes": [
+    {
+      "id": "endfieldgg-recipes-liquid-xiranite",
+      "en": "Liquid Xiranite",
+      "lang": "ko",
+      "from": "액화 식양",
+      "to": "액체 식양"
+    },
+    {
+      "id": "client-item-item_liquid_xiranite_enr",
+      "en": "Liquid Heavy Xiranite",
+      "lang": "ko",
+      "from": "액화 중식양",
+      "to": "액체 중식양"
+    },
+    {
+      "id": "wiki-item-aic-luminarite",
+      "en": "Luminarite",
+      "lang": "ko",
+      "from": "",
+      "to": "명형 식양"
+    },
+    {
+      "id": "wiki-item-aic-luminarite",
+      "en": "Luminarite",
+      "lang": "ja",
+      "from": "",
+      "to": "息壌・明"
+    },
+    {
+      "id": "wiki-item-aic-luminarite",
+      "en": "Luminarite",
+      "lang": "zh",
+      "from": "",
+      "to": "明状息壤"
+    },
+    {
+      "id": "wiki-item-aic-turbidarite",
+      "en": "Turbidarite",
+      "lang": "ko",
+      "from": "",
+      "to": "회형 식양"
+    },
+    {
+      "id": "wiki-item-aic-turbidarite",
+      "en": "Turbidarite",
+      "lang": "ja",
+      "from": "",
+      "to": "息壌・晦"
+    },
+    {
+      "id": "wiki-item-aic-turbidarite",
+      "en": "Turbidarite",
+      "lang": "zh",
+      "from": "",
+      "to": "晦状息壤"
+    },
+    {
+      "id": "wiki-item-aic-equiranite",
+      "en": "Equiranite",
+      "lang": "ko",
+      "from": "",
+      "to": "형식양"
+    },
+    {
+      "id": "wiki-item-aic-equiranite",
+      "en": "Equiranite",
+      "lang": "ja",
+      "from": "",
+      "to": "衡息壌"
+    },
+    {
+      "id": "wiki-item-aic-equiranite",
+      "en": "Equiranite",
+      "lang": "zh",
+      "from": "",
+      "to": "衡息壤"
+    },
+    {
+      "id": "wiki-item-aic-cuprium-canister",
+      "en": "Cuprium Canister",
+      "lang": "ko",
+      "from": "",
+      "to": "적동 내압 캔"
+    },
+    {
+      "id": "wiki-item-aic-cuprium-canister",
+      "en": "Cuprium Canister",
+      "lang": "ja",
+      "from": "",
+      "to": "赤銅圧力タンク"
+    },
+    {
+      "id": "wiki-item-aic-cuprium-canister",
+      "en": "Cuprium Canister",
+      "lang": "zh",
+      "from": "",
+      "to": "赤铜耐压罐"
+    },
+    {
+      "id": "wiki-item-aic-hc-wuling-battery",
+      "en": "HC Wuling Battery",
+      "lang": "ko",
+      "from": "",
+      "to": "대용량 무릉 배터리"
+    },
+    {
+      "id": "wiki-item-aic-hc-wuling-battery",
+      "en": "HC Wuling Battery",
+      "lang": "ja",
+      "from": "",
+      "to": "大容量武陵バッテリー"
+    },
+    {
+      "id": "wiki-item-aic-hc-wuling-battery",
+      "en": "HC Wuling Battery",
+      "lang": "zh",
+      "from": "",
+      "to": "高容武陵电池"
+    },
+    {
+      "id": "wiki-item-aic-cupkg-luminarite-component",
+      "en": "CuPKG Luminarite Component",
+      "lang": "ko",
+      "from": "",
+      "to": "적동 명양 부품"
+    },
+    {
+      "id": "wiki-item-aic-cupkg-luminarite-component",
+      "en": "CuPKG Luminarite Component",
+      "lang": "ja",
+      "from": "",
+      "to": "銅封明壌部品"
+    },
+    {
+      "id": "wiki-item-aic-cupkg-luminarite-component",
+      "en": "CuPKG Luminarite Component",
+      "lang": "zh",
+      "from": "",
+      "to": "铜封明壤元件"
+    },
+    {
+      "id": "wiki-item-aic-cupkg-heavy-ic",
+      "en": "CuPKG Heavy IC",
+      "lang": "ko",
+      "from": "",
+      "to": "적동 중장갑 부품"
+    },
+    {
+      "id": "wiki-item-aic-cupkg-heavy-ic",
+      "en": "CuPKG Heavy IC",
+      "lang": "ja",
+      "from": "",
+      "to": "銅封重モジュール"
+    },
+    {
+      "id": "wiki-item-aic-cupkg-heavy-ic",
+      "en": "CuPKG Heavy IC",
+      "lang": "zh",
+      "from": "",
+      "to": "铜封重装组件"
+    },
+    {
+      "id": "wiki-item-aic-proto-xiranite",
+      "en": "Proto Xiranite",
+      "lang": "ko",
+      "from": "",
+      "to": "실험용 식양 덩어리"
+    },
+    {
+      "id": "wiki-item-aic-proto-xiranite",
+      "en": "Proto Xiranite",
+      "lang": "ja",
+      "from": "",
+      "to": "実験用息壌ブロック"
+    },
+    {
+      "id": "wiki-item-aic-proto-xiranite",
+      "en": "Proto Xiranite",
+      "lang": "zh",
+      "from": "",
+      "to": "实验息壤块"
+    },
+    {
+      "id": "wiki-item-aic-proto-cuprium-frame",
+      "en": "Proto Cuprium Frame",
+      "lang": "ko",
+      "from": "",
+      "to": "실험용 구리 골격"
+    },
+    {
+      "id": "wiki-item-aic-proto-cuprium-frame",
+      "en": "Proto Cuprium Frame",
+      "lang": "ja",
+      "from": "",
+      "to": "実験用銅フレーム"
+    },
+    {
+      "id": "wiki-item-aic-proto-cuprium-frame",
+      "en": "Proto Cuprium Frame",
+      "lang": "zh",
+      "from": "",
+      "to": "实验铜骨骼"
+    },
+    {
+      "id": "wiki-item-aic-proto-heavy-xiranite",
+      "en": "Proto Heavy Xiranite",
+      "lang": "ko",
+      "from": "",
+      "to": "실험용 중식양 덩어리"
+    },
+    {
+      "id": "wiki-item-aic-proto-heavy-xiranite",
+      "en": "Proto Heavy Xiranite",
+      "lang": "ja",
+      "from": "",
+      "to": "実験用重息壌ブロック"
+    },
+    {
+      "id": "wiki-item-aic-proto-heavy-xiranite",
+      "en": "Proto Heavy Xiranite",
+      "lang": "zh",
+      "from": "",
+      "to": "实验重息壤块"
+    },
+    {
+      "id": "wiki-item-aic-proto-xiran-cuprium-frame",
+      "en": "Proto Xiran-Cuprium Frame",
+      "lang": "ko",
+      "from": "",
+      "to": "실험용 식양 구리 골격"
+    },
+    {
+      "id": "wiki-item-aic-proto-xiran-cuprium-frame",
+      "en": "Proto Xiran-Cuprium Frame",
+      "lang": "ja",
+      "from": "",
+      "to": "実験用息壌銅フレーム"
+    },
+    {
+      "id": "wiki-item-aic-proto-xiran-cuprium-frame",
+      "en": "Proto Xiran-Cuprium Frame",
+      "lang": "zh",
+      "from": "",
+      "to": "实验息壤铜骨骼"
+    },
+    {
+      "id": "wiki-item-aic-xiranite-chubby-lung",
+      "en": "Xiranite Chubby Lung",
+      "lang": "ko",
+      "from": "",
+      "to": "식양 드래곤 버블"
+    },
+    {
+      "id": "wiki-item-aic-xiranite-chubby-lung",
+      "en": "Xiranite Chubby Lung",
+      "lang": "ja",
+      "from": "",
+      "to": "息壌龍泡泡"
+    },
+    {
+      "id": "wiki-item-aic-xiranite-chubby-lung",
+      "en": "Xiranite Chubby Lung",
+      "lang": "zh",
+      "from": "",
+      "to": "息壤龙泡泡"
+    },
+    {
+      "id": "wiki-item-aic-heavy-xiranite-chubby-lung",
+      "en": "Heavy Xiranite Chubby Lung",
+      "lang": "ko",
+      "from": "",
+      "to": "중식양 드래곤 버블"
+    },
+    {
+      "id": "wiki-item-aic-heavy-xiranite-chubby-lung",
+      "en": "Heavy Xiranite Chubby Lung",
+      "lang": "ja",
+      "from": "",
+      "to": "重息壌龍泡泡"
+    },
+    {
+      "id": "wiki-item-aic-heavy-xiranite-chubby-lung",
+      "en": "Heavy Xiranite Chubby Lung",
+      "lang": "zh",
+      "from": "",
+      "to": "重息壤龙泡泡"
+    },
+    {
+      "id": "wiki-item-aic-seed-oil",
+      "en": "Seed Oil",
+      "lang": "ko",
+      "from": "",
+      "to": "유채기름"
+    },
+    {
+      "id": "wiki-item-aic-seed-oil",
+      "en": "Seed Oil",
+      "lang": "ja",
+      "from": "",
+      "to": "アブラ花オイル"
+    },
+    {
+      "id": "wiki-item-aic-seed-oil",
+      "en": "Seed Oil",
+      "lang": "zh",
+      "from": "",
+      "to": "菜籽油"
+    },
+    {
+      "id": "wiki-item-aic-spice-mix-130",
+      "en": "Spice Mix 130",
+      "lang": "ko",
+      "from": "백삼십 가지 향신료",
+      "to": "백삼십향"
+    },
+    {
+      "id": "wiki-item-aic-pingtuber-leaf-powder",
+      "en": "Pingtuber Leaf Powder",
+      "lang": "ko",
+      "from": "",
+      "to": "납작 감자 잎 가루"
+    },
+    {
+      "id": "wiki-item-aic-pingtuber-leaf-powder",
+      "en": "Pingtuber Leaf Powder",
+      "lang": "ja",
+      "from": "",
+      "to": "ひらいもの葉粉末"
+    },
+    {
+      "id": "wiki-item-aic-pingtuber-leaf-powder",
+      "en": "Pingtuber Leaf Powder",
+      "lang": "zh",
+      "from": "",
+      "to": "平薯叶粉末"
+    },
+    {
+      "id": "wiki-item-aic-ballpea-pod-powder",
+      "en": "Ballpea Pod Powder",
+      "lang": "ko",
+      "from": "",
+      "to": "둥근 콩 껍질 가루"
+    },
+    {
+      "id": "wiki-item-aic-ballpea-pod-powder",
+      "en": "Ballpea Pod Powder",
+      "lang": "ja",
+      "from": "",
+      "to": "丸豆の殻粉末"
+    },
+    {
+      "id": "wiki-item-aic-ballpea-pod-powder",
+      "en": "Ballpea Pod Powder",
+      "lang": "zh",
+      "from": "",
+      "to": "球豆壳粉末"
+    }
+  ],
+  "descriptiveVariants": [
+    "Amethyst Bottle (Clean Water)",
+    "Amethyst Bottle (Cuprium Solution)",
+    "Amethyst Bottle (Hetonite Solution)",
+    "Amethyst Bottle (Inert Xircon Effluent)",
+    "Amethyst Bottle (Jincao Solution)",
+    "Amethyst Bottle (Liquid Heavy Xiranite)",
+    "Amethyst Bottle (Liquid Xiranite)",
+    "Amethyst Bottle (Precipitation Acid)",
+    "Amethyst Bottle (Sewage)",
+    "Amethyst Bottle (Xircon Effluent)",
+    "Amethyst Bottle (Yazhen Solution)",
+    "Cryston Bottle (Clean Water)",
+    "Cryston Bottle (Cuprium Solution)",
+    "Cryston Bottle (Hetonite Solution)",
+    "Cryston Bottle (Inert Xircon Effluent)",
+    "Cryston Bottle (Jincao Solution)",
+    "Cryston Bottle (Liquid Heavy Xiranite)",
+    "Cryston Bottle (Liquid Xiranite)",
+    "Cryston Bottle (Precipitation Acid)",
+    "Cryston Bottle (Sewage)",
+    "Cryston Bottle (Xircon Effluent)",
+    "Cryston Bottle (Yazhen Solution)",
+    "Cuprium Bottle (Clean Water)",
+    "Cuprium Bottle (Cuprium Solution)",
+    "Cuprium Bottle (Hetonite Solution)",
+    "Cuprium Bottle (Inert Xircon Effluent)",
+    "Cuprium Bottle (Jincao Solution)",
+    "Cuprium Bottle (Liquid Heavy Xiranite)",
+    "Cuprium Bottle (Liquid Xiranite)",
+    "Cuprium Bottle (Precipitation Acid)",
+    "Cuprium Bottle (Sewage)",
+    "Cuprium Bottle (Xircon Effluent)",
+    "Cuprium Bottle (Yazhen Solution)",
+    "Cuprium Canister (Acridgen)",
+    "Cuprium Canister (Aquagen)",
+    "Cuprium Canister (Clean Lucidolite Gas)",
+    "Cuprium Canister (Cuprium Gas)",
+    "Cuprium Canister (Equiragen)",
+    "Cuprium Canister (Equprium Gas)",
+    "Cuprium Canister (Heavy Xiragen)",
+    "Cuprium Canister (Hetonite Gas)",
+    "Cuprium Canister (Inergen)",
+    "Cuprium Canister (Pyrrolite Gas)",
+    "Cuprium Canister (Turbid Lucidolite Gas)",
+    "Cuprium Canister (Xiragen)",
+    "Ferrium Bottle (Clean Water)",
+    "Ferrium Bottle (Cuprium Solution)",
+    "Ferrium Bottle (Hetonite Solution)",
+    "Ferrium Bottle (Inert Xircon Effluent)",
+    "Ferrium Bottle (Jincao Solution)",
+    "Ferrium Bottle (Liquid Heavy Xiranite)",
+    "Ferrium Bottle (Liquid Xiranite)",
+    "Ferrium Bottle (Precipitation Acid)",
+    "Ferrium Bottle (Sewage)",
+    "Ferrium Bottle (Xircon Effluent)",
+    "Ferrium Bottle (Yazhen Solution)",
+    "Hetonite Bottle (Clean Water)",
+    "Hetonite Bottle (Cuprium Solution)",
+    "Hetonite Bottle (Hetonite Solution)",
+    "Hetonite Bottle (Inert Xircon Effluent)",
+    "Hetonite Bottle (Jincao Solution)",
+    "Hetonite Bottle (Liquid Heavy Xiranite)",
+    "Hetonite Bottle (Liquid Xiranite)",
+    "Hetonite Bottle (Precipitation Acid)",
+    "Hetonite Bottle (Sewage)",
+    "Hetonite Bottle (Xircon Effluent)",
+    "Hetonite Bottle (Yazhen Solution)",
+    "Steel Bottle (Clean Water)",
+    "Steel Bottle (Cuprium Solution)",
+    "Steel Bottle (Hetonite Solution)",
+    "Steel Bottle (Inert Xircon Effluent)",
+    "Steel Bottle (Jincao Solution)",
+    "Steel Bottle (Liquid Heavy Xiranite)",
+    "Steel Bottle (Liquid Xiranite)",
+    "Steel Bottle (Precipitation Acid)",
+    "Steel Bottle (Sewage)",
+    "Steel Bottle (Xircon Effluent)",
+    "Steel Bottle (Yazhen Solution)"
+  ],
+  "englishCatalogSize": 200,
+  "englishCatalogMissing": [],
+  "missingLocaleRows": 3,
+  "missingImageRows": 277,
+  "thumbnailCandidates": 1785,
+  "notes": "SKPORT is dynamically loaded and was not directly enumerated. Gear and material names from Warfarin 1.7, supplemental Talos Wiki English list. Thumbnail URLs are candidates unless explicitly checked; no bulk image download or live deployment performed."
+}

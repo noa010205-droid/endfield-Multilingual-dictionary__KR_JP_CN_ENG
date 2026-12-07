@@ -169,7 +169,7 @@ function showDetails(row){
  el.detail.append(list);
  const sources=document.createElement('div');sources.className='detail-sources';
  for(const id of row.sources||[]){const ref=window.endfieldSources?.[id];if(!ref)continue;const a=document.createElement('a');a.href=ref.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=ref.name;sources.append(a,document.createTextNode(' '));}
- if(row.thumbnail){const a=document.createElement('a');const war=row.thumbnail.source==='warfarin-facilities';a.href=war?'https://warfarin.wiki/kr/facilities':'https://endfieldtools.dev/';a.target='_blank';a.rel='noopener noreferrer';a.textContent=(war?'Images: Warfarin Wiki':'Images: EndfieldTools.DEV')+' / © GRYPHLINE';sources.append(a);if(row.thumbnail.representative)add(({ko:'이미지',ja:'画像',zh:'图片',en:'Image'})[ui()],({ko:'세트 대표 장비',ja:'セットの代表装備',zh:'套装代表装备',en:'Representative set piece'})[ui()]);}
+ if(row.thumbnail){const a=document.createElement('a');const war=row.thumbnail.source?.startsWith('warfarin-');a.href=war?(row.category==='equipment'?'https://warfarin.wiki/kr/gear':row.category==='facility'?'https://warfarin.wiki/kr/facilities':'https://warfarin.wiki/kr/items'):'https://endfieldtools.dev/';a.target='_blank';a.rel='noopener noreferrer';a.textContent=(war?'Images: Warfarin Wiki':'Images: EndfieldTools.DEV')+' / © GRYPHLINE';sources.append(a);if(row.thumbnail.representative)add(({ko:'이미지',ja:'画像',zh:'图片',en:'Image'})[ui()],({ko:'세트 대표 장비',ja:'セットの代表装備',zh:'套装代表装备',en:'Representative set piece'})[ui()]);}
  if(sources.childElementCount)el.detail.append(sources);
  el.dialog.showModal();
 }

@@ -96,3 +96,8 @@ Talos Wiki Item 안내 페이지는 Under Construction 상태이며 항목별 �
 - 설비 명칭 및 건물 이미지 ID: https://warfarin.wiki/ 및 https://static.warfarin.wiki/ . 목록 112개 영문명을 대조했고 이미지 경로는 일부만 직접 확인.
 - 공식 한국어 업데이트 안내에서 암관 → 매립형 파이프 명칭 변경 확인. 이름 변경 전 검색 별칭 보존. 기계 번역 없음.
 - 실제 매핑 자료: scripts/review-image-map.json, scripts/facility-review-names.json. 이미지 후보의 확인 여부 및 출처는 매핑 자료에 기록.
+
+
+## 1.7 추가 출처
+
+Warfarin Wiki 4개 언어 장비/아이템 카탈로그, Talos Wiki 영문 AIC Products 목록. 상세 출처와 한계: [CATALOG_UPDATE_1.7.md](CATALOG_UPDATE_1.7.md).

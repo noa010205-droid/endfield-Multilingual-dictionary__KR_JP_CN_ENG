@@ -113,5 +113,20 @@
     "name": "Warfarin Wiki v1.7 — facility catalog / game assets © GRYPHLINE",
     "url": "https://warfarin.wiki/kr/facilities",
     "license": "Fan wiki; 112 listed names checked against dictionary English/Korean; building IDs from individual pages. Some image URLs are candidates following verified CDN pattern, not individually tested."
+  },
+  "warfarin-gear-17": {
+    "name": "Warfarin Wiki v1.7 — four-language gear catalog",
+    "url": "https://warfarin.wiki/kr/gear",
+    "license": "Fan wiki; localized catalog labels matched by item order. Game assets © GRYPHLINE. Cross-checked with /en/gear, /jp/gear, /cn/gear."
+  },
+  "warfarin-items-17": {
+    "name": "Warfarin Wiki v1.7 — four-language item catalog (2026-11-25)",
+    "url": "https://warfarin.wiki/kr/items",
+    "license": "Fan wiki; localized item labels matched by item order across /kr/items, /jp/items, /cn/items, /en/items. Game assets © GRYPHLINE."
+  },
+  "talos-aic-index-en": {
+    "name": "Talos Wiki AIC Products — English index",
+    "url": "https://endfield.wiki.gg/wiki/Category:AIC_Products",
+    "license": "Compared with saved 200-entry English list. Parenthetical container labels combine known localized base and contents; not independently verified in-game names. English-only entries may lack current localizations."
   }
 }

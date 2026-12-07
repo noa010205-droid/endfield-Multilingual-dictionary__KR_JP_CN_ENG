@@ -6596,13 +6596,14 @@
     "sources": [
       "warfarin-ko",
       "talos-wiki",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "notes": "적동 조각을 가공해 만드는 기본 부품. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
     "clientItems": [
@@ -6656,13 +6657,14 @@
     "sources": [
       "warfarin-ko",
       "talos-wiki",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "notes": "적동 광석을 정련해 얻는 금속 덩어리. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
     "clientItems": [
@@ -6716,13 +6718,14 @@
       "talos-wiki",
       "warfarin-ko",
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "notes": "오리지늄 크러스트와 일본어 표기 オリゴクラスト를 검색 별칭으로 지원합니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
     "clientItems": [
@@ -7132,14 +7135,15 @@
     "sources": [
       "talos-wiki",
       "warfarin-ko",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "적동 부품과는 다른 혁동 계열 재료. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -13212,14 +13216,15 @@
     "sources": [
       "talos-wiki-item-pages",
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Originium_Powder / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -13264,14 +13269,15 @@
     "sources": [
       "talos-wiki-item-pages",
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Ferrium_Part / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -13373,14 +13379,15 @@
     "sources": [
       "talos-wiki-item-pages",
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Amethyst_Fiber / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -13587,14 +13594,15 @@
     "sources": [
       "talos-wiki-item-pages",
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Ground_Citrome_Powder / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -13739,7 +13747,8 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-item-pages"
+      "talos-wiki-item-pages",
+      "warfarin-items-17"
     ],
     "official": false,
     "verified": {
@@ -13770,7 +13779,8 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-item-pages"
+      "talos-wiki-item-pages",
+      "warfarin-items-17"
     ],
     "official": false,
     "verified": {
@@ -13782,7 +13792,15 @@
     "glossary": true,
     "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/T-Cuprium_Part",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_copper_hui_cmpt",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_copper_hui_cmpt.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
   },
   {
     "id": "wiki-item-cuprium-solution",
@@ -13802,14 +13820,15 @@
     },
     "sources": [
       "talos-wiki-item-pages",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Cuprium_Solution / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -13853,14 +13872,15 @@
     },
     "sources": [
       "talos-wiki-item-pages",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Cuprium_Bottle / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -13977,14 +13997,15 @@
     "sources": [
       "talos-wiki-item-pages",
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Xiranite_Component / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -14190,14 +14211,15 @@
     "sources": [
       "talos-wiki-item-pages",
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Ferrium / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -14242,14 +14264,15 @@
     "sources": [
       "talos-wiki-item-pages",
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Carbon / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -14294,14 +14317,15 @@
     "sources": [
       "talos-wiki-item-pages",
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Carbon_Powder / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -14346,14 +14370,15 @@
     "sources": [
       "talos-wiki-item-pages",
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Ferrium_Powder / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -14501,7 +14526,8 @@
     },
     "sources": [
       "talos-wiki-items",
-      "talos-locales"
+      "talos-locales",
+      "warfarin-items-17"
     ],
     "official": false,
     "verified": {
@@ -14534,14 +14560,15 @@
     "sources": [
       "talos-wiki-items",
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -14592,14 +14619,15 @@
     "sources": [
       "talos-wiki-items",
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -14650,14 +14678,15 @@
     "sources": [
       "talos-wiki-items",
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -14701,14 +14730,15 @@
     },
     "sources": [
       "talos-wiki-items",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -14758,14 +14788,15 @@
     },
     "sources": [
       "talos-wiki-items",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -14808,9 +14839,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "명형 식양",
+      "ja": "息壌・明",
+      "zh": "明状息壤",
       "en": "Luminarite"
     },
     "aliases": {
@@ -14820,28 +14851,37 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-items-17"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_xiranite_ming",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_xiranite_ming.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-image-verified"
+    }
   },
   {
     "id": "wiki-item-aic-turbidarite",
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "회형 식양",
+      "ja": "息壌・晦",
+      "zh": "晦状息壤",
       "en": "Turbidarite"
     },
     "aliases": {
@@ -14851,19 +14891,28 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-items-17"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_xiranite_hui",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_xiranite_hui.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
   },
   {
     "id": "wiki-item-aic-equprium",
@@ -14883,7 +14932,8 @@
     },
     "sources": [
       "talos-wiki-items",
-      "talos-locales"
+      "talos-locales",
+      "warfarin-items-17"
     ],
     "official": false,
     "verified": {
@@ -14902,9 +14952,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "형식양",
+      "ja": "衡息壌",
+      "zh": "衡息壤",
       "en": "Equiranite"
     },
     "aliases": {
@@ -14914,59 +14964,79 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-items-17"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_xiranite_enr_heng",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_xiranite_enr_heng.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
   },
   {
     "id": "wiki-item-aic-cupkg-luminarite-component",
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "적동 명양 부품",
+      "ja": "銅封明壌部品",
+      "zh": "铜封明壤元件",
       "en": "CuPKG Luminarite Component"
     },
     "aliases": {
-      "ko": [],
+      "ko": [
+        "적동 명양부품"
+      ],
       "ja": [],
       "zh": [],
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-items-17"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_copper_xiranite_ming",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_copper_xiranite_ming.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-image-verified"
+    }
   },
   {
     "id": "wiki-item-aic-cupkg-heavy-ic",
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "적동 중장갑 부품",
+      "ja": "銅封重モジュール",
+      "zh": "铜封重装组件",
       "en": "CuPKG Heavy IC"
     },
     "aliases": {
@@ -14976,19 +15046,28 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-items-17"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_copper_xiranite_hui",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_copper_xiranite_hui.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
   },
   {
     "id": "wiki-item-aic-ground-pepper",
@@ -15008,7 +15087,8 @@
     },
     "sources": [
       "talos-wiki-items",
-      "talos-locales"
+      "talos-locales",
+      "warfarin-items-17"
     ],
     "official": false,
     "verified": {
@@ -15040,7 +15120,8 @@
     },
     "sources": [
       "talos-wiki-items",
-      "talos-locales"
+      "talos-locales",
+      "warfarin-items-17"
     ],
     "official": false,
     "verified": {
@@ -15072,7 +15153,8 @@
     },
     "sources": [
       "talos-wiki-items",
-      "talos-locales"
+      "talos-locales",
+      "warfarin-items-17"
     ],
     "official": false,
     "verified": {
@@ -15091,9 +15173,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "유채기름",
+      "ja": "アブラ花オイル",
+      "zh": "菜籽油",
       "en": "Seed Oil"
     },
     "aliases": {
@@ -15103,13 +15185,14 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-items-17"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
@@ -15122,20 +15205,23 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "백삼십 가지 향신료",
+      "ko": "백삼십향",
       "ja": "百三十味",
       "zh": "一百三十香",
       "en": "Spice Mix 130"
     },
     "aliases": {
-      "ko": [],
+      "ko": [
+        "백삼십 가지 향신료"
+      ],
       "ja": [],
       "zh": [],
       "en": []
     },
     "sources": [
       "talos-wiki-items",
-      "talos-locales"
+      "talos-locales",
+      "warfarin-items-17"
     ],
     "official": false,
     "verified": {
@@ -15167,7 +15253,8 @@
     },
     "sources": [
       "talos-wiki-items",
-      "talos-locales"
+      "talos-locales",
+      "warfarin-items-17"
     ],
     "official": false,
     "verified": {
@@ -15199,7 +15286,8 @@
     },
     "sources": [
       "talos-wiki-items",
-      "talos-locales"
+      "talos-locales",
+      "warfarin-items-17"
     ],
     "official": false,
     "verified": {
@@ -15218,9 +15306,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "납작 감자 잎 가루",
+      "ja": "ひらいもの葉粉末",
+      "zh": "平薯叶粉末",
       "en": "Pingtuber Leaf Powder"
     },
     "aliases": {
@@ -15230,13 +15318,14 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-items-17"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
@@ -15249,9 +15338,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "둥근 콩 껍질 가루",
+      "ja": "丸豆の殻粉末",
+      "zh": "球豆壳粉末",
       "en": "Ballpea Pod Powder"
     },
     "aliases": {
@@ -15261,13 +15350,14 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-items-17"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
@@ -15293,14 +15383,15 @@
     },
     "sources": [
       "talos-wiki-items",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -15397,9 +15488,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "적동 내압 캔",
+      "ja": "赤銅圧力タンク",
+      "zh": "赤铜耐压罐",
       "en": "Cuprium Canister"
     },
     "aliases": {
@@ -15409,28 +15500,37 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-items-17"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_copper_jar",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_copper_jar.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
   },
   {
     "id": "wiki-item-aic-hc-wuling-battery",
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "대용량 무릉 배터리",
+      "ja": "大容量武陵バッテリー",
+      "zh": "高容武陵电池",
       "en": "HC Wuling Battery"
     },
     "aliases": {
@@ -15440,19 +15540,28 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-items-17"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_proc_battery_6",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_proc_battery_6.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
   },
   {
     "id": "wiki-item-aic-amethyst-part",
@@ -15473,14 +15582,15 @@
     "sources": [
       "talos-wiki-items",
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -15531,14 +15641,15 @@
     "sources": [
       "talos-wiki-items",
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -15582,14 +15693,15 @@
     },
     "sources": [
       "talos-wiki-items",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -15633,14 +15745,15 @@
     },
     "sources": [
       "talos-wiki-items",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -15684,14 +15797,15 @@
     },
     "sources": [
       "talos-wiki-items",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -15735,14 +15849,15 @@
     },
     "sources": [
       "talos-wiki-items",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -15786,14 +15901,15 @@
     },
     "sources": [
       "talos-wiki-items",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -15862,9 +15978,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "실험용 구리 골격",
+      "ja": "実験用銅フレーム",
+      "zh": "实验铜骨骼",
       "en": "Proto Cuprium Frame"
     },
     "aliases": {
@@ -15874,13 +15990,14 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-items-17"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
@@ -15893,9 +16010,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "실험용 식양 구리 골격",
+      "ja": "実験用息壌銅フレーム",
+      "zh": "实验息壤铜骨骼",
       "en": "Proto Xiran-Cuprium Frame"
     },
     "aliases": {
@@ -15905,13 +16022,14 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-items-17"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
@@ -15924,9 +16042,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "식양 드래곤 버블",
+      "ja": "息壌龍泡泡",
+      "zh": "息壤龙泡泡",
       "en": "Xiranite Chubby Lung"
     },
     "aliases": {
@@ -15936,13 +16054,14 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-items-17"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
@@ -15955,9 +16074,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "중식양 드래곤 버블",
+      "ja": "重息壌龍泡泡",
+      "zh": "重息壤龙泡泡",
       "en": "Heavy Xiranite Chubby Lung"
     },
     "aliases": {
@@ -15967,13 +16086,14 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-items-17"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
@@ -15986,9 +16106,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "실험용 식양 덩어리",
+      "ja": "実験用息壌ブロック",
+      "zh": "实验息壤块",
       "en": "Proto Xiranite"
     },
     "aliases": {
@@ -15998,13 +16118,14 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-items-17"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
@@ -16017,9 +16138,9 @@
     "category": "material",
     "subcategory": "AIC Products",
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "실험용 중식양 덩어리",
+      "ja": "実験用重息壌ブロック",
+      "zh": "实验重息壤块",
       "en": "Proto Heavy Xiranite"
     },
     "aliases": {
@@ -16029,13 +16150,14 @@
       "en": []
     },
     "sources": [
-      "talos-wiki-items"
+      "talos-wiki-items",
+      "warfarin-items-17"
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
@@ -20284,14 +20406,15 @@
     },
     "sources": [
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -20437,14 +20560,15 @@
     },
     "sources": [
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -20560,14 +20684,15 @@
     },
     "sources": [
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -20617,14 +20742,15 @@
     },
     "sources": [
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -21088,14 +21214,15 @@
     },
     "sources": [
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -21661,14 +21788,15 @@
     },
     "sources": [
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -21778,14 +21906,15 @@
     },
     "sources": [
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -21829,14 +21958,15 @@
     },
     "sources": [
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -21880,14 +22010,15 @@
     },
     "sources": [
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -21931,14 +22062,15 @@
     },
     "sources": [
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -21988,14 +22120,15 @@
     },
     "sources": [
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -22045,14 +22178,15 @@
     },
     "sources": [
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -22147,14 +22281,15 @@
     },
     "sources": [
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -22270,14 +22405,15 @@
     },
     "sources": [
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -22576,14 +22712,15 @@
     },
     "sources": [
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -22735,14 +22872,15 @@
     },
     "sources": [
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -23200,14 +23338,15 @@
     },
     "sources": [
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -23404,14 +23543,15 @@
     },
     "sources": [
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -23461,14 +23601,15 @@
     },
     "sources": [
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -23505,27 +23646,30 @@
     "category": "material",
     "subcategory": "Recipe products",
     "names": {
-      "ko": "액화 식양",
+      "ko": "액체 식양",
       "ja": "液化息壌",
       "zh": "液化息壤",
       "en": "Liquid Xiranite"
     },
     "aliases": {
-      "ko": [],
+      "ko": [
+        "액화 식양"
+      ],
       "ja": [],
       "zh": [],
       "en": []
     },
     "sources": [
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -23875,14 +24019,15 @@
     },
     "sources": [
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -23926,14 +24071,15 @@
     },
     "sources": [
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -24289,14 +24435,15 @@
     },
     "sources": [
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -24391,14 +24538,15 @@
     },
     "sources": [
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -24703,14 +24851,15 @@
     },
     "sources": [
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -24755,14 +24904,15 @@
     "sources": [
       "endfieldgg-recipes",
       "endfieldtools-items",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -24879,14 +25029,15 @@
     "sources": [
       "endfieldgg-recipes",
       "endfieldtools-items",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -25491,14 +25642,15 @@
     },
     "sources": [
       "endfieldgg-recipes",
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "Endfield.gg 목록의 영어 이름. 다른 언어 표기는 확인되지 않았습니다. / 2026-06-22 클라이언트 추출 원문 대조. 이전 표기는 별칭에 보존.",
@@ -31014,18 +31166,19 @@
       "en": []
     },
     "sources": [
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-gear-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "2026-06-22 클라이언트 추출 원문. 내부용·테스트 명칭이 포함될 수 있음. 최신 버전 미검증.",
-    "gameVersion": "2026-06-22 export",
+    "gameVersion": "1.7",
     "updated": "2026-12-07",
     "clientExport": "2026-06-22",
     "clientItems": [
@@ -31070,18 +31223,19 @@
       "en": []
     },
     "sources": [
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-gear-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "2026-06-22 클라이언트 추출 원문. 내부용·테스트 명칭이 포함될 수 있음. 최신 버전 미검증.",
-    "gameVersion": "2026-06-22 export",
+    "gameVersion": "1.7",
     "updated": "2026-12-07",
     "clientExport": "2026-06-22",
     "clientItems": [
@@ -37256,18 +37410,19 @@
       "en": []
     },
     "sources": [
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "2026-06-22 클라이언트 추출 원문. 내부용·테스트 명칭이 포함될 수 있음. 최신 버전 미검증.",
-    "gameVersion": "2026-06-22 export",
+    "gameVersion": "1.7",
     "updated": "2026-12-07",
     "clientExport": "2026-06-22",
     "clientItems": [
@@ -37306,18 +37461,19 @@
       "en": []
     },
     "sources": [
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "2026-06-22 클라이언트 추출 원문. 내부용·테스트 명칭이 포함될 수 있음. 최신 버전 미검증.",
-    "gameVersion": "2026-06-22 export",
+    "gameVersion": "1.7",
     "updated": "2026-12-07",
     "clientExport": "2026-06-22",
     "clientItems": [
@@ -37356,18 +37512,19 @@
       "en": []
     },
     "sources": [
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "2026-06-22 클라이언트 추출 원문. 내부용·테스트 명칭이 포함될 수 있음. 최신 버전 미검증.",
-    "gameVersion": "2026-06-22 export",
+    "gameVersion": "1.7",
     "updated": "2026-12-07",
     "clientExport": "2026-06-22",
     "clientItems": [
@@ -37406,18 +37563,19 @@
       "en": []
     },
     "sources": [
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "2026-06-22 클라이언트 추출 원문. 내부용·테스트 명칭이 포함될 수 있음. 최신 버전 미검증.",
-    "gameVersion": "2026-06-22 export",
+    "gameVersion": "1.7",
     "updated": "2026-12-07",
     "clientExport": "2026-06-22",
     "clientItems": [
@@ -38956,18 +39114,19 @@
       "en": []
     },
     "sources": [
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "2026-06-22 클라이언트 추출 원문. 내부용·테스트 명칭이 포함될 수 있음. 최신 버전 미검증.",
-    "gameVersion": "2026-06-22 export",
+    "gameVersion": "1.7",
     "updated": "2026-12-07",
     "clientExport": "2026-06-22",
     "clientItems": [
@@ -39012,18 +39171,19 @@
       "en": []
     },
     "sources": [
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "2026-06-22 클라이언트 추출 원문. 내부용·테스트 명칭이 포함될 수 있음. 최신 버전 미검증.",
-    "gameVersion": "2026-06-22 export",
+    "gameVersion": "1.7",
     "updated": "2026-12-07",
     "clientExport": "2026-06-22",
     "clientItems": [
@@ -39198,18 +39358,19 @@
       "en": []
     },
     "sources": [
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "2026-06-22 클라이언트 추출 원문. 내부용·테스트 명칭이 포함될 수 있음. 최신 버전 미검증.",
-    "gameVersion": "2026-06-22 export",
+    "gameVersion": "1.7",
     "updated": "2026-12-07",
     "clientExport": "2026-06-22",
     "clientItems": [
@@ -39254,18 +39415,19 @@
       "en": []
     },
     "sources": [
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "2026-06-22 클라이언트 추출 원문. 내부용·테스트 명칭이 포함될 수 있음. 최신 버전 미검증.",
-    "gameVersion": "2026-06-22 export",
+    "gameVersion": "1.7",
     "updated": "2026-12-07",
     "clientExport": "2026-06-22",
     "clientItems": [
@@ -39342,30 +39504,33 @@
     "category": "material",
     "subcategory": "공업 생산품 및 일반 재료",
     "names": {
-      "ko": "액화 중식양",
+      "ko": "액체 중식양",
       "ja": "液化重息壌",
       "zh": "液化重息壤",
       "en": "Liquid Heavy Xiranite"
     },
     "aliases": {
-      "ko": [],
+      "ko": [
+        "액화 중식양"
+      ],
       "ja": [],
       "zh": [],
       "en": []
     },
     "sources": [
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "2026-06-22 클라이언트 추출 원문. 내부용·테스트 명칭이 포함될 수 있음. 최신 버전 미검증.",
-    "gameVersion": "2026-06-22 export",
+    "gameVersion": "1.7",
     "updated": "2026-12-07",
     "clientExport": "2026-06-22",
     "clientItems": [
@@ -39404,18 +39569,19 @@
       "en": []
     },
     "sources": [
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "2026-06-22 클라이언트 추출 원문. 내부용·테스트 명칭이 포함될 수 있음. 최신 버전 미검증.",
-    "gameVersion": "2026-06-22 export",
+    "gameVersion": "1.7",
     "updated": "2026-12-07",
     "clientExport": "2026-06-22",
     "clientItems": [
@@ -39454,18 +39620,19 @@
       "en": []
     },
     "sources": [
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "2026-06-22 클라이언트 추출 원문. 내부용·테스트 명칭이 포함될 수 있음. 최신 버전 미검증.",
-    "gameVersion": "2026-06-22 export",
+    "gameVersion": "1.7",
     "updated": "2026-12-07",
     "clientExport": "2026-06-22",
     "clientItems": [
@@ -40954,18 +41121,19 @@
       "en": []
     },
     "sources": [
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "2026-06-22 클라이언트 추출 원문. 내부용·테스트 명칭이 포함될 수 있음. 최신 버전 미검증.",
-    "gameVersion": "2026-06-22 export",
+    "gameVersion": "1.7",
     "updated": "2026-12-07",
     "clientExport": "2026-06-22",
     "clientItems": [
@@ -41160,18 +41328,19 @@
       "en": []
     },
     "sources": [
-      "endfield-game-data"
+      "endfield-game-data",
+      "warfarin-items-17"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
     },
     "glossary": true,
     "notes": "2026-06-22 클라이언트 추출 원문. 내부용·테스트 명칭이 포함될 수 있음. 최신 버전 미검증.",
-    "gameVersion": "2026-06-22 export",
+    "gameVersion": "1.7",
     "updated": "2026-12-07",
     "clientExport": "2026-06-22",
     "clientItems": [
@@ -95551,5 +95720,5743 @@
     "notes": "다국어 색인에서 동일 영문 명칭을 대응한 자료. SKPORT 직접 대조 및 내부 ID는 미확인.",
     "gameVersion": "1.7 reference",
     "updated": "2026-12-07"
+  },
+  {
+    "id": "catalog17-frontiers-hvy-steel-plate",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "개척자 가중 강철 방어구",
+      "ja": "パイオニア重量鋼製防具",
+      "zh": "拓荒增重钢甲",
+      "en": "Frontiers HVY Steel Plate"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_atb01_body_06",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_suit_atb01_body_06.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-image-verified"
+    }
+  },
+  {
+    "id": "catalog17-frontiers-lite-armor",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "개척자 경량 방어구",
+      "ja": "パイオニア軽量防具",
+      "zh": "拓荒减重护甲",
+      "en": "Frontiers LITE Armor"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_atb01_body_07",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_suit_atb01_body_07.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-frontiers-hvy-gauntlets",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "개척자 가중 금속 장갑",
+      "ja": "パイオニア重量ガントレット",
+      "zh": "拓荒增重手甲",
+      "en": "Frontiers HVY Gauntlets"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_atb01_hand_04",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_suit_atb01_hand_04.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-frontiers-lite-gloves",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "개척자 경량 보호 장갑",
+      "ja": "パイオニア軽量プロテクター",
+      "zh": "拓荒减重护手",
+      "en": "Frontiers LITE Gloves"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_atb01_hand_05",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_suit_atb01_hand_05.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-frontiers-compressed-slab",
+    "category": "equipment",
+    "subcategory": "부속품",
+    "names": {
+      "ko": "개척자 압착판",
+      "ja": "パイオニア積層板",
+      "zh": "拓荒压合板",
+      "en": "Frontiers Compressed Slab"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_atb01_edc_08",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_suit_atb01_edc_08.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-frontiers-composite-rha",
+    "category": "equipment",
+    "subcategory": "부속품",
+    "names": {
+      "ko": "개척자 다층 강철판",
+      "ja": "パイオニア多層鋼板",
+      "zh": "拓荒多层钢板",
+      "en": "Frontiers Composite RHA"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_atb01_edc_07",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_suit_atb01_edc_07.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-tide-fall-light-armor-t1",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "낙조 경갑 · I",
+      "ja": "干潮軽防具Ⅰ",
+      "zh": "落潮轻甲·壹型",
+      "en": "Tide Fall Light Armor T1"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_burst01_body_02",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_suit_burst01_body_02.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-wave-swell-heavy-armor",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "파도 중장갑",
+      "ja": "奔浪ヘビーアーマー",
+      "zh": "涌浪重装甲",
+      "en": "Wave Swell Heavy Armor"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_burst01_body_03",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_suit_burst01_body_03.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-deepsink-gloves",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "잠수 장갑",
+      "ja": "沈水グローブ",
+      "zh": "沉水手套",
+      "en": "Deepsink Gloves"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_burst01_hand_02",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_suit_burst01_hand_02.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-turbid-cutting-torch-t1",
+    "category": "equipment",
+    "subcategory": "부속품",
+    "names": {
+      "ko": "탁류 화염 절단기 · I",
+      "ja": "濁流ホットカッターⅠ",
+      "zh": "浊流切割炬·壹型",
+      "en": "Turbid Cutting Torch T1"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_burst01_edc_03",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_suit_burst01_edc_03.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-hot-work-hands-ppe",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "열 작업용 보호 장갑",
+      "ja": "火山用プロテクター",
+      "zh": "动火用护手",
+      "en": "Hot Work Hands PPE"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_fire_natr01_hand_04",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_suit_fire_natr01_hand_04.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-hot-work-insulation-slab",
+    "category": "equipment",
+    "subcategory": "부속품",
+    "names": {
+      "ko": "열 작업용 단열판",
+      "ja": "火山用遮熱板",
+      "zh": "动火用隔温板",
+      "en": "Hot Work Insulation Slab"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_fire_natr01_edc_04",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_suit_fire_natr01_edc_04.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-aic-fieldwork-armor",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "통합 실전 훈련 방어구",
+      "ja": "集成訓練防具",
+      "zh": "集成实训护甲",
+      "en": "AIC Fieldwork Armor"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling00_body_01",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling00_body_01.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-aic-fieldwork-plate",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "통합 실전 훈련 강철 방어구",
+      "ja": "集成訓練鋼製防具",
+      "zh": "集成实训钢甲",
+      "en": "AIC Fieldwork Plate"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling00_body_02",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling00_body_02.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-aic-fieldwork-vest",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "통합 실전 훈련 흉갑",
+      "ja": "集成訓練ベスト",
+      "zh": "集成实训胸甲",
+      "en": "AIC Fieldwork Vest"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling00_body_03",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling00_body_03.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-aic-fieldwork-assault-armor",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "통합 실전 훈련 습격 방어구",
+      "ja": "集成訓練強襲防具",
+      "zh": "集成实训突袭护甲",
+      "en": "AIC Fieldwork Assault Armor"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling00_body_04",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling00_body_04.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-aic-fieldwork-medic-armor",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "통합 실전 훈련 의료 방어구",
+      "ja": "集成訓練医療防具",
+      "zh": "集成实训医疗护甲",
+      "en": "AIC Fieldwork Medic Armor"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling00_body_05",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling00_body_05.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-aic-fieldwork-cqb-armor",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "통합 실전 훈련 도검형 방어구",
+      "ja": "集成訓練剣術防具",
+      "zh": "集成实训刃装护甲",
+      "en": "AIC Fieldwork CQB Armor"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling00_body_06",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling00_body_06.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-aic-fieldwork-mecha-armor",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "통합 실전 훈련 중장비 방어구",
+      "ja": "集成訓練重装防具",
+      "zh": "集成实训重械护甲",
+      "en": "AIC Fieldwork Mecha-Armor"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling00_body_07",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling00_body_07.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-aic-fieldwork-cqb-gloves",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "통합 실전 훈련 도검형 보호 장갑",
+      "ja": "集成訓練剣術プロテクター",
+      "zh": "集成实训刃装护手",
+      "en": "AIC Fieldwork CQB Gloves"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling00_hand_06",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling00_hand_06.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-aic-fieldwork-gloves",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "통합 실전 훈련 장갑",
+      "ja": "集成訓練グローブ",
+      "zh": "集成实训手套",
+      "en": "AIC Fieldwork Gloves"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling00_hand_01",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling00_hand_01.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-aic-fieldwork-hands",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "통합 실전 훈련 보호 장갑",
+      "ja": "集成訓練プロテクター",
+      "zh": "集成实训护手",
+      "en": "AIC Fieldwork Hands"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling00_hand_02",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling00_hand_02.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-aic-fieldwork-wraps",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "통합 실전 훈련 붕대",
+      "ja": "集成訓練サポーター",
+      "zh": "集成实训缠带",
+      "en": "AIC Fieldwork Wraps"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling00_hand_03",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling00_hand_03.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-aic-fieldwork-assault-gloves",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "통합 실전 훈련 습격 보호 장갑",
+      "ja": "集成訓練強襲プロテクター",
+      "zh": "集成实训突袭护手",
+      "en": "AIC Fieldwork Assault Gloves"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling00_hand_04",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling00_hand_04.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-aic-fieldwork-medic-gloves",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "통합 실전 훈련 의료 보호 장갑",
+      "ja": "集成訓練医療プロテクター",
+      "zh": "集成实训医疗护手",
+      "en": "AIC Fieldwork Medic Gloves"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling00_hand_05",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling00_hand_05.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-aic-fieldwork-mecha-gloves",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "통합 실전 훈련 중장비 보호 장갑",
+      "ja": "集成訓練重装プロテクター",
+      "zh": "集成实训重械护手",
+      "en": "AIC Fieldwork Mecha-Gloves"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling00_hand_07",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling00_hand_07.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-aic-fieldwork-mecha-slab",
+    "category": "equipment",
+    "subcategory": "부속품",
+    "names": {
+      "ko": "통합 실전 훈련 중장비 강철판",
+      "ja": "集成訓練重装鋼板",
+      "zh": "集成实训重械钢板",
+      "en": "AIC Fieldwork Mecha-Slab"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling00_edc_07",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling00_edc_07.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-aic-fieldwork-machete",
+    "category": "equipment",
+    "subcategory": "부속품",
+    "names": {
+      "ko": "통합 실전 훈련 정글도",
+      "ja": "集成訓練多機能ナイフ",
+      "zh": "集成实训排障刀",
+      "en": "AIC Fieldwork Machete"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling00_edc_01",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling00_edc_01.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-aic-fieldwork-ember",
+    "category": "equipment",
+    "subcategory": "부속품",
+    "names": {
+      "ko": "통합 실전 훈련 점화석",
+      "ja": "集成訓練火種石",
+      "zh": "集成实训火种石",
+      "en": "AIC Fieldwork Ember"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling00_edc_02",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling00_edc_02.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-aic-fieldwork-flashlight",
+    "category": "equipment",
+    "subcategory": "부속품",
+    "names": {
+      "ko": "통합 실전 훈련 조명 장치",
+      "ja": "集成訓練ライト",
+      "zh": "集成实训照明器",
+      "en": "AIC Fieldwork Flashlight"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling00_edc_03",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling00_edc_03.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-aic-fieldwork-assault-push-knife",
+    "category": "equipment",
+    "subcategory": "부속품",
+    "names": {
+      "ko": "통합 실전 훈련 습격 단검",
+      "ja": "集成訓練強襲ナイフ",
+      "zh": "集成实训突袭刺刃",
+      "en": "AIC Fieldwork Assault Push Knife"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling00_edc_04",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling00_edc_04.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-aic-fieldwork-power-bank",
+    "category": "equipment",
+    "subcategory": "부속품",
+    "names": {
+      "ko": "통합 실전 훈련 동력 공급 장치",
+      "ja": "集成訓練電力プラグ",
+      "zh": "集成实训供能栓",
+      "en": "AIC Fieldwork Power Bank"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling00_edc_05",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling00_edc_05.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-aic-fieldwork-cqb-hacksaw",
+    "category": "equipment",
+    "subcategory": "부속품",
+    "names": {
+      "ko": "통합 실전 훈련 도검형 톱",
+      "ja": "集成訓練剣術チェーンソー",
+      "zh": "集成实训刃装短锯",
+      "en": "AIC Fieldwork CQB Hacksaw"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling00_edc_06",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling00_edc_06.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-lynx-cuirass-t1",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "생체 보조 흉갑 · I",
+      "ja": "生物補助ベストⅠ",
+      "zh": "生物辅助胸甲·壹型",
+      "en": "LYNX Cuirass T1"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_heal01_body_03",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_suit_heal01_body_03.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-lynx-gauntlets-t1",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "생체 보조 금속 장갑 · I",
+      "ja": "生物補助手袋Ⅰ",
+      "zh": "生物辅助手甲·壹型",
+      "en": "LYNX Gauntlets T1"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_heal01_hand_03",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_suit_heal01_hand_03.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-pulser-labs-light-armor",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "펄스식 경갑",
+      "ja": "パルス式軽防具",
+      "zh": "脉冲式轻甲",
+      "en": "Pulser Labs Light Armor"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_pulse_cryst01_body_02",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_suit_pulse_cryst01_body_02.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-pulser-labs-light-gauntlets",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "펄스식 경량 보호 장갑",
+      "ja": "パルス式プロテクター",
+      "zh": "脉冲式轻护手",
+      "en": "Pulser Labs Light Gauntlets"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_pulse_cryst01_hand_02",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_suit_pulse_cryst01_hand_02.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-pulser-labs-armor-slab",
+    "category": "equipment",
+    "subcategory": "부속품",
+    "names": {
+      "ko": "펄스식 방탄 방어구",
+      "ja": "パルス式装甲板",
+      "zh": "脉冲式护甲板",
+      "en": "Pulser Labs Armor Slab"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_pulse_cryst01_edc_04",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_suit_pulse_cryst01_edc_04.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-deep-rampart-armor",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "관문 장갑",
+      "ja": "天険防具",
+      "zh": "险关装甲",
+      "en": "Deep Rampart Armor"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_spellburst_body_01",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_suit_spellburst_body_01.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-deep-rampart-gauntlets",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "관문 금속 장갑",
+      "ja": "天険ガントレット",
+      "zh": "险关手甲",
+      "en": "Deep Rampart Gauntlets"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_spellburst_hand_01",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_suit_spellburst_hand_01.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-deep-rampart-comms",
+    "category": "equipment",
+    "subcategory": "부속품",
+    "names": {
+      "ko": "관문 통신기",
+      "ja": "天険通信機",
+      "zh": "险关通信器",
+      "en": "Deep Rampart Comms"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_spellburst_edc_01",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_suit_spellburst_edc_01.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-rift-trekker-lite-armor",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "심연을 건너는 자 경량 방어구",
+      "ja": "渡淵ライトアーマー",
+      "zh": "涉渊轻护甲",
+      "en": "Rift Trekker LITE Armor"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_body_06",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_body_06.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-rift-trekker-heavy-armor",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "심연을 건너는 자 중갑 방어구",
+      "ja": "渡淵重防具",
+      "zh": "涉渊重甲",
+      "en": "Rift Trekker Heavy Armor"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_body_01",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_body_01.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-rift-trekker-light-armor",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "심연을 건너는 자 경갑 방어구",
+      "ja": "渡淵軽防具",
+      "zh": "涉渊轻甲",
+      "en": "Rift Trekker Light Armor"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_body_02",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_body_02.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-rift-trekker-steel-armor",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "심연을 건너는 자 강철 방어구",
+      "ja": "渡淵鋼製防具",
+      "zh": "涉渊钢甲",
+      "en": "Rift Trekker Steel Armor"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_body_03",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_body_03.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-rift-trekker-overalls",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "심연을 건너는 자 방호복",
+      "ja": "渡淵防護服",
+      "zh": "涉渊防护服",
+      "en": "Rift Trekker Overalls"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_body_04",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_body_04.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-rift-trekker-hvy-plate",
+    "category": "equipment",
+    "subcategory": "방어구",
+    "names": {
+      "ko": "심연을 건너는 자 중형 강철 방어구",
+      "ja": "渡淵鋼製重防具",
+      "zh": "涉渊重钢甲",
+      "en": "Rift Trekker HVY Plate"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_body_05",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_body_05.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-rift-trekker-gloves",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "심연을 건너는 자 보호 장갑",
+      "ja": "渡淵プロテクター",
+      "zh": "涉渊护手",
+      "en": "Rift Trekker Gloves"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_hand_01",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_hand_01.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-rift-trekker-hvy-gauntlets",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "심연을 건너는 자 중형 금속 장갑",
+      "ja": "渡淵ヘビーガントレット",
+      "zh": "涉渊重手甲",
+      "en": "Rift Trekker HVY Gauntlets"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_hand_06",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_hand_06.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-rift-trekker-gauntlets",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "심연을 건너는 자 금속 장갑",
+      "ja": "渡淵ガントレット",
+      "zh": "涉渊手甲",
+      "en": "Rift Trekker Gauntlets"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_hand_04",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_hand_04.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-rift-trekker-lite-wraps",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "심연을 건너는 자 경량 보호대",
+      "ja": "渡淵ライトハンドガード",
+      "zh": "涉渊轻裹手",
+      "en": "Rift Trekker LITE Wraps"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_hand_05",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_hand_05.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-rift-trekker-hands",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "심연을 건너는 자 장갑",
+      "ja": "渡淵グローブ",
+      "zh": "涉渊手套",
+      "en": "Rift Trekker Hands"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_hand_02",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_hand_02.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-rift-trekker-wraps",
+    "category": "equipment",
+    "subcategory": "글러브",
+    "names": {
+      "ko": "심연을 건너는 자 보호대",
+      "ja": "渡淵ハンドガード",
+      "zh": "涉渊裹手",
+      "en": "Rift Trekker Wraps"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_hand_03",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_hand_03.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-rift-trekker-armor-slab",
+    "category": "equipment",
+    "subcategory": "부속품",
+    "names": {
+      "ko": "심연을 건너는 자 방탄 방어구",
+      "ja": "渡淵装甲板",
+      "zh": "涉渊护甲板",
+      "en": "Rift Trekker Armor Slab"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_edc_01",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_edc_01.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-rift-trekker-silver-blade",
+    "category": "equipment",
+    "subcategory": "부속품",
+    "names": {
+      "ko": "심연을 건너는 자 검날",
+      "ja": "渡淵白刃",
+      "zh": "涉渊白刃",
+      "en": "Rift Trekker Silver Blade"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_edc_02",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_edc_02.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-rift-trekker-rock-pick",
+    "category": "equipment",
+    "subcategory": "부속품",
+    "names": {
+      "ko": "심연을 건너는 자 암석 파쇄추",
+      "ja": "渡淵破岩錐",
+      "zh": "涉渊破岩锥",
+      "en": "Rift Trekker Rock Pick"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-gear-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_parts_wuling02_edc_03",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_t4_parts_wuling02_edc_03.webp"
+      ],
+      "source": "warfarin-gear-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-talos-cap",
+    "category": "material",
+    "subcategory": "Rare Materials",
+    "names": {
+      "ko": "탈로스 버섯",
+      "ja": "タロス茸",
+      "zh": "塔罗斯菌",
+      "en": "Talos Cap"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "catalog17-crimson-spearleaf",
+    "category": "material",
+    "subcategory": "Rare Materials",
+    "names": {
+      "ko": "붉은 창 잎",
+      "ja": "赤槍葉",
+      "zh": "红矛叶",
+      "en": "Crimson Spearleaf"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "catalog17-protocolith",
+    "category": "material",
+    "subcategory": "Rare Materials",
+    "names": {
+      "ko": "프로토콜 문양석",
+      "ja": "協約紋石",
+      "zh": "协议纹石",
+      "en": "Protocolith"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "catalog17-aquagen",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "수증기",
+      "ja": "水蒸気",
+      "zh": "水蒸气",
+      "en": "Aquagen"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_gas_water",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_gas_water.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-acridgen",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "기체 산성",
+      "ja": "酸性ガス",
+      "zh": "酸气",
+      "en": "Acridgen"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_gas_acid",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_gas_acid.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-heavy-xiragen",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "기체 중식양",
+      "ja": "重息壌ガス",
+      "zh": "重息壤气",
+      "en": "Heavy Xiragen"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_gas_xiranite_enr",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_gas_xiranite_enr.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-cuprium-gas",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "기체 적동",
+      "ja": "赤銅ガス",
+      "zh": "气态赤铜",
+      "en": "Cuprium Gas"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_gas_copper",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_gas_copper.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-hetonite-gas",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "기체 혁동",
+      "ja": "緋銅ガス",
+      "zh": "气态赫铜",
+      "en": "Hetonite Gas"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_gas_copper_enr",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_gas_copper_enr.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-pyrrolite-gas",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "기체 작동",
+      "ja": "焔銅ガス",
+      "zh": "气态灼铜",
+      "en": "Pyrrolite Gas"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_gas_copper_enr2",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_gas_copper_enr2.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-equprium-gas",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "기체 형동",
+      "ja": "衡銅ガス",
+      "zh": "气态衡铜",
+      "en": "Equprium Gas"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_gas_copper_enr_heng",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_gas_copper_enr_heng.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-equiragen",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "기체 형식양",
+      "ja": "衡息壌ガス",
+      "zh": "气态衡息壤",
+      "en": "Equiragen"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_gas_xiranite_enr_heng",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_gas_xiranite_enr_heng.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-turbid-lucidolite-gas",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "탁한 기체 휘동",
+      "ja": "輝銅ガス・濁",
+      "zh": "浊型辉铜气",
+      "en": "Turbid Lucidolite Gas"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_gas_copper_bright_turbid",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_gas_copper_bright_turbid.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-clean-lucidolite-gas",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "맑은 기체 휘동",
+      "ja": "輝銅ガス・清",
+      "zh": "清型辉铜气",
+      "en": "Clean Lucidolite Gas"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_gas_copper_bright_clear",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_gas_copper_bright_clear.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-pyrrolite",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "작동 조각",
+      "ja": "焔銅塊",
+      "zh": "灼铜块",
+      "en": "Pyrrolite"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_copper_enr2",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_copper_enr2.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-l-cuprium",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "명형 적동",
+      "ja": "赤銅・明",
+      "zh": "明状赤铜",
+      "en": "L-Cuprium"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_copper_ming",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_copper_ming.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-lucidolite",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "휘동",
+      "ja": "輝銅",
+      "zh": "辉铜",
+      "en": "Lucidolite"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_copper_bright",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_copper_bright.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-pyrrolite-part",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "작동 부품",
+      "ja": "焔銅部品",
+      "zh": "灼铜零件",
+      "en": "Pyrrolite Part"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_copper_enr2_cmpt",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_copper_enr2_cmpt.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-l-cuprium-part",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "명형 적동 부품",
+      "ja": "赤銅部品・明",
+      "zh": "明状赤铜零件",
+      "en": "L-Cuprium Part"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_copper_ming_cmpt",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_copper_ming_cmpt.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-lucidolite-part",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "휘동 부품",
+      "ja": "輝銅部品",
+      "zh": "辉铜零件",
+      "en": "Lucidolite Part"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_copper_bright_cmpt",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_copper_bright_cmpt.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-pyrrolite-component",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "작동 장비 부품",
+      "ja": "焔銅装備部品",
+      "zh": "灼铜装备原件",
+      "en": "Pyrrolite Component"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_script_4_3",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_equip_script_4_3.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-separator-core",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "분리 필터",
+      "ja": "分離コア",
+      "zh": "分离芯",
+      "en": "Separator Core"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_filter_core",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_filter_core.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-lucidolite-energy-brick",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "휘동 에너지 블록",
+      "ja": "輝銅エネルギーブロック",
+      "zh": "辉铜能量块",
+      "en": "Lucidolite Energy Brick"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_copper_bright_cube",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_copper_bright_cube.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-proto-chubby-lung-shell",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "실험용 드래곤 버블 외피",
+      "ja": "実験用龍泡泡シェル",
+      "zh": "实验龙泡泡外壳",
+      "en": "Proto Chubby Lung Shell"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_activity_xiranite_box",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_activity_xiranite_box.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-proto-chubby-lung-heavy-shell",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "실험용 드래곤 버블 중외피",
+      "ja": "実験用龍泡泡ヘビーシェル",
+      "zh": "实验龙泡泡重壳",
+      "en": "Proto Chubby Lung Heavy Shell"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_activity_xiranite_enr_box",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_activity_xiranite_enr_box.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-proto-xiran-cuprium-gas",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "실험용 기체 식양 구리",
+      "ja": "実験用息壌銅ガス",
+      "zh": "实验息壤铜气",
+      "en": "Proto Xiran-Cuprium Gas"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_activity_copper_poly_gas",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_activity_copper_poly_gas.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-proto-xiran-cuprium",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "실험용 식양 구리 덩어리",
+      "ja": "実験用息壌銅塊",
+      "zh": "实验息壤铜锭",
+      "en": "Proto Xiran-Cuprium"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_activity_copper_poly",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_activity_copper_poly.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-proto-xiran-cuprium-part",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "실험용 식양 구리 부품",
+      "ja": "実験用息壌銅部品",
+      "zh": "实验息壤铜零件",
+      "en": "Proto Xiran-Cuprium Part"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_activity_copper_poly_cmpt",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_activity_copper_poly_cmpt.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-yummy-feed",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "포만 사료",
+      "ja": "満腹飼料",
+      "zh": "饱食饲料",
+      "en": "Yummy Feed"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "catalog17-double-yummy-feed",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "복합 포만 사료",
+      "ja": "複合満腹飼料",
+      "zh": "双效饱食饲料",
+      "en": "Double-Yummy Feed"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_ranch_fodder_2",
+      "urls": [
+        "https://static.warfarin.wiki/v5/itemicon/item_ranch_fodder_2.webp"
+      ],
+      "source": "warfarin-items-17",
+      "match": "catalog-id-candidate"
+    }
+  },
+  {
+    "id": "catalog17-inergen",
+    "category": "resource",
+    "subcategory": "Natural Resources",
+    "names": {
+      "ko": "비활성 기체",
+      "ja": "不活性ガス",
+      "zh": "惰气",
+      "en": "Inergen"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "catalog17-xiragen",
+    "category": "resource",
+    "subcategory": "Natural Resources",
+    "names": {
+      "ko": "기체 식양",
+      "ja": "息壌ガス",
+      "zh": "息壤气",
+      "en": "Xiragen"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "warfarin-items-17"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "catalog17-amethyst-bottle-clean-water",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "자수정 병 (청정수)",
+      "ja": "紫晶製ボトル (水)",
+      "zh": "紫晶质瓶 (清水)",
+      "en": "Amethyst Bottle (Clean Water)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-amethyst-bottle-cuprium-solution",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "자수정 병 (적동 용액)",
+      "ja": "紫晶製ボトル (赤銅溶液)",
+      "zh": "紫晶质瓶 (赤铜溶液)",
+      "en": "Amethyst Bottle (Cuprium Solution)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-amethyst-bottle-hetonite-solution",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "자수정 병 (혁동 용액)",
+      "ja": "紫晶製ボトル (緋銅溶液)",
+      "zh": "紫晶质瓶 (赫铜溶液)",
+      "en": "Amethyst Bottle (Hetonite Solution)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-amethyst-bottle-inert-xircon-effluent",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "자수정 병 (불활성 양정 폐액)",
+      "ja": "紫晶製ボトル (不活性壌晶廃液)",
+      "zh": "紫晶质瓶 (惰性壤晶废液)",
+      "en": "Amethyst Bottle (Inert Xircon Effluent)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-amethyst-bottle-jincao-solution",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "자수정 병 (금초 용액)",
+      "ja": "紫晶製ボトル (錦草エキス)",
+      "zh": "紫晶质瓶 (锦草溶液)",
+      "en": "Amethyst Bottle (Jincao Solution)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-amethyst-bottle-liquid-heavy-xiranite",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "자수정 병 (액체 중식양)",
+      "ja": "紫晶製ボトル (液化重息壌)",
+      "zh": "紫晶质瓶 (液化重息壤)",
+      "en": "Amethyst Bottle (Liquid Heavy Xiranite)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-amethyst-bottle-liquid-xiranite",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "자수정 병 (액체 식양)",
+      "ja": "紫晶製ボトル (液化息壌)",
+      "zh": "紫晶质瓶 (液化息壤)",
+      "en": "Amethyst Bottle (Liquid Xiranite)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-amethyst-bottle-precipitation-acid",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "자수정 병 (산성 침적물)",
+      "ja": "紫晶製ボトル (沈殿酸)",
+      "zh": "紫晶质瓶 (沉积酸)",
+      "en": "Amethyst Bottle (Precipitation Acid)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-amethyst-bottle-sewage",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "자수정 병 (오염수)",
+      "ja": "紫晶製ボトル (汚水)",
+      "zh": "紫晶质瓶 (污水)",
+      "en": "Amethyst Bottle (Sewage)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-amethyst-bottle-xircon-effluent",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "자수정 병 (양정 폐액)",
+      "ja": "紫晶製ボトル (壌晶廃液)",
+      "zh": "紫晶质瓶 (壤晶废液)",
+      "en": "Amethyst Bottle (Xircon Effluent)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-amethyst-bottle-yazhen-solution",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "자수정 병 (야침 용액)",
+      "ja": "紫晶製ボトル (芽針エキス)",
+      "zh": "紫晶质瓶 (芽针溶液)",
+      "en": "Amethyst Bottle (Yazhen Solution)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-bumper-double",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Bumper-Double"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "영어 카탈로그에 존재하지만 최신 4개 언어 인게임 명칭은 확인되지 않았습니다. / English catalog entry; current localized names unverified."
+  },
+  {
+    "id": "catalog17-bumper-excel",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Bumper-Excel"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "영어 카탈로그에 존재하지만 최신 4개 언어 인게임 명칭은 확인되지 않았습니다. / English catalog entry; current localized names unverified."
+  },
+  {
+    "id": "catalog17-cryston-bottle-clean-water",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "크리스톤 병 (청정수)",
+      "ja": "高晶製ボトル (水)",
+      "zh": "高晶质瓶 (清水)",
+      "en": "Cryston Bottle (Clean Water)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cryston-bottle-cuprium-solution",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "크리스톤 병 (적동 용액)",
+      "ja": "高晶製ボトル (赤銅溶液)",
+      "zh": "高晶质瓶 (赤铜溶液)",
+      "en": "Cryston Bottle (Cuprium Solution)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cryston-bottle-hetonite-solution",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "크리스톤 병 (혁동 용액)",
+      "ja": "高晶製ボトル (緋銅溶液)",
+      "zh": "高晶质瓶 (赫铜溶液)",
+      "en": "Cryston Bottle (Hetonite Solution)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cryston-bottle-inert-xircon-effluent",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "크리스톤 병 (불활성 양정 폐액)",
+      "ja": "高晶製ボトル (不活性壌晶廃液)",
+      "zh": "高晶质瓶 (惰性壤晶废液)",
+      "en": "Cryston Bottle (Inert Xircon Effluent)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cryston-bottle-jincao-solution",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "크리스톤 병 (금초 용액)",
+      "ja": "高晶製ボトル (錦草エキス)",
+      "zh": "高晶质瓶 (锦草溶液)",
+      "en": "Cryston Bottle (Jincao Solution)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cryston-bottle-liquid-heavy-xiranite",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "크리스톤 병 (액체 중식양)",
+      "ja": "高晶製ボトル (液化重息壌)",
+      "zh": "高晶质瓶 (液化重息壤)",
+      "en": "Cryston Bottle (Liquid Heavy Xiranite)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cryston-bottle-liquid-xiranite",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "크리스톤 병 (액체 식양)",
+      "ja": "高晶製ボトル (液化息壌)",
+      "zh": "高晶质瓶 (液化息壤)",
+      "en": "Cryston Bottle (Liquid Xiranite)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cryston-bottle-precipitation-acid",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "크리스톤 병 (산성 침적물)",
+      "ja": "高晶製ボトル (沈殿酸)",
+      "zh": "高晶质瓶 (沉积酸)",
+      "en": "Cryston Bottle (Precipitation Acid)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cryston-bottle-sewage",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "크리스톤 병 (오염수)",
+      "ja": "高晶製ボトル (汚水)",
+      "zh": "高晶质瓶 (污水)",
+      "en": "Cryston Bottle (Sewage)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cryston-bottle-xircon-effluent",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "크리스톤 병 (양정 폐액)",
+      "ja": "高晶製ボトル (壌晶廃液)",
+      "zh": "高晶质瓶 (壤晶废液)",
+      "en": "Cryston Bottle (Xircon Effluent)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cryston-bottle-yazhen-solution",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "크리스톤 병 (야침 용액)",
+      "ja": "高晶製ボトル (芽針エキス)",
+      "zh": "高晶质瓶 (芽针溶液)",
+      "en": "Cryston Bottle (Yazhen Solution)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cuprium-bottle-clean-water",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "적동 병 (청정수)",
+      "ja": "赤銅ボトル (水)",
+      "zh": "赤铜瓶 (清水)",
+      "en": "Cuprium Bottle (Clean Water)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cuprium-bottle-cuprium-solution",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "적동 병 (적동 용액)",
+      "ja": "赤銅ボトル (赤銅溶液)",
+      "zh": "赤铜瓶 (赤铜溶液)",
+      "en": "Cuprium Bottle (Cuprium Solution)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cuprium-bottle-hetonite-solution",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "적동 병 (혁동 용액)",
+      "ja": "赤銅ボトル (緋銅溶液)",
+      "zh": "赤铜瓶 (赫铜溶液)",
+      "en": "Cuprium Bottle (Hetonite Solution)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cuprium-bottle-inert-xircon-effluent",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "적동 병 (불활성 양정 폐액)",
+      "ja": "赤銅ボトル (不活性壌晶廃液)",
+      "zh": "赤铜瓶 (惰性壤晶废液)",
+      "en": "Cuprium Bottle (Inert Xircon Effluent)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cuprium-bottle-jincao-solution",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "적동 병 (금초 용액)",
+      "ja": "赤銅ボトル (錦草エキス)",
+      "zh": "赤铜瓶 (锦草溶液)",
+      "en": "Cuprium Bottle (Jincao Solution)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cuprium-bottle-liquid-heavy-xiranite",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "적동 병 (액체 중식양)",
+      "ja": "赤銅ボトル (液化重息壌)",
+      "zh": "赤铜瓶 (液化重息壤)",
+      "en": "Cuprium Bottle (Liquid Heavy Xiranite)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cuprium-bottle-liquid-xiranite",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "적동 병 (액체 식양)",
+      "ja": "赤銅ボトル (液化息壌)",
+      "zh": "赤铜瓶 (液化息壤)",
+      "en": "Cuprium Bottle (Liquid Xiranite)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cuprium-bottle-precipitation-acid",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "적동 병 (산성 침적물)",
+      "ja": "赤銅ボトル (沈殿酸)",
+      "zh": "赤铜瓶 (沉积酸)",
+      "en": "Cuprium Bottle (Precipitation Acid)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cuprium-bottle-sewage",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "적동 병 (오염수)",
+      "ja": "赤銅ボトル (汚水)",
+      "zh": "赤铜瓶 (污水)",
+      "en": "Cuprium Bottle (Sewage)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cuprium-bottle-xircon-effluent",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "적동 병 (양정 폐액)",
+      "ja": "赤銅ボトル (壌晶廃液)",
+      "zh": "赤铜瓶 (壤晶废液)",
+      "en": "Cuprium Bottle (Xircon Effluent)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cuprium-bottle-yazhen-solution",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "적동 병 (야침 용액)",
+      "ja": "赤銅ボトル (芽針エキス)",
+      "zh": "赤铜瓶 (芽针溶液)",
+      "en": "Cuprium Bottle (Yazhen Solution)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cuprium-canister-acridgen",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "적동 내압 캔 (기체 산성)",
+      "ja": "赤銅圧力タンク (酸性ガス)",
+      "zh": "赤铜耐压罐 (酸气)",
+      "en": "Cuprium Canister (Acridgen)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cuprium-canister-aquagen",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "적동 내압 캔 (수증기)",
+      "ja": "赤銅圧力タンク (水蒸気)",
+      "zh": "赤铜耐压罐 (水蒸气)",
+      "en": "Cuprium Canister (Aquagen)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cuprium-canister-clean-lucidolite-gas",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "적동 내압 캔 (맑은 기체 휘동)",
+      "ja": "赤銅圧力タンク (輝銅ガス・清)",
+      "zh": "赤铜耐压罐 (清型辉铜气)",
+      "en": "Cuprium Canister (Clean Lucidolite Gas)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cuprium-canister-cuprium-gas",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "적동 내압 캔 (기체 적동)",
+      "ja": "赤銅圧力タンク (赤銅ガス)",
+      "zh": "赤铜耐压罐 (气态赤铜)",
+      "en": "Cuprium Canister (Cuprium Gas)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cuprium-canister-equiragen",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "적동 내압 캔 (기체 형식양)",
+      "ja": "赤銅圧力タンク (衡息壌ガス)",
+      "zh": "赤铜耐压罐 (气态衡息壤)",
+      "en": "Cuprium Canister (Equiragen)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cuprium-canister-equprium-gas",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "적동 내압 캔 (기체 형동)",
+      "ja": "赤銅圧力タンク (衡銅ガス)",
+      "zh": "赤铜耐压罐 (气态衡铜)",
+      "en": "Cuprium Canister (Equprium Gas)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cuprium-canister-heavy-xiragen",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "적동 내압 캔 (기체 중식양)",
+      "ja": "赤銅圧力タンク (重息壌ガス)",
+      "zh": "赤铜耐压罐 (重息壤气)",
+      "en": "Cuprium Canister (Heavy Xiragen)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cuprium-canister-hetonite-gas",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "적동 내압 캔 (기체 혁동)",
+      "ja": "赤銅圧力タンク (緋銅ガス)",
+      "zh": "赤铜耐压罐 (气态赫铜)",
+      "en": "Cuprium Canister (Hetonite Gas)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cuprium-canister-inergen",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "적동 내압 캔 (비활성 기체)",
+      "ja": "赤銅圧力タンク (不活性ガス)",
+      "zh": "赤铜耐压罐 (惰气)",
+      "en": "Cuprium Canister (Inergen)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cuprium-canister-pyrrolite-gas",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "적동 내압 캔 (기체 작동)",
+      "ja": "赤銅圧力タンク (焔銅ガス)",
+      "zh": "赤铜耐压罐 (气态灼铜)",
+      "en": "Cuprium Canister (Pyrrolite Gas)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cuprium-canister-turbid-lucidolite-gas",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "적동 내압 캔 (탁한 기체 휘동)",
+      "ja": "赤銅圧力タンク (輝銅ガス・濁)",
+      "zh": "赤铜耐压罐 (浊型辉铜气)",
+      "en": "Cuprium Canister (Turbid Lucidolite Gas)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-cuprium-canister-xiragen",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "적동 내압 캔 (기체 식양)",
+      "ja": "赤銅圧力タンク (息壌ガス)",
+      "zh": "赤铜耐压罐 (息壤气)",
+      "en": "Cuprium Canister (Xiragen)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-ferrium-bottle-clean-water",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "페리움 병 (청정수)",
+      "ja": "青鉄製ボトル (水)",
+      "zh": "蓝铁瓶 (清水)",
+      "en": "Ferrium Bottle (Clean Water)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-ferrium-bottle-cuprium-solution",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "페리움 병 (적동 용액)",
+      "ja": "青鉄製ボトル (赤銅溶液)",
+      "zh": "蓝铁瓶 (赤铜溶液)",
+      "en": "Ferrium Bottle (Cuprium Solution)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-ferrium-bottle-hetonite-solution",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "페리움 병 (혁동 용액)",
+      "ja": "青鉄製ボトル (緋銅溶液)",
+      "zh": "蓝铁瓶 (赫铜溶液)",
+      "en": "Ferrium Bottle (Hetonite Solution)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-ferrium-bottle-inert-xircon-effluent",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "페리움 병 (불활성 양정 폐액)",
+      "ja": "青鉄製ボトル (不活性壌晶廃液)",
+      "zh": "蓝铁瓶 (惰性壤晶废液)",
+      "en": "Ferrium Bottle (Inert Xircon Effluent)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-ferrium-bottle-jincao-solution",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "페리움 병 (금초 용액)",
+      "ja": "青鉄製ボトル (錦草エキス)",
+      "zh": "蓝铁瓶 (锦草溶液)",
+      "en": "Ferrium Bottle (Jincao Solution)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-ferrium-bottle-liquid-heavy-xiranite",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "페리움 병 (액체 중식양)",
+      "ja": "青鉄製ボトル (液化重息壌)",
+      "zh": "蓝铁瓶 (液化重息壤)",
+      "en": "Ferrium Bottle (Liquid Heavy Xiranite)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-ferrium-bottle-liquid-xiranite",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "페리움 병 (액체 식양)",
+      "ja": "青鉄製ボトル (液化息壌)",
+      "zh": "蓝铁瓶 (液化息壤)",
+      "en": "Ferrium Bottle (Liquid Xiranite)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-ferrium-bottle-precipitation-acid",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "페리움 병 (산성 침적물)",
+      "ja": "青鉄製ボトル (沈殿酸)",
+      "zh": "蓝铁瓶 (沉积酸)",
+      "en": "Ferrium Bottle (Precipitation Acid)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-ferrium-bottle-sewage",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "페리움 병 (오염수)",
+      "ja": "青鉄製ボトル (汚水)",
+      "zh": "蓝铁瓶 (污水)",
+      "en": "Ferrium Bottle (Sewage)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-ferrium-bottle-xircon-effluent",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "페리움 병 (양정 폐액)",
+      "ja": "青鉄製ボトル (壌晶廃液)",
+      "zh": "蓝铁瓶 (壤晶废液)",
+      "en": "Ferrium Bottle (Xircon Effluent)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-ferrium-bottle-yazhen-solution",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "페리움 병 (야침 용액)",
+      "ja": "青鉄製ボトル (芽針エキス)",
+      "zh": "蓝铁瓶 (芽针溶液)",
+      "en": "Ferrium Bottle (Yazhen Solution)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-hetonite-bottle-clean-water",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "혁동 병 (청정수)",
+      "ja": "緋銅ボトル (水)",
+      "zh": "赫铜瓶 (清水)",
+      "en": "Hetonite Bottle (Clean Water)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-hetonite-bottle-cuprium-solution",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "혁동 병 (적동 용액)",
+      "ja": "緋銅ボトル (赤銅溶液)",
+      "zh": "赫铜瓶 (赤铜溶液)",
+      "en": "Hetonite Bottle (Cuprium Solution)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-hetonite-bottle-hetonite-solution",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "혁동 병 (혁동 용액)",
+      "ja": "緋銅ボトル (緋銅溶液)",
+      "zh": "赫铜瓶 (赫铜溶液)",
+      "en": "Hetonite Bottle (Hetonite Solution)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-hetonite-bottle-inert-xircon-effluent",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "혁동 병 (불활성 양정 폐액)",
+      "ja": "緋銅ボトル (不活性壌晶廃液)",
+      "zh": "赫铜瓶 (惰性壤晶废液)",
+      "en": "Hetonite Bottle (Inert Xircon Effluent)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-hetonite-bottle-jincao-solution",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "혁동 병 (금초 용액)",
+      "ja": "緋銅ボトル (錦草エキス)",
+      "zh": "赫铜瓶 (锦草溶液)",
+      "en": "Hetonite Bottle (Jincao Solution)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-hetonite-bottle-liquid-heavy-xiranite",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "혁동 병 (액체 중식양)",
+      "ja": "緋銅ボトル (液化重息壌)",
+      "zh": "赫铜瓶 (液化重息壤)",
+      "en": "Hetonite Bottle (Liquid Heavy Xiranite)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-hetonite-bottle-liquid-xiranite",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "혁동 병 (액체 식양)",
+      "ja": "緋銅ボトル (液化息壌)",
+      "zh": "赫铜瓶 (液化息壤)",
+      "en": "Hetonite Bottle (Liquid Xiranite)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-hetonite-bottle-precipitation-acid",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "혁동 병 (산성 침적물)",
+      "ja": "緋銅ボトル (沈殿酸)",
+      "zh": "赫铜瓶 (沉积酸)",
+      "en": "Hetonite Bottle (Precipitation Acid)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-hetonite-bottle-sewage",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "혁동 병 (오염수)",
+      "ja": "緋銅ボトル (汚水)",
+      "zh": "赫铜瓶 (污水)",
+      "en": "Hetonite Bottle (Sewage)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-hetonite-bottle-xircon-effluent",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "혁동 병 (양정 폐액)",
+      "ja": "緋銅ボトル (壌晶廃液)",
+      "zh": "赫铜瓶 (壤晶废液)",
+      "en": "Hetonite Bottle (Xircon Effluent)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-hetonite-bottle-yazhen-solution",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "혁동 병 (야침 용액)",
+      "ja": "緋銅ボトル (芽針エキス)",
+      "zh": "赫铜瓶 (芽针溶液)",
+      "en": "Hetonite Bottle (Yazhen Solution)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-steel-bottle-clean-water",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "강철 병 (청정수)",
+      "ja": "鋼製ボトル (水)",
+      "zh": "钢质瓶 (清水)",
+      "en": "Steel Bottle (Clean Water)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-steel-bottle-cuprium-solution",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "강철 병 (적동 용액)",
+      "ja": "鋼製ボトル (赤銅溶液)",
+      "zh": "钢质瓶 (赤铜溶液)",
+      "en": "Steel Bottle (Cuprium Solution)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-steel-bottle-hetonite-solution",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "강철 병 (혁동 용액)",
+      "ja": "鋼製ボトル (緋銅溶液)",
+      "zh": "钢质瓶 (赫铜溶液)",
+      "en": "Steel Bottle (Hetonite Solution)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-steel-bottle-inert-xircon-effluent",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "강철 병 (불활성 양정 폐액)",
+      "ja": "鋼製ボトル (不活性壌晶廃液)",
+      "zh": "钢质瓶 (惰性壤晶废液)",
+      "en": "Steel Bottle (Inert Xircon Effluent)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-steel-bottle-jincao-solution",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "강철 병 (금초 용액)",
+      "ja": "鋼製ボトル (錦草エキス)",
+      "zh": "钢质瓶 (锦草溶液)",
+      "en": "Steel Bottle (Jincao Solution)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-steel-bottle-liquid-heavy-xiranite",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "강철 병 (액체 중식양)",
+      "ja": "鋼製ボトル (液化重息壌)",
+      "zh": "钢质瓶 (液化重息壤)",
+      "en": "Steel Bottle (Liquid Heavy Xiranite)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-steel-bottle-liquid-xiranite",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "강철 병 (액체 식양)",
+      "ja": "鋼製ボトル (液化息壌)",
+      "zh": "钢质瓶 (液化息壤)",
+      "en": "Steel Bottle (Liquid Xiranite)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-steel-bottle-precipitation-acid",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "강철 병 (산성 침적물)",
+      "ja": "鋼製ボトル (沈殿酸)",
+      "zh": "钢质瓶 (沉积酸)",
+      "en": "Steel Bottle (Precipitation Acid)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-steel-bottle-sewage",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "강철 병 (오염수)",
+      "ja": "鋼製ボトル (汚水)",
+      "zh": "钢质瓶 (污水)",
+      "en": "Steel Bottle (Sewage)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-steel-bottle-xircon-effluent",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "강철 병 (양정 폐액)",
+      "ja": "鋼製ボトル (壌晶廃液)",
+      "zh": "钢质瓶 (壤晶废液)",
+      "en": "Steel Bottle (Xircon Effluent)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
+  },
+  {
+    "id": "catalog17-steel-bottle-yazhen-solution",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "강철 병 (야침 용액)",
+      "ja": "鋼製ボトル (芽針エキス)",
+      "zh": "钢质瓶 (芽针溶液)",
+      "en": "Steel Bottle (Yazhen Solution)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-aic-index-en"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "unverified",
+      "ja": "unverified",
+      "zh": "unverified",
+      "en": "wiki"
+    },
+    "glossary": false,
+    "gameVersion": "1.7",
+    "updated": "2026-12-07",
+    "notes": "용기 및 내용물 명칭을 조합한 검색용 표기입니다. 괄호 안 명칭은 인게임 공식 전체 명칭이 아닙니다. / Descriptive container + contents label, not a verified full in-game name."
   }
 ]

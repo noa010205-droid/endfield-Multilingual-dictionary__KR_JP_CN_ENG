@@ -98,3 +98,8 @@ node scripts/smoke-http.mjs
 
 ### 도감 재검토 (build 15)
 전체/오퍼레이터/무기/위협/기타 탭을 사용하고, 기타에서는 상세 분류를 선택할 수 있습니다. 기존 개별 장비 235개 및 세트 24개에 이미지 후보를 연결했습니다. 세트 이미지는 대표 장비이며 외부 서버의 가용성에 의존합니다. 매립형 파이프 4종의 현행 한국어 표기와 이전 명칭 검색 별칭을 반영했습니다. 재빌드 시 review-catalog.mjs가 자동 적용됩니다. 확인 범위와 잔여 문제는 CATALOG_REVIEW.md 및 scripts/catalog-review-report.json 참고.
+
+
+## 1.7 카탈로그 갱신 (빌드 16)
+
+최신 작업 결과는 [CATALOG_UPDATE_1.7.md](CATALOG_UPDATE_1.7.md)를 참고하세요. 이전 기록의 개수는 과거 버전 기준입니다.

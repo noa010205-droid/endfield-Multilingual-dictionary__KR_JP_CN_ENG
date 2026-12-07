@@ -1,200 +1,278 @@
-id	category	ko	en
-legacy-operator-mimino-002	operator	미미노	Mimino
-legacy-class-guard-037	class	가드	Guard
-legacy-class-caster-038	class	캐스터	Caster
-legacy-class-supporter-039	class	서포터	Supporter
-legacy-class-defender-040	class	디펜더	Defender
-legacy-class-vanguard-041	class	뱅가드	Vanguard
-legacy-class-striker-042	class	스트라이커	Striker
-legacy-class-heat-043	class	열기	Heat
-legacy-class-cryo-044	class	냉기	Cryo
-legacy-class-electric-045	class	전기	Electric
-legacy-class-nature-046	class	자연	Nature
-legacy-class-physical-047	class	물리	Physical
-legacy-lore-arknights-endfield-048	lore	명일방주: 엔드필드	Arknights: Endfield
-legacy-lore-talos-ii-049	lore	탈로스 II	Talos-II
-legacy-lore-endfield-industries-050	lore	엔드필드 공업	Endfield Industries
-legacy-lore-omv-dijiang-051	lore	제강호	OMV Dijiang
-legacy-lore-protocol-originium-052	lore	프로토콜 오리지늄	Protocol-Originium
-legacy-lore-tele-protocol-tp-053	lore	프로토콜 전송	Tele-Protocol (TP)
-legacy-lore-automated-industry-complex-aic-054	lore	통합 공업 시스템	Automated Industry Complex (AIC)
-legacy-industry-valley-iv-055	industry	4번 협곡	Valley IV
-legacy-industry-wuling-056	industry	무릉	Wuling
-legacy-industry-origin-lodespring-057	industry	광맥 구역	Origin Lodespring
-legacy-industry-sky-king-flats-construction-site-058	industry	천왕 평지 건설 지원소	Sky King Flats Construction Site
-legacy-industry-blueprint-059	industry	청사진	blueprint
-legacy-industry-essence-067	industry	기질	essence
-legacy-industry-stock-redistribution-068	industry	물자 관리	Stock Redistribution
-legacy-industry-depot-node-069	industry	저장고 노드	Depot Node
-legacy-industry-environment-monitoring-070	industry	환경 관측	Environment Monitoring
-legacy-industry-aic-steward-071	industry	통합 관리 도우미	AIC Steward
-legacy-industry-aurylene-072	industry	오리렌	Aurylene
-legacy-industry-sanity-meds-074	industry	이성 약제	Sanity Meds
-legacy-recruitment-chartered-headhunting-076	recruitment	특별 허가 헤드헌팅	Chartered Headhunting
-legacy-recruitment-winter-hunt-077	recruitment	겨울 사냥	Winter Hunt
-legacy-content-echoes-of-war-137	content	전쟁의 메아리	Echoes of War
-legacy-content-contingency-contract-138	content	위기 협약	Contingency Contract
-legacy-content-contingency-contract-indigo-experimental-operation-139	content	위기 협약 · 잿빛 실험 작전	Contingency Contract: Indigo Experimental Operation
-legacy-content-umbral-monument-140	content	그림자 이정표	Umbral Monument
-legacy-content-murmurs-of-the-deep-forest-141	content	깊은 숲의 잠꼬대	Murmurs of the Deep Forest
-legacy-content-delver-of-the-cryptic-142	content	숨겨진 구역의 여행자	Delver of the Cryptic
-legacy-content-contingency-readiness-143	content	위기 대응 준비	Contingency Readiness
-legacy-content-sanity-supply-144	content	이성 보급	Sanity Supply
-legacy-content-arena-of-games-145	content	다채로운 연무	Arena of Games
-legacy-content-carly-s-verdant-anthology-146	content	칼리의 꽃과 풀 동화	Carly's Verdant Anthology
-water-treatment-node	facility	정수 노드	
-talosite	currency	유령수정	Talosite
-pipe-merger	facility	파이프 합류기	Pipe Merger
-contingency-contract	content	위기협약	Contingency Contract
-wiki-facility-cabbage-plot-a	facility	고급 청경채 논배미	Cabbage Plot (A)
-wiki-facility-relishroom-plot-a	facility	고급 다미버섯 논배미	Relishroom Plot (A)
-wiki-facility-sourberry-plot-a	facility	고급 푸른잎베리 논배미	Sourberry Plot (A)
-wiki-item-t-cuprium	material	회형 적동	T-Cuprium
-wiki-item-t-cuprium-part	material	회형 적동 부품	T-Cuprium Part
-wiki-item-aic-flour	material	밀가루	Flour
-wiki-item-aic-luminarite	material		Luminarite
-wiki-item-aic-turbidarite	material		Turbidarite
-wiki-item-aic-equprium	material	형동	Equprium
-wiki-item-aic-equiranite	material		Equiranite
-wiki-item-aic-cupkg-luminarite-component	material		CuPKG Luminarite Component
-wiki-item-aic-cupkg-heavy-ic	material		CuPKG Heavy IC
-wiki-item-aic-ground-pepper	material	고춧가루	Ground Pepper
-wiki-item-aic-starch	material	전분	Starch
-wiki-item-aic-sugar	material	설탕	Sugar
-wiki-item-aic-seed-oil	material		Seed Oil
-wiki-item-aic-spice-mix-130	material	백삼십 가지 향신료	Spice Mix 130
-wiki-item-aic-bumper-speed	material	가속 팽지박	Bumper-Speed
-wiki-item-aic-bumper-supreme	material	진품 팽지박	Bumper-Supreme
-wiki-item-aic-pingtuber-leaf-powder	material		Pingtuber Leaf Powder
-wiki-item-aic-ballpea-pod-powder	material		Ballpea Pod Powder
-wiki-item-aic-cuprium-canister	material		Cuprium Canister
-wiki-item-aic-hc-wuling-battery	material		HC Wuling Battery
-wiki-item-aic-experimental-heavy-xiranite-bottle-yazhen-solution	material	실험용 중식양 병	Experimental Heavy Xiranite Bottle (Yazhen Solution)
-wiki-item-aic-proto-cuprium-frame	material		Proto Cuprium Frame
-wiki-item-aic-proto-xiran-cuprium-frame	material		Proto Xiran-Cuprium Frame
-wiki-item-aic-xiranite-chubby-lung	material		Xiranite Chubby Lung
-wiki-item-aic-heavy-xiranite-chubby-lung	material		Heavy Xiranite Chubby Lung
-wiki-item-aic-proto-xiranite	material		Proto Xiranite
-wiki-item-aic-proto-heavy-xiranite	material		Proto Heavy Xiranite
-endfieldgg-weapons-bedazzling-night-debut	weapon	찬란한 밤의 데뷔	Bedazzling Night Debut
-endfieldgg-weapons-blessing-of-lustrous-carmine	weapon	붉게 물든 가호	Blessing of Lustrous Carmine
-endfieldgg-weapons-complexed-industry	weapon	응집 공업	Complexed Industry
-endfieldgg-weapons-dessert-moment	weapon	간식 시간	Dessert Moment
-endfieldgg-weapons-farsight	weapon	조망	Farsight
-endfieldgg-weapons-golden-age	weapon	전성기	Golden Age
-endfieldgg-weapons-jade-vessel	weapon	옥에 깃든 형체	Jade Vessel
-endfieldgg-weapons-junction-point	weapon	공명점	Junction Point
-endfieldgg-weapons-long-heritage	weapon	유구한 전승	Long Heritage
-endfieldgg-weapons-lunar-calling	weapon	환월	Lunar Calling
-endfieldgg-weapons-raid-comet	weapon	유성 돌격	Raid Comet
-endfieldgg-weapons-suffering-s-end	weapon	고난의 끝	Suffering's End
-endfieldgg-weapons-sweet-deal	weapon	달콤한 거래	Sweet Deal
-endfieldgg-weapons-type-42-solemn-phalanx	weapon	42식 · 척결	Type 42: Solemn Phalanx
-endfieldgg-weapons-umbra-of-frigid-eventide	weapon	추운 밤의 그림자	Umbra of Frigid Eventide
-client-item-item_fertilize_1	material	비료 테스트 1	Fertilizer Test 1
-client-item-item_fertilize_2	material	비료 테스트 2	Fertilizer Test 2
-client-item-item_collection_frag	story	초자연 실체 조각	Æther Manifest Shard
-client-item-item_mission_e2m3_key	story	예비 ID 카드	Backup ID Pass
-client-item-item_paper_001_02	story	편지	Letter
-client-item-item_paper_002_01	story	피 묻은 쪽지 1	Bloodied Note I
-client-item-item_paper_002_02	story	피 묻은 쪽지 2	Bloodied Note II
-client-item-item_daily_activation	currency	일일 활약도	Daily Activity
-archive-facility-automation-core	facility	프로토콜 코어	Automation-Core
-archive-facility-byproduct-outlet	facility	생산품 배출구	Byproduct Outlet
-archive-facility-core-in-the-painting	facility	그림 세계 코어	Core in the Painting
-archive-facility-sewage-inlet	facility	오염수 유입구	Sewage Inlet
-archive-enemy-acid-originium-slug	enemy	산성원석충	Acid Originium Slug
-archive-enemy-acid-originium-slug-2	enemy	산성원석충 · α	Acid Originium Slug α
-archive-enemy-alleikhreos-chiliarch	enemy	알레이크레오스, 천부장	Alleikhreos, Chiliarch
-archive-enemy-armored-manglerbeast	enemy	무장 맹글러	Armored Manglerbeast
-archive-enemy-axe-armorbeast	enemy	엑스 아머비스트	Axe Armorbeast
-archive-enemy-blazemist-originium-slug	enemy	용암원석충	Blazemist Originium Slug
-archive-enemy-blitzcrash-blightshade	enemy	그림자에 물든 진뢰	Blitzcrash Blightshade
-archive-enemy-bolete-prince	enemy	버섯 왕자	Bolete Prince
-archive-enemy-bonekrusher-ambusher	enemy	본 크러셔 저격수	Bonekrusher Ambusher
-archive-enemy-bonekrusher-arsonist	enemy	본 크러셔 집행자	Bonekrusher Arsonist
-archive-enemy-bonekrusher-ballista	enemy	본 크러셔 사수	Bonekrusher Ballista
-archive-enemy-bonekrusher-executioner	enemy	본 크러셔 처형자	Bonekrusher Executioner
-archive-enemy-bonekrusher-infiltrator	enemy	본 크러셔 침투자	Bonekrusher Infiltrator
-archive-enemy-bonekrusher-pyromancer	enemy	본 크러셔 염술사	Bonekrusher Pyromancer
-archive-enemy-bonekrusher-raider	enemy	본 크러셔 약탈자	Bonekrusher Raider
-archive-enemy-bonekrusher-ripptusk	enemy	본 크러셔 립터스크	Bonekrusher Ripptusk
-archive-enemy-bonekrusher-siegeknuckles	enemy	본 크러셔 파괴자	Bonekrusher Siegeknuckles
-archive-enemy-bonekrusher-vanguard	enemy	본 크러셔 돌격수	Bonekrusher Vanguard
-archive-enemy-breaking-gust	enemy	단운수	Breaking Gust
-archive-enemy-brutal-pincerbeast	enemy	브루탈 핀서비스트	Brutal Pincerbeast
-archive-enemy-cloud-obliterator	enemy	개천장	Cloud Obliterator
-archive-enemy-cloud-stalker	enemy	겁운객	Cloud Stalker
-archive-enemy-craghowler	enemy	거대한 록하울러	Craghowler
-archive-enemy-effigy	enemy	형상아겔로스	Effigy
-archive-enemy-elite-ambusher	enemy	저격수 · 정예	Elite Ambusher
-archive-enemy-elite-executioner	enemy	처형자 · 정예	Elite Executioner
-archive-enemy-elite-raider	enemy	약탈자 · 정예	Elite Raider
-archive-enemy-elite-ripptusk	enemy	립터스크 · 정예	Elite Ripptusk
-archive-enemy-ereignis	enemy	엘 아이그니스	Ereignis
-archive-enemy-falsewings	enemy	모방아겔로스	Falsewings
-archive-enemy-falsewings-2	enemy	모방아겔로스 · α	Falsewings α
-archive-enemy-firemist-originium-slug	enemy	화염원석충	Firemist Originium Slug
-archive-enemy-fortune-s-stash	enemy	존록	Fortune's Stash
-archive-enemy-glaring-rakerbeast	enemy	분노의 레이커비스트	Glaring Rakerbeast
-archive-enemy-gloomwald-s-rage	enemy	깊은 숲의 분노	Gloomwald's Rage
-archive-enemy-grove-archer	enemy	천림전	Grove Archer
-archive-enemy-hazefyre-axe-armorbeast	enemy	안갯불에 물든 엑스 아머비스트	Hazefyre Axe Armorbeast
-archive-enemy-hazefyre-claw	enemy	안갯불에 물든 랜드브레이커	Hazefyre Claw
-archive-enemy-hazefyre-tuskbeast	enemy	안갯불에 물든 터스크비스트	Hazefyre Tuskbeast
-archive-enemy-heavy-ram	enemy	쌍뿔아겔로스	Heavy Ram
-archive-enemy-heavy-ram-2	enemy	쌍뿔아겔로스 · α	Heavy Ram α
-archive-enemy-heavy-sting	enemy	삼미아겔로스	Heavy Sting
-archive-enemy-heavy-sting-2	enemy	삼미아겔로스 · α	Heavy Sting α
-archive-enemy-hedron	enemy	수정아겔로스	Hedron
-archive-enemy-hedron-2	enemy	수정아겔로스 · δ	Hedron δ
-archive-enemy-highway-reaver	enemy	막석명	Highway Reaver
-archive-enemy-hill-smasher	enemy	최산장	Hill Smasher
-archive-enemy-imbued-quillbeast	enemy	활성화된 프릭비스트	Imbued Quillbeast
-archive-enemy-indigenous-pincerbeast	enemy	원시 핀서비스트	Indigenous Pincerbeast
-archive-enemy-maned-measure	enemy	행도	Maned Measure
-archive-enemy-marble-aggelomoirai	enemy	마블 아겔로미레	Marble Aggelomoirai
-archive-enemy-marble-appendage	enemy	마블 부속체	Marble Appendage
-archive-enemy-mudflow	enemy	탁류아겔로스	Mudflow
-archive-enemy-mudflow-2	enemy	탁류아겔로스 · δ	Mudflow δ
-archive-enemy-nefarith-bonekrusher	enemy	'본 크러셔' 네파리스	Nefarith, "Bonekrusher"
-archive-enemy-nefarith-conqueror	enemy	'정복자' 네파리스	Nefarith, "Conqueror"
-archive-enemy-nimbus-razor	enemy	할운옹	Nimbus Razor
-archive-enemy-prism	enemy	굴절아겔로스	Prism
-archive-enemy-quillbeast	enemy	프릭비스트	Quillbeast
-archive-enemy-quillbeast-blightshade	enemy	그림자에 물든 프릭비스트	Quillbeast Blightshade
-archive-enemy-rakerbeast-blightshade	enemy	그림자에 물든 레이커비스트	Rakerbeast Blightshade
-archive-enemy-ram	enemy	큰뿔아겔로스	Ram
-archive-enemy-ram-2	enemy	큰뿔아겔로스 · α	Ram α
-archive-enemy-rhodagn-the-bonekrushing-fist	enemy	'본 크러셔의 주먹' 로댄	Rhodagn the Bonekrushing Fist
-archive-enemy-road-plunderer	enemy	막류재	Road Plunderer
-archive-enemy-rockhowler	enemy	록하울러	Rockhowler
-archive-enemy-ruan-yi	enemy	원일	Ruan Yi
-archive-enemy-scroll-of-tactics	enemy	용기	Scroll of Tactics
-archive-enemy-sentinel	enemy	보초아겔로스	Sentinel
-archive-enemy-shroomkrusher-nidwyrm	enemy	머쉬룸 크러셔 니드웜	Shroomkrusher Nidwyrm
-archive-enemy-shroomkrusher-sporeguard	enemy	머쉬룸 크러셔 돌격수	Shroomkrusher Sporeguard
-archive-enemy-shroomkrusher-sporeknuckles	enemy	머쉬룸 크러셔 파괴자	Shroomkrusher Sporeknuckles
-archive-enemy-si	enemy	사	Si
-archive-enemy-simmer-s-purge	enemy	해조	Simmer's Purge
-archive-enemy-skydrummer	enemy	천고	Skydrummer
-archive-enemy-spotted-rakerbeast	enemy	백안의 레이커비스트	Spotted Rakerbeast
-archive-enemy-sting	enemy	일미아겔로스	Sting
-archive-enemy-sting-2	enemy	일미아겔로스 · α	Sting α
-archive-enemy-sweeping-wind	enemy	과당풍	Sweeping Wind
-archive-enemy-tidalklast	enemy	파조의 상	Tidalklast
-archive-enemy-tidewalker	enemy	조류아겔로스	Tidewalker
-archive-enemy-tidewalker-2	enemy	조류아겔로스 · δ	Tidewalker δ
-archive-enemy-triaggelos	enemy	트리아겔로스	Triaggelos
-archive-enemy-tunneling-nidwyrm	enemy	터널링 니드웜	Tunneling Nidwyrm
-archive-enemy-tuskbeast-blightshade	enemy	그림자에 물든 터스크비스트	Tuskbeast Blightshade
-archive-enemy-walking-chrysopolis	enemy	결정아겔로스	Walking Chrysopolis
-archive-enemy-waterlamp	enemy	수등충	Waterlamp
-archive-enemy-wild-tuskbeast	enemy	야생의 터스크비스트	Wild Tuskbeast
-archive-enemy-woodcraft-slug	enemy	벌레 나무 골렘	Woodcraft Slug
-archive-enemy-woodcraft-wanderer	enemy	배회 나무 골렘	Woodcraft Wanderer
-archive-enemy-ystf-captain-blightshade	enemy	그림자에 물든 응룡 대장	YSTF Captain Blightshade
-archive-enemy-ystf-elite-blightshade	enemy	그림자에 물든 응룡 대원 · 정예	YSTF Elite Blightshade
-archive-enemy-ystf-glaiver-blightshade	enemy	그림자에 물든 응룡 대원 · 돌파	YSTF Glaiver Blightshade
-archive-enemy-ystf-vanguard-blightshade	enemy	그림자에 물든 응룡 대원 · 선봉	YSTF Vanguard Blightshade
-archive-enemy-thillu	enemy	잔영	Æthillu
+id	category	ko	ja	zh	en
+legacy-operator-mimino-002	operator	미미노	ミミノ	米米诺	Mimino
+legacy-class-guard-037	class	가드	前衛	近卫	Guard
+legacy-class-caster-038	class	캐스터	術師	术师	Caster
+legacy-class-supporter-039	class	서포터	補助	辅助	Supporter
+legacy-class-defender-040	class	디펜더	重装	重装	Defender
+legacy-class-vanguard-041	class	뱅가드	先鋒	先锋	Vanguard
+legacy-class-striker-042	class	스트라이커	突撃	突击	Striker
+legacy-class-heat-043	class	열기	灼熱	灼热	Heat
+legacy-class-cryo-044	class	냉기	寒冷	寒冷	Cryo
+legacy-class-electric-045	class	전기	電磁	电磁	Electric
+legacy-class-nature-046	class	자연	自然	自然	Nature
+legacy-class-physical-047	class	물리	物理	物理	Physical
+legacy-lore-arknights-endfield-048	lore	명일방주: 엔드필드	アークナイツ：エンドフィールド	明日方舟：终末地	Arknights: Endfield
+legacy-lore-talos-ii-049	lore	탈로스 II	タロⅡ	塔卫二	Talos-II
+legacy-lore-endfield-industries-050	lore	엔드필드 공업	エンドフィールド工業	终末地工业	Endfield Industries
+legacy-lore-omv-dijiang-051	lore	제강호	帝江号	帝江号	OMV Dijiang
+legacy-lore-protocol-originium-052	lore	프로토콜 오리지늄	協約源石	协议源石	Protocol-Originium
+legacy-lore-tele-protocol-tp-053	lore	프로토콜 전송	協約転送	协议传送	Tele-Protocol (TP)
+legacy-lore-automated-industry-complex-aic-054	lore	통합 공업 시스템	集成工業システム	集成工业系统	Automated Industry Complex (AIC)
+legacy-industry-valley-iv-055	industry	4번 협곡	四号谷地	四号谷地	Valley IV
+legacy-industry-wuling-056	industry	무릉	武陵	武陵	Wuling
+legacy-industry-origin-lodespring-057	industry	광맥 구역	鉱山エリア	矿脉源区	Origin Lodespring
+legacy-industry-sky-king-flats-construction-site-058	industry	천왕 평지 건설 지원소	天王原建設支援拠点	天王坪援建点	Sky King Flats Construction Site
+legacy-industry-blueprint-059	industry	청사진	図面	蓝图	blueprint
+legacy-industry-essence-067	industry	기질	基質	基质	essence
+legacy-industry-stock-redistribution-068	industry	물자 관리	商品取引	物资调度	Stock Redistribution
+legacy-industry-depot-node-069	industry	저장고 노드	保管ボックス	仓储节点	Depot Node
+legacy-industry-environment-monitoring-070	industry	환경 관측	環境観測	环境监测	Environment Monitoring
+legacy-industry-aic-steward-071	industry	통합 관리 도우미	集成アシスタント	集成管家	AIC Steward
+legacy-industry-aurylene-072	industry	오리렌	オーリレン	醚质	Aurylene
+legacy-industry-sanity-meds-074	industry	이성 약제	理性回復剤	理智药剂	Sanity Meds
+legacy-recruitment-chartered-headhunting-076	recruitment	특별 허가 헤드헌팅	特別スカウト	特许寻访	Chartered Headhunting
+legacy-recruitment-winter-hunt-077	recruitment	겨울 사냥	冬狩	冬猎	Winter Hunt
+legacy-content-echoes-of-war-137	content	전쟁의 메아리	戦争残響	战争回响	Echoes of War
+legacy-content-contingency-contract-138	content	위기 협약	危機契約	危机合约	Contingency Contract
+legacy-content-contingency-contract-indigo-experimental-operation-139	content	위기 협약 · 잿빛 실험 작전	危機契約 青藍試験作戦	危机合约 浸蓝测试作战	Contingency Contract: Indigo Experimental Operation
+legacy-content-umbral-monument-140	content	그림자 이정표	映像の記念碑	影拓丰碑	Umbral Monument
+legacy-content-murmurs-of-the-deep-forest-141	content	깊은 숲의 잠꼬대	深き森の囁き	深林呓语	Murmurs of the Deep Forest
+legacy-content-delver-of-the-cryptic-142	content	숨겨진 구역의 여행자	密境の探索者	密境行者	Delver of the Cryptic
+legacy-content-contingency-readiness-143	content	위기 대응 준비	危機準備	危机筹备	Contingency Readiness
+legacy-content-sanity-supply-144	content	이성 보급	理性補給	理智补给	Sanity Supply
+legacy-content-arena-of-games-145	content	다채로운 연무	百趣演武	百趣演武	Arena of Games
+legacy-content-carly-s-verdant-anthology-146	content	칼리의 꽃과 풀 동화	カーリーの花いろ絵本	卡莉的芳菲童话	Carly's Verdant Anthology
+water-treatment-node	facility	정수 노드			
+talosite	currency	유령수정	タロサイト	塔晶	Talosite
+pipe-merger	facility	파이프 합류기	パイプ合流器	管道合流器	Pipe Merger
+contingency-contract	content	위기협약	危機契約	危机合约	Contingency Contract
+wiki-facility-cabbage-plot-a	facility	고급 청경채 논배미	高品質青野菜畑	优质青菜田块	Cabbage Plot (A)
+wiki-facility-relishroom-plot-a	facility	고급 다미버섯 논배미	高品質百味キノコ畑	优质多味菇田块	Relishroom Plot (A)
+wiki-facility-sourberry-plot-a	facility	고급 푸른잎베리 논배미	高品質サワーベリー畑	优质青叶莓田块	Sourberry Plot (A)
+wiki-item-t-cuprium	material	회형 적동	赤銅・晦	晦状赤铜	T-Cuprium
+wiki-item-aic-flour	material	밀가루	灰麦粉	面粉	Flour
+wiki-item-aic-equprium	material	형동	衡銅	衡铜	Equprium
+wiki-item-aic-ground-pepper	material	고춧가루	チリパウダー	辣椒粉	Ground Pepper
+wiki-item-aic-starch	material	전분	デンプン	淀粉	Starch
+wiki-item-aic-sugar	material	설탕	砂糖	砂糖	Sugar
+wiki-item-aic-seed-oil	material	유채기름	アブラ花オイル	菜籽油	Seed Oil
+wiki-item-aic-spice-mix-130	material	백삼십향	百三十味	一百三十香	Spice Mix 130
+wiki-item-aic-bumper-speed	material	가속 팽지박	効率化ポンポン肥料	增速膨地啪	Bumper-Speed
+wiki-item-aic-bumper-supreme	material	진품 팽지박	特撰ポンポン肥料	臻品膨地啪	Bumper-Supreme
+wiki-item-aic-pingtuber-leaf-powder	material	납작 감자 잎 가루	ひらいもの葉粉末	平薯叶粉末	Pingtuber Leaf Powder
+wiki-item-aic-ballpea-pod-powder	material	둥근 콩 껍질 가루	丸豆の殻粉末	球豆壳粉末	Ballpea Pod Powder
+wiki-item-aic-experimental-heavy-xiranite-bottle-yazhen-solution	material	실험용 중식양 병	実験用重息壌ボトル	实验重息壤瓶	Experimental Heavy Xiranite Bottle (Yazhen Solution)
+wiki-item-aic-proto-cuprium-frame	material	실험용 구리 골격	実験用銅フレーム	实验铜骨骼	Proto Cuprium Frame
+wiki-item-aic-proto-xiran-cuprium-frame	material	실험용 식양 구리 골격	実験用息壌銅フレーム	实验息壤铜骨骼	Proto Xiran-Cuprium Frame
+wiki-item-aic-xiranite-chubby-lung	material	식양 드래곤 버블	息壌龍泡泡	息壤龙泡泡	Xiranite Chubby Lung
+wiki-item-aic-heavy-xiranite-chubby-lung	material	중식양 드래곤 버블	重息壌龍泡泡	重息壤龙泡泡	Heavy Xiranite Chubby Lung
+wiki-item-aic-proto-xiranite	material	실험용 식양 덩어리	実験用息壌ブロック	实验息壤块	Proto Xiranite
+wiki-item-aic-proto-heavy-xiranite	material	실험용 중식양 덩어리	実験用重息壌ブロック	实验重息壤块	Proto Heavy Xiranite
+endfieldgg-weapons-bedazzling-night-debut	weapon	찬란한 밤의 데뷔	プリズムナイトデビュー	曜夜的首演	Bedazzling Night Debut
+endfieldgg-weapons-blessing-of-lustrous-carmine	weapon	붉게 물든 가호	カーマインヴェール	镀红祝福	Blessing of Lustrous Carmine
+endfieldgg-weapons-complexed-industry	weapon	응집 공업	複合工業	聚合工业	Complexed Industry
+endfieldgg-weapons-dessert-moment	weapon	간식 시간	スイーツタイム	点心时刻	Dessert Moment
+endfieldgg-weapons-farsight	weapon	조망	ファーサイト	遥望	Farsight
+endfieldgg-weapons-golden-age	weapon	전성기	黄金時代	黄金时代	Golden Age
+endfieldgg-weapons-jade-vessel	weapon	옥에 깃든 형체	玉中身	玉中身	Jade Vessel
+endfieldgg-weapons-junction-point	weapon	공명점	連結点	联结点	Junction Point
+endfieldgg-weapons-long-heritage	weapon	유구한 전승	悠久の継承	悠久传承	Long Heritage
+endfieldgg-weapons-lunar-calling	weapon	환월	問月	唤月	Lunar Calling
+endfieldgg-weapons-raid-comet	weapon	유성 돌격	アサルトメテオ	突击流星	Raid Comet
+endfieldgg-weapons-suffering-s-end	weapon	고난의 끝	苦難の果	苦难的尽头	Suffering's End
+endfieldgg-weapons-sweet-deal	weapon	달콤한 거래	スウィートディール	甜美交易	Sweet Deal
+endfieldgg-weapons-type-42-solemn-phalanx	weapon	42식 · 척결	四二式・粛陣	四二式·肃阵	Type 42: Solemn Phalanx
+endfieldgg-weapons-umbra-of-frigid-eventide	weapon	추운 밤의 그림자	寒夜の影	寒夜幽影	Umbra of Frigid Eventide
+client-item-item_fertilize_1	material	비료 테스트 1	肥料テスト1	肥料测试1	Fertilizer Test 1
+client-item-item_fertilize_2	material	비료 테스트 2	肥料テスト2	肥料测试2	Fertilizer Test 2
+client-item-item_collection_frag	story	초자연 실체 조각	超域実体の欠片	超域实体碎片	Æther Manifest Shard
+client-item-item_mission_e2m3_key	story	예비 ID 카드	予備のIDカード	备用ID卡	Backup ID Pass
+client-item-item_paper_001_02	story	편지	手紙	信	Letter
+client-item-item_paper_002_01	story	피 묻은 쪽지 1	血の付いたメモ1	带血纸条1	Bloodied Note I
+client-item-item_paper_002_02	story	피 묻은 쪽지 2	血の付いたメモ2	带血纸条2	Bloodied Note II
+client-item-item_daily_activation	currency	일일 활약도	デイリー活躍度	每日活跃度	Daily Activity
+archive-facility-automation-core	facility	프로토콜 코어	協約核心	协议核心	Automation-Core
+archive-facility-byproduct-outlet	facility	생산품 배출구	副産物出力口	产物排出口	Byproduct Outlet
+archive-facility-core-in-the-painting	facility	그림 세계 코어	画中核心	画中核心	Core in the Painting
+archive-facility-sewage-inlet	facility	오염수 유입구	汚水入力口	污水接入口	Sewage Inlet
+archive-enemy-acid-originium-slug	enemy	산성원석충	酸液オリジムシ	酸液源石虫	Acid Originium Slug
+archive-enemy-acid-originium-slug-2	enemy	산성원석충 · α	酸液オリジムシα	酸液源石虫·α	Acid Originium Slug α
+archive-enemy-alleikhreos-chiliarch	enemy	알레이크레오스, 천부장	千人隊長アレイクレウス	阿莱克琉斯，千夫长	Alleikhreos, Chiliarch
+archive-enemy-armored-manglerbeast	enemy	무장 맹글러	鎧裂獣	披甲裂兽	Armored Manglerbeast
+archive-enemy-axe-armorbeast	enemy	엑스 아머비스트	斧甲獣	斧甲兽	Axe Armorbeast
+archive-enemy-blazemist-originium-slug	enemy	용암원석충	焔霧オリジムシ	焚雾源石虫	Blazemist Originium Slug
+archive-enemy-blitzcrash-blightshade	enemy	그림자에 물든 진뢰	噪雷の蝕影	蚀影噪雷	Blitzcrash Blightshade
+archive-enemy-bolete-prince	enemy	버섯 왕자	キノコウ太子	储菌	Bolete Prince
+archive-enemy-bonekrusher-ambusher	enemy	본 크러셔 저격수	ボーンクラッシャーの潜伏狙撃手	碾骨伏击射手	Bonekrusher Ambusher
+archive-enemy-bonekrusher-arsonist	enemy	본 크러셔 집행자	ボーンクラッシャーの始末屋	碾骨清道夫	Bonekrusher Arsonist
+archive-enemy-bonekrusher-ballista	enemy	본 크러셔 사수	ボーンクラッシャーの狙撃手	碾骨射手	Bonekrusher Ballista
+archive-enemy-bonekrusher-executioner	enemy	본 크러셔 처형자	ボーンクラッシャーの処刑人	碾骨行刑人	Bonekrusher Executioner
+archive-enemy-bonekrusher-infiltrator	enemy	본 크러셔 침투자	ボーンクラッシャーの潜入者	碾骨渗透者	Bonekrusher Infiltrator
+archive-enemy-bonekrusher-pyromancer	enemy	본 크러셔 염술사	ボーンクラッシャーの炎術師	碾骨焰术师	Bonekrusher Pyromancer
+archive-enemy-bonekrusher-raider	enemy	본 크러셔 약탈자	ボーンクラッシャーの略奪者	碾骨劫掠者	Bonekrusher Raider
+archive-enemy-bonekrusher-ripptusk	enemy	본 크러셔 립터스크	骨砕牙獣	碾骨撕裂牙兽	Bonekrusher Ripptusk
+archive-enemy-bonekrusher-siegeknuckles	enemy	본 크러셔 파괴자	ボーンクラッシャーの攻城者	碾骨破城者	Bonekrusher Siegeknuckles
+archive-enemy-bonekrusher-vanguard	enemy	본 크러셔 돌격수	ボーンクラッシャーの先鋒	碾骨先锋	Bonekrusher Vanguard
+archive-enemy-breaking-gust	enemy	단운수	断雲翁	断云叟	Breaking Gust
+archive-enemy-brutal-pincerbeast	enemy	브루탈 핀서비스트	凶暴原生鉗獣	残暴原生钳兽	Brutal Pincerbeast
+archive-enemy-cloud-obliterator	enemy	개천장	開天将	开天将	Cloud Obliterator
+archive-enemy-cloud-stalker	enemy	겁운객	盗雲客	劫云客	Cloud Stalker
+archive-enemy-craghowler	enemy	거대한 록하울러	大山吼獣	巨山犼兽	Craghowler
+archive-enemy-effigy	enemy	형상아겔로스	擬態アンゲロス	肖像天使	Effigy
+archive-enemy-elite-ambusher	enemy	저격수 · 정예	潜伏狙撃手・精鋭	精锐伏击射手	Elite Ambusher
+archive-enemy-elite-executioner	enemy	처형자 · 정예	処刑人・精鋭	精锐行刑人	Elite Executioner
+archive-enemy-elite-raider	enemy	약탈자 · 정예	略奪者・精鋭	精锐劫掠者	Elite Raider
+archive-enemy-elite-ripptusk	enemy	립터스크 · 정예	凶猛牙獣・精鋭	精锐撕裂牙兽	Elite Ripptusk
+archive-enemy-ereignis	enemy	엘 아이그니스	エアアイグニス	埃尔埃格尼斯	Ereignis
+archive-enemy-falsewings	enemy	모방아겔로스	擬翼アンゲロス	仿生翅天使	Falsewings
+archive-enemy-falsewings-2	enemy	모방아겔로스 · α	擬翼アンゲロスα	仿生翅天使α	Falsewings α
+archive-enemy-firemist-originium-slug	enemy	화염원석충	熱霧オリジムシ	火雾源石虫	Firemist Originium Slug
+archive-enemy-fortune-s-stash	enemy	존록	存財	存禄	Fortune's Stash
+archive-enemy-glaring-rakerbeast	enemy	분노의 레이커비스트	鋭目彪獣	怒目彪兽	Glaring Rakerbeast
+archive-enemy-gloomwald-s-rage	enemy	깊은 숲의 분노	樹海の怒	幽林之怒	Gloomwald's Rage
+archive-enemy-grove-archer	enemy	천림전	穿林矢	穿林箭	Grove Archer
+archive-enemy-hazefyre-axe-armorbeast	enemy	안갯불에 물든 엑스 아머비스트	霧火斧甲獣	雾火斧甲兽	Hazefyre Axe Armorbeast
+archive-enemy-hazefyre-claw	enemy	안갯불에 물든 랜드브레이커	霧火ランドブレーカー	雾火爪牙	Hazefyre Claw
+archive-enemy-hazefyre-tuskbeast	enemy	안갯불에 물든 터스크비스트	霧火牙獣	雾火牙兽	Hazefyre Tuskbeast
+archive-enemy-heavy-ram	enemy	쌍뿔아겔로스	剛角アンゲロス	刚角天使	Heavy Ram
+archive-enemy-heavy-ram-2	enemy	쌍뿔아겔로스 · α	剛角アンゲロスα	刚角天使α	Heavy Ram α
+archive-enemy-heavy-sting	enemy	삼미아겔로스	槍棘アンゲロス	重刺天使	Heavy Sting
+archive-enemy-heavy-sting-2	enemy	삼미아겔로스 · α	槍棘アンゲロスα	重刺天使α	Heavy Sting α
+archive-enemy-hedron	enemy	수정아겔로스	錐晶アンゲロス	晶锥天使	Hedron
+archive-enemy-hedron-2	enemy	수정아겔로스 · δ	錐晶アンゲロスδ	晶锥天使δ	Hedron δ
+archive-enemy-highway-reaver	enemy	막석명	不惜命	莫惜命	Highway Reaver
+archive-enemy-hill-smasher	enemy	최산장	砕山将	摧山将	Hill Smasher
+archive-enemy-imbued-quillbeast	enemy	활성화된 프릭비스트	チャージ球刺獣	充能球刺兽	Imbued Quillbeast
+archive-enemy-indigenous-pincerbeast	enemy	원시 핀서비스트	原生鉗獣	原生钳兽	Indigenous Pincerbeast
+archive-enemy-maned-measure	enemy	행도	行度	行度	Maned Measure
+archive-enemy-marble-aggelomoirai	enemy	마블 아겔로미레	白亜・アンゲロミラ	白垩界卫	Marble Aggelomoirai
+archive-enemy-marble-appendage	enemy	마블 부속체	白亜・従肢	白垩附肢	Marble Appendage
+archive-enemy-mudflow	enemy	탁류아겔로스	濁流アンゲロス	浊流天使	Mudflow
+archive-enemy-mudflow-2	enemy	탁류아겔로스 · δ	濁流アンゲロスδ	浊流天使δ	Mudflow δ
+archive-enemy-nefarith-bonekrusher	enemy	'본 크러셔' 네파리스	「ボーンクラッシャー」ネファリス	聂菲斯，“碾骨”	Nefarith, "Bonekrusher"
+archive-enemy-nefarith-conqueror	enemy	'정복자' 네파리스	「征服者」ネファリス	聂菲斯，“征服者”	Nefarith, "Conqueror"
+archive-enemy-nimbus-razor	enemy	할운옹	切雲老	割云翁	Nimbus Razor
+archive-enemy-prism	enemy	굴절아겔로스	稜鏡アンゲロス	棱镜天使	Prism
+archive-enemy-quillbeast	enemy	프릭비스트	球刺獣	球刺兽	Quillbeast
+archive-enemy-quillbeast-blightshade	enemy	그림자에 물든 프릭비스트	球刺獣の蝕影	蚀影球刺兽	Quillbeast Blightshade
+archive-enemy-rakerbeast-blightshade	enemy	그림자에 물든 레이커비스트	彪獣の蝕影	蚀影彪兽	Rakerbeast Blightshade
+archive-enemy-ram	enemy	큰뿔아겔로스	巨角アンゲロス	大角天使	Ram
+archive-enemy-ram-2	enemy	큰뿔아겔로스 · α	巨角アンゲロスα	大角天使α	Ram α
+archive-enemy-rhodagn-the-bonekrushing-fist	enemy	'본 크러셔의 주먹' 로댄	「ボーンクラッシャーの拳」ロダン	“碾骨之拳”罗丹	Rhodagn the Bonekrushing Fist
+archive-enemy-road-plunderer	enemy	막류재	不残財	莫留财	Road Plunderer
+archive-enemy-rockhowler	enemy	록하울러	山吼獣	山犼兽	Rockhowler
+archive-enemy-ruan-yi	enemy	원일	ルアン・イー	阮一	Ruan Yi
+archive-enemy-scroll-of-tactics	enemy	용기	奇用	用奇	Scroll of Tactics
+archive-enemy-sentinel	enemy	보초아겔로스	哨戒アンゲロス	岗哨天使	Sentinel
+archive-enemy-shroomkrusher-nidwyrm	enemy	머쉬룸 크러셔 니드웜	キノコクラッシャーの蛟獣	碾菇虬兽	Shroomkrusher Nidwyrm
+archive-enemy-shroomkrusher-sporeguard	enemy	머쉬룸 크러셔 돌격수	キノコクラッシャーの先鋒	碾菇先锋	Shroomkrusher Sporeguard
+archive-enemy-shroomkrusher-sporeknuckles	enemy	머쉬룸 크러셔 파괴자	キノコクラッシャーの攻城者	碾菇破城者	Shroomkrusher Sporeknuckles
+archive-enemy-si	enemy	사	スー	祀	Si
+archive-enemy-simmer-s-purge	enemy	해조	解燥	解燥	Simmer's Purge
+archive-enemy-skydrummer	enemy	천고	天鼓	天鼓	Skydrummer
+archive-enemy-spotted-rakerbeast	enemy	백안의 레이커비스트	百眼彪獣	百眼彪兽	Spotted Rakerbeast
+archive-enemy-sting	enemy	일미아겔로스	針棘アンゲロス	钉刺天使	Sting
+archive-enemy-sting-2	enemy	일미아겔로스 · α	針棘アンゲロスα	钉刺天使α	Sting α
+archive-enemy-sweeping-wind	enemy	과당풍	過堂風	过堂风	Sweeping Wind
+archive-enemy-tidalklast	enemy	파조의 상	破潮の像	破潮之像	Tidalklast
+archive-enemy-tidewalker	enemy	조류아겔로스	潮進アンゲロス	潮行天使	Tidewalker
+archive-enemy-tidewalker-2	enemy	조류아겔로스 · δ	潮進アンゲロスδ	潮行天使δ	Tidewalker δ
+archive-enemy-triaggelos	enemy	트리아겔로스	トリアンゲロス	三位一体	Triaggelos
+archive-enemy-tunneling-nidwyrm	enemy	터널링 니드웜	潜地蛟獣	潜地虬兽	Tunneling Nidwyrm
+archive-enemy-tuskbeast-blightshade	enemy	그림자에 물든 터스크비스트	牙獣の蝕影	蚀影牙兽	Tuskbeast Blightshade
+archive-enemy-walking-chrysopolis	enemy	결정아겔로스	歩行晶城	跂步晶城	Walking Chrysopolis
+archive-enemy-waterlamp	enemy	수등충	水灯虫	水灯虫	Waterlamp
+archive-enemy-wild-tuskbeast	enemy	야생의 터스크비스트	野生牙獣	野生牙兽	Wild Tuskbeast
+archive-enemy-woodcraft-slug	enemy	벌레 나무 골렘	ムシ型ゴーレム	虫体树傀	Woodcraft Slug
+archive-enemy-woodcraft-wanderer	enemy	배회 나무 골렘	巡回ゴーレム	徘徊树傀	Woodcraft Wanderer
+archive-enemy-ystf-captain-blightshade	enemy	그림자에 물든 응룡 대장	応龍隊長の蝕影	蚀影应龙队长	YSTF Captain Blightshade
+archive-enemy-ystf-elite-blightshade	enemy	그림자에 물든 응룡 대원 · 정예	応龍精鋭先鋒の蝕影	蚀影应龙尖兵	YSTF Elite Blightshade
+archive-enemy-ystf-glaiver-blightshade	enemy	그림자에 물든 응룡 대원 · 돌파	応龍突撃兵の蝕影	蚀影应龙破阵手	YSTF Glaiver Blightshade
+archive-enemy-ystf-vanguard-blightshade	enemy	그림자에 물든 응룡 대원 · 선봉	応龍先鋒の蝕影	蚀影应龙前锋	YSTF Vanguard Blightshade
+archive-enemy-thillu	enemy	잔영	イーサルー	表象	Æthillu
+catalog17-talos-cap	material	탈로스 버섯	タロス茸	塔罗斯菌	Talos Cap
+catalog17-crimson-spearleaf	material	붉은 창 잎	赤槍葉	红矛叶	Crimson Spearleaf
+catalog17-protocolith	material	프로토콜 문양석	協約紋石	协议纹石	Protocolith
+catalog17-yummy-feed	material	포만 사료	満腹飼料	饱食饲料	Yummy Feed
+catalog17-inergen	resource	비활성 기체	不活性ガス	惰气	Inergen
+catalog17-xiragen	resource	기체 식양	息壌ガス	息壤气	Xiragen
+catalog17-amethyst-bottle-clean-water	material	자수정 병 (청정수)	紫晶製ボトル (水)	紫晶质瓶 (清水)	Amethyst Bottle (Clean Water)
+catalog17-amethyst-bottle-cuprium-solution	material	자수정 병 (적동 용액)	紫晶製ボトル (赤銅溶液)	紫晶质瓶 (赤铜溶液)	Amethyst Bottle (Cuprium Solution)
+catalog17-amethyst-bottle-hetonite-solution	material	자수정 병 (혁동 용액)	紫晶製ボトル (緋銅溶液)	紫晶质瓶 (赫铜溶液)	Amethyst Bottle (Hetonite Solution)
+catalog17-amethyst-bottle-inert-xircon-effluent	material	자수정 병 (불활성 양정 폐액)	紫晶製ボトル (不活性壌晶廃液)	紫晶质瓶 (惰性壤晶废液)	Amethyst Bottle (Inert Xircon Effluent)
+catalog17-amethyst-bottle-jincao-solution	material	자수정 병 (금초 용액)	紫晶製ボトル (錦草エキス)	紫晶质瓶 (锦草溶液)	Amethyst Bottle (Jincao Solution)
+catalog17-amethyst-bottle-liquid-heavy-xiranite	material	자수정 병 (액체 중식양)	紫晶製ボトル (液化重息壌)	紫晶质瓶 (液化重息壤)	Amethyst Bottle (Liquid Heavy Xiranite)
+catalog17-amethyst-bottle-liquid-xiranite	material	자수정 병 (액체 식양)	紫晶製ボトル (液化息壌)	紫晶质瓶 (液化息壤)	Amethyst Bottle (Liquid Xiranite)
+catalog17-amethyst-bottle-precipitation-acid	material	자수정 병 (산성 침적물)	紫晶製ボトル (沈殿酸)	紫晶质瓶 (沉积酸)	Amethyst Bottle (Precipitation Acid)
+catalog17-amethyst-bottle-sewage	material	자수정 병 (오염수)	紫晶製ボトル (汚水)	紫晶质瓶 (污水)	Amethyst Bottle (Sewage)
+catalog17-amethyst-bottle-xircon-effluent	material	자수정 병 (양정 폐액)	紫晶製ボトル (壌晶廃液)	紫晶质瓶 (壤晶废液)	Amethyst Bottle (Xircon Effluent)
+catalog17-amethyst-bottle-yazhen-solution	material	자수정 병 (야침 용액)	紫晶製ボトル (芽針エキス)	紫晶质瓶 (芽针溶液)	Amethyst Bottle (Yazhen Solution)
+catalog17-bumper-double	material				Bumper-Double
+catalog17-bumper-excel	material				Bumper-Excel
+catalog17-cryston-bottle-clean-water	material	크리스톤 병 (청정수)	高晶製ボトル (水)	高晶质瓶 (清水)	Cryston Bottle (Clean Water)
+catalog17-cryston-bottle-cuprium-solution	material	크리스톤 병 (적동 용액)	高晶製ボトル (赤銅溶液)	高晶质瓶 (赤铜溶液)	Cryston Bottle (Cuprium Solution)
+catalog17-cryston-bottle-hetonite-solution	material	크리스톤 병 (혁동 용액)	高晶製ボトル (緋銅溶液)	高晶质瓶 (赫铜溶液)	Cryston Bottle (Hetonite Solution)
+catalog17-cryston-bottle-inert-xircon-effluent	material	크리스톤 병 (불활성 양정 폐액)	高晶製ボトル (不活性壌晶廃液)	高晶质瓶 (惰性壤晶废液)	Cryston Bottle (Inert Xircon Effluent)
+catalog17-cryston-bottle-jincao-solution	material	크리스톤 병 (금초 용액)	高晶製ボトル (錦草エキス)	高晶质瓶 (锦草溶液)	Cryston Bottle (Jincao Solution)
+catalog17-cryston-bottle-liquid-heavy-xiranite	material	크리스톤 병 (액체 중식양)	高晶製ボトル (液化重息壌)	高晶质瓶 (液化重息壤)	Cryston Bottle (Liquid Heavy Xiranite)
+catalog17-cryston-bottle-liquid-xiranite	material	크리스톤 병 (액체 식양)	高晶製ボトル (液化息壌)	高晶质瓶 (液化息壤)	Cryston Bottle (Liquid Xiranite)
+catalog17-cryston-bottle-precipitation-acid	material	크리스톤 병 (산성 침적물)	高晶製ボトル (沈殿酸)	高晶质瓶 (沉积酸)	Cryston Bottle (Precipitation Acid)
+catalog17-cryston-bottle-sewage	material	크리스톤 병 (오염수)	高晶製ボトル (汚水)	高晶质瓶 (污水)	Cryston Bottle (Sewage)
+catalog17-cryston-bottle-xircon-effluent	material	크리스톤 병 (양정 폐액)	高晶製ボトル (壌晶廃液)	高晶质瓶 (壤晶废液)	Cryston Bottle (Xircon Effluent)
+catalog17-cryston-bottle-yazhen-solution	material	크리스톤 병 (야침 용액)	高晶製ボトル (芽針エキス)	高晶质瓶 (芽针溶液)	Cryston Bottle (Yazhen Solution)
+catalog17-cuprium-bottle-clean-water	material	적동 병 (청정수)	赤銅ボトル (水)	赤铜瓶 (清水)	Cuprium Bottle (Clean Water)
+catalog17-cuprium-bottle-cuprium-solution	material	적동 병 (적동 용액)	赤銅ボトル (赤銅溶液)	赤铜瓶 (赤铜溶液)	Cuprium Bottle (Cuprium Solution)
+catalog17-cuprium-bottle-hetonite-solution	material	적동 병 (혁동 용액)	赤銅ボトル (緋銅溶液)	赤铜瓶 (赫铜溶液)	Cuprium Bottle (Hetonite Solution)
+catalog17-cuprium-bottle-inert-xircon-effluent	material	적동 병 (불활성 양정 폐액)	赤銅ボトル (不活性壌晶廃液)	赤铜瓶 (惰性壤晶废液)	Cuprium Bottle (Inert Xircon Effluent)
+catalog17-cuprium-bottle-jincao-solution	material	적동 병 (금초 용액)	赤銅ボトル (錦草エキス)	赤铜瓶 (锦草溶液)	Cuprium Bottle (Jincao Solution)
+catalog17-cuprium-bottle-liquid-heavy-xiranite	material	적동 병 (액체 중식양)	赤銅ボトル (液化重息壌)	赤铜瓶 (液化重息壤)	Cuprium Bottle (Liquid Heavy Xiranite)
+catalog17-cuprium-bottle-liquid-xiranite	material	적동 병 (액체 식양)	赤銅ボトル (液化息壌)	赤铜瓶 (液化息壤)	Cuprium Bottle (Liquid Xiranite)
+catalog17-cuprium-bottle-precipitation-acid	material	적동 병 (산성 침적물)	赤銅ボトル (沈殿酸)	赤铜瓶 (沉积酸)	Cuprium Bottle (Precipitation Acid)
+catalog17-cuprium-bottle-sewage	material	적동 병 (오염수)	赤銅ボトル (汚水)	赤铜瓶 (污水)	Cuprium Bottle (Sewage)
+catalog17-cuprium-bottle-xircon-effluent	material	적동 병 (양정 폐액)	赤銅ボトル (壌晶廃液)	赤铜瓶 (壤晶废液)	Cuprium Bottle (Xircon Effluent)
+catalog17-cuprium-bottle-yazhen-solution	material	적동 병 (야침 용액)	赤銅ボトル (芽針エキス)	赤铜瓶 (芽针溶液)	Cuprium Bottle (Yazhen Solution)
+catalog17-cuprium-canister-acridgen	material	적동 내압 캔 (기체 산성)	赤銅圧力タンク (酸性ガス)	赤铜耐压罐 (酸气)	Cuprium Canister (Acridgen)
+catalog17-cuprium-canister-aquagen	material	적동 내압 캔 (수증기)	赤銅圧力タンク (水蒸気)	赤铜耐压罐 (水蒸气)	Cuprium Canister (Aquagen)
+catalog17-cuprium-canister-clean-lucidolite-gas	material	적동 내압 캔 (맑은 기체 휘동)	赤銅圧力タンク (輝銅ガス・清)	赤铜耐压罐 (清型辉铜气)	Cuprium Canister (Clean Lucidolite Gas)
+catalog17-cuprium-canister-cuprium-gas	material	적동 내압 캔 (기체 적동)	赤銅圧力タンク (赤銅ガス)	赤铜耐压罐 (气态赤铜)	Cuprium Canister (Cuprium Gas)
+catalog17-cuprium-canister-equiragen	material	적동 내압 캔 (기체 형식양)	赤銅圧力タンク (衡息壌ガス)	赤铜耐压罐 (气态衡息壤)	Cuprium Canister (Equiragen)
+catalog17-cuprium-canister-equprium-gas	material	적동 내압 캔 (기체 형동)	赤銅圧力タンク (衡銅ガス)	赤铜耐压罐 (气态衡铜)	Cuprium Canister (Equprium Gas)
+catalog17-cuprium-canister-heavy-xiragen	material	적동 내압 캔 (기체 중식양)	赤銅圧力タンク (重息壌ガス)	赤铜耐压罐 (重息壤气)	Cuprium Canister (Heavy Xiragen)
+catalog17-cuprium-canister-hetonite-gas	material	적동 내압 캔 (기체 혁동)	赤銅圧力タンク (緋銅ガス)	赤铜耐压罐 (气态赫铜)	Cuprium Canister (Hetonite Gas)
+catalog17-cuprium-canister-inergen	material	적동 내압 캔 (비활성 기체)	赤銅圧力タンク (不活性ガス)	赤铜耐压罐 (惰气)	Cuprium Canister (Inergen)
+catalog17-cuprium-canister-pyrrolite-gas	material	적동 내압 캔 (기체 작동)	赤銅圧力タンク (焔銅ガス)	赤铜耐压罐 (气态灼铜)	Cuprium Canister (Pyrrolite Gas)
+catalog17-cuprium-canister-turbid-lucidolite-gas	material	적동 내압 캔 (탁한 기체 휘동)	赤銅圧力タンク (輝銅ガス・濁)	赤铜耐压罐 (浊型辉铜气)	Cuprium Canister (Turbid Lucidolite Gas)
+catalog17-cuprium-canister-xiragen	material	적동 내압 캔 (기체 식양)	赤銅圧力タンク (息壌ガス)	赤铜耐压罐 (息壤气)	Cuprium Canister (Xiragen)
+catalog17-ferrium-bottle-clean-water	material	페리움 병 (청정수)	青鉄製ボトル (水)	蓝铁瓶 (清水)	Ferrium Bottle (Clean Water)
+catalog17-ferrium-bottle-cuprium-solution	material	페리움 병 (적동 용액)	青鉄製ボトル (赤銅溶液)	蓝铁瓶 (赤铜溶液)	Ferrium Bottle (Cuprium Solution)
+catalog17-ferrium-bottle-hetonite-solution	material	페리움 병 (혁동 용액)	青鉄製ボトル (緋銅溶液)	蓝铁瓶 (赫铜溶液)	Ferrium Bottle (Hetonite Solution)
+catalog17-ferrium-bottle-inert-xircon-effluent	material	페리움 병 (불활성 양정 폐액)	青鉄製ボトル (不活性壌晶廃液)	蓝铁瓶 (惰性壤晶废液)	Ferrium Bottle (Inert Xircon Effluent)
+catalog17-ferrium-bottle-jincao-solution	material	페리움 병 (금초 용액)	青鉄製ボトル (錦草エキス)	蓝铁瓶 (锦草溶液)	Ferrium Bottle (Jincao Solution)
+catalog17-ferrium-bottle-liquid-heavy-xiranite	material	페리움 병 (액체 중식양)	青鉄製ボトル (液化重息壌)	蓝铁瓶 (液化重息壤)	Ferrium Bottle (Liquid Heavy Xiranite)
+catalog17-ferrium-bottle-liquid-xiranite	material	페리움 병 (액체 식양)	青鉄製ボトル (液化息壌)	蓝铁瓶 (液化息壤)	Ferrium Bottle (Liquid Xiranite)
+catalog17-ferrium-bottle-precipitation-acid	material	페리움 병 (산성 침적물)	青鉄製ボトル (沈殿酸)	蓝铁瓶 (沉积酸)	Ferrium Bottle (Precipitation Acid)
+catalog17-ferrium-bottle-sewage	material	페리움 병 (오염수)	青鉄製ボトル (汚水)	蓝铁瓶 (污水)	Ferrium Bottle (Sewage)
+catalog17-ferrium-bottle-xircon-effluent	material	페리움 병 (양정 폐액)	青鉄製ボトル (壌晶廃液)	蓝铁瓶 (壤晶废液)	Ferrium Bottle (Xircon Effluent)
+catalog17-ferrium-bottle-yazhen-solution	material	페리움 병 (야침 용액)	青鉄製ボトル (芽針エキス)	蓝铁瓶 (芽针溶液)	Ferrium Bottle (Yazhen Solution)
+catalog17-hetonite-bottle-clean-water	material	혁동 병 (청정수)	緋銅ボトル (水)	赫铜瓶 (清水)	Hetonite Bottle (Clean Water)
+catalog17-hetonite-bottle-cuprium-solution	material	혁동 병 (적동 용액)	緋銅ボトル (赤銅溶液)	赫铜瓶 (赤铜溶液)	Hetonite Bottle (Cuprium Solution)
+catalog17-hetonite-bottle-hetonite-solution	material	혁동 병 (혁동 용액)	緋銅ボトル (緋銅溶液)	赫铜瓶 (赫铜溶液)	Hetonite Bottle (Hetonite Solution)
+catalog17-hetonite-bottle-inert-xircon-effluent	material	혁동 병 (불활성 양정 폐액)	緋銅ボトル (不活性壌晶廃液)	赫铜瓶 (惰性壤晶废液)	Hetonite Bottle (Inert Xircon Effluent)
+catalog17-hetonite-bottle-jincao-solution	material	혁동 병 (금초 용액)	緋銅ボトル (錦草エキス)	赫铜瓶 (锦草溶液)	Hetonite Bottle (Jincao Solution)
+catalog17-hetonite-bottle-liquid-heavy-xiranite	material	혁동 병 (액체 중식양)	緋銅ボトル (液化重息壌)	赫铜瓶 (液化重息壤)	Hetonite Bottle (Liquid Heavy Xiranite)
+catalog17-hetonite-bottle-liquid-xiranite	material	혁동 병 (액체 식양)	緋銅ボトル (液化息壌)	赫铜瓶 (液化息壤)	Hetonite Bottle (Liquid Xiranite)
+catalog17-hetonite-bottle-precipitation-acid	material	혁동 병 (산성 침적물)	緋銅ボトル (沈殿酸)	赫铜瓶 (沉积酸)	Hetonite Bottle (Precipitation Acid)
+catalog17-hetonite-bottle-sewage	material	혁동 병 (오염수)	緋銅ボトル (汚水)	赫铜瓶 (污水)	Hetonite Bottle (Sewage)
+catalog17-hetonite-bottle-xircon-effluent	material	혁동 병 (양정 폐액)	緋銅ボトル (壌晶廃液)	赫铜瓶 (壤晶废液)	Hetonite Bottle (Xircon Effluent)
+catalog17-hetonite-bottle-yazhen-solution	material	혁동 병 (야침 용액)	緋銅ボトル (芽針エキス)	赫铜瓶 (芽针溶液)	Hetonite Bottle (Yazhen Solution)
+catalog17-steel-bottle-clean-water	material	강철 병 (청정수)	鋼製ボトル (水)	钢质瓶 (清水)	Steel Bottle (Clean Water)
+catalog17-steel-bottle-cuprium-solution	material	강철 병 (적동 용액)	鋼製ボトル (赤銅溶液)	钢质瓶 (赤铜溶液)	Steel Bottle (Cuprium Solution)
+catalog17-steel-bottle-hetonite-solution	material	강철 병 (혁동 용액)	鋼製ボトル (緋銅溶液)	钢质瓶 (赫铜溶液)	Steel Bottle (Hetonite Solution)
+catalog17-steel-bottle-inert-xircon-effluent	material	강철 병 (불활성 양정 폐액)	鋼製ボトル (不活性壌晶廃液)	钢质瓶 (惰性壤晶废液)	Steel Bottle (Inert Xircon Effluent)
+catalog17-steel-bottle-jincao-solution	material	강철 병 (금초 용액)	鋼製ボトル (錦草エキス)	钢质瓶 (锦草溶液)	Steel Bottle (Jincao Solution)
+catalog17-steel-bottle-liquid-heavy-xiranite	material	강철 병 (액체 중식양)	鋼製ボトル (液化重息壌)	钢质瓶 (液化重息壤)	Steel Bottle (Liquid Heavy Xiranite)
+catalog17-steel-bottle-liquid-xiranite	material	강철 병 (액체 식양)	鋼製ボトル (液化息壌)	钢质瓶 (液化息壤)	Steel Bottle (Liquid Xiranite)
+catalog17-steel-bottle-precipitation-acid	material	강철 병 (산성 침적물)	鋼製ボトル (沈殿酸)	钢质瓶 (沉积酸)	Steel Bottle (Precipitation Acid)
+catalog17-steel-bottle-sewage	material	강철 병 (오염수)	鋼製ボトル (汚水)	钢质瓶 (污水)	Steel Bottle (Sewage)
+catalog17-steel-bottle-xircon-effluent	material	강철 병 (양정 폐액)	鋼製ボトル (壌晶廃液)	钢质瓶 (壤晶废液)	Steel Bottle (Xircon Effluent)
+catalog17-steel-bottle-yazhen-solution	material	강철 병 (야침 용액)	鋼製ボトル (芽針エキス)	钢质瓶 (芽针溶液)	Steel Bottle (Yazhen Solution)
