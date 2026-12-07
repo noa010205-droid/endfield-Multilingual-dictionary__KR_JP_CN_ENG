@@ -71,3 +71,21 @@ Talos Wiki Item 안내 페이지는 Under Construction 상태이며 항목별 �
 - 원본은 2026-06-22 추출본이며 최신 1.7 데이터와 동일하다고 검증되지 않았음. 테스트·내부용 이름도 포함. 원본에 없는 기존 데이터는 그대로 유지하며, 기존 항목 중 일부 언어는 여전히 비어 있음.
 - `npm run build:data` 또는 GitHub Pages 워크플로에서 자동 재병합되며 PWA 캐시 버전을 갱신.
 - `scripts/client-items.json`에 재빌드에 필요한 명칭 및 ID만 포함. 기계 번역 없음.
+
+## Thumbnail references
+- https://endfieldtools.dev/characters/ — operator portrait links; 8 additional operator URLs individually opened and verified.
+- https://endfieldtools.dev/assets/images/endfield/charremoteicon/icon_chr_0004_pelica.png — confirmed operator icon pattern.
+- https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_pulse_cryst01_body_01.png — confirmed item icon pattern.
+- https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_corp_potato_1.png — confirmed large item icon pattern.
+- User-provided ItemTable.json, 2026-06-22: item ID → iconId. All other URL candidates are derived from this mapping, not individually verified. Images © GRYPHLINE; remote references, not redistributed assets.
+
+## 2026-12-07 도감 명칭 보완 (build 14)
+- 기존 1,794개 ID 및 이미지 후보 1,618개 유지. 1,895개 항목, 1,878개 4언어 완료.
+- Endfield Archive v1.7 설비 색인의 131행(동일 영어명 중복 제거 125개) 대조: 신규 6개, 기존 40개 명칭 보완. 무기 15개, 재료 9개 보완. 위협 95개 신규.
+- 설비, 무기, 적, 장비 세트의 대조 자료는 scripts/locale-*.tsv. 2026-06-22 게임 클라이언트의 이름 및 ID는 보존. 표기가 다른 경우 검색 별칭으로 추가.
+- SKPORT 직접 목록은 동적 로딩으로 추출 불가. 요청된 subTypeId 2/16의 실제 분류명 및 전체 수록 여부도 확인하지 못했음. 이 버전은 SKPORT 전체 수록 완료를 의미하지 않음.
+- 남은 17개(설비 1, 재료 16)는 scripts/unresolved-locales.tsv. 임의 번역 없음. 위협 신규 이미지 후보는 확인되지 않아 기존 썸네일 기능만 유지.
+- 카테고리 선택 및 4언어 완성 항목 필터, 미확인 명칭 표시, 빈칸 복사 버튼 비활성화, 서비스 워커 캐시 갱신 및 온라인 최신 파일 우선 로딩.
+- npm run build:data 및 npm run check 통과. 실제 브라우저 로컬 접속은 실행 환경 관리자 제한으로 실패; 브라우저 UI와 외부 이미지 응답 전체는 미검증.
+- 요청 원본 URL: https://wiki.skport.com/endfield/catalog?mainTypeId=1&subTypeId=5&filterIds=&header=0 / https://wiki.skport.com/endfield/catalog?mainTypeId=1&subTypeId=3&filterIds=&header=0 / https://wiki.skport.com/endfield/catalog?mainTypeId=1&subTypeId=2&filterIds=&header=0 / https://wiki.skport.com/endfield/catalog?mainTypeId=1&subTypeId=16&filterIds=&header=0
+- 실제 보완 출처: https://wiki.nuts.fan/endfield/languages/ (ko/ja/zh) 및 https://endfield.wiki.gg/wiki/Category:AIC_Products 의 개별 문서.

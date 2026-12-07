@@ -354,10 +354,10 @@ const categories={
   "Weapons"
  ],
  "enemy": [
-  "적",
-  "敵",
-  "敌人",
-  "Enemies"
+  "위협 (적)",
+  "脅威 (敵)",
+  "威胁 (敌人)",
+  "Threats (Enemies)"
  ],
  "boss": [
   "보스",

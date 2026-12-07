@@ -37,6 +37,7 @@ for (const [i, row] of rows.entries()) {
   }
   if (!Array.isArray(row.sources)) errors.push(`${at}: sources must be an array`);
   else for (const source of row.sources) if (!sources[source]) errors.push(`${at}: unknown source ${source}`);
+  if(row.thumbnail && (!Array.isArray(row.thumbnail.urls)||!row.thumbnail.urls.length||row.thumbnail.urls.some(url=>!/^https:\/\/(endfieldtools\.dev|lulush\.microgg\.cn)\//.test(url)))) errors.push(`${at}: invalid thumbnail URLs`);
   if ('image' in row || 'imageSource' in row) errors.push(`${at}: obsolete catalog image metadata remains`);
 }
 
@@ -69,7 +70,7 @@ const bytes = dir => fs.readdirSync(dir, { withFileTypes: true }).reduce((sum, e
 const dirSize = dir => bytes(dir);
 console.log(JSON.stringify({
   status: errors.length ? 'FAIL' : 'PASS', entries: rows.length, categories: categoryCounts,
-  missingLocalizedNames: missingNames, missingByLanguage, catalogImages: 0,
+  missingLocalizedNames: missingNames, missingByLanguage, catalogImages: rows.filter(r=>r.thumbnail?.urls?.length).length,
   webBytes: dirSize(web), errors, warnings
 }, null, 2));
 if (errors.length) process.exitCode = 1;

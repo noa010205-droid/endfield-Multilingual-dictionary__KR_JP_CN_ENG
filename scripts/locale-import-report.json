@@ -1,0 +1,95 @@
+{
+  "before": 1794,
+  "missingBefore": 81,
+  "groups": {
+    "facility": {
+      "sourceRows": 125,
+      "added": 6,
+      "filledRows": 40,
+      "filledCells": 119,
+      "matched": 119,
+      "conflicts": [
+        {
+          "id": "wiki-facility-cabbage-plot-a",
+          "language": "en",
+          "existing": "Cabbage Plot (A)",
+          "reference": "Cabbage Plot [A]"
+        },
+        {
+          "id": "legacy-industry-conduit-inlet-062",
+          "language": "ko",
+          "existing": "암관 입구",
+          "reference": "매립형 파이프 입구"
+        },
+        {
+          "id": "wiki-facility-conduit-inlet-manifold",
+          "language": "ko",
+          "existing": "다중 암관 입구",
+          "reference": "다중 매립형 파이프 입구"
+        },
+        {
+          "id": "legacy-industry-conduit-outlet-063",
+          "language": "ko",
+          "existing": "암관 출구",
+          "reference": "매립형 파이프 출구"
+        },
+        {
+          "id": "wiki-facility-conduit-outlet-manifold",
+          "language": "ko",
+          "existing": "다중 암관 출구",
+          "reference": "다중 매립형 파이프 출구"
+        },
+        {
+          "id": "wiki-facility-relishroom-plot-a",
+          "language": "en",
+          "existing": "Relishroom Plot (A)",
+          "reference": "Relishroom Plot [A]"
+        },
+        {
+          "id": "wiki-facility-sourberry-plot-a",
+          "language": "en",
+          "existing": "Sourberry Plot (A)",
+          "reference": "Sourberry Plot [A]"
+        }
+      ]
+    },
+    "weapon": {
+      "sourceRows": 86,
+      "added": 0,
+      "filledRows": 15,
+      "filledCells": 45,
+      "matched": 86,
+      "conflicts": []
+    },
+    "set": {
+      "sourceRows": 24,
+      "added": 0,
+      "filledRows": 0,
+      "filledCells": 0,
+      "matched": 24,
+      "conflicts": []
+    },
+    "enemy": {
+      "sourceRows": 95,
+      "added": 95,
+      "filledRows": 0,
+      "filledCells": 0,
+      "matched": 0,
+      "conflicts": []
+    },
+    "material": {
+      "sourceRows": 9,
+      "added": 0,
+      "filledRows": 9,
+      "filledCells": 27,
+      "matched": 9,
+      "conflicts": []
+    }
+  },
+  "after": 1895,
+  "missingAfter": 17,
+  "missingByCategory": {
+    "facility": 1,
+    "material": 16
+  }
+}

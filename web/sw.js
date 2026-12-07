@@ -1,4 +1,4 @@
-const VERSION = 'endfield-dictionary-2026.12.07.12';
+const VERSION = 'endfield-dictionary-2026.12.07.14';
 const CORE = [
   './', './index.html', './manifest.webmanifest', './css/style.css', './css/overrides.css',
   './js/app.js', './js/i18n.js', './js/settings.js',
@@ -19,6 +19,9 @@ self.addEventListener('fetch', event => {
   event.respondWith((async () => {
     const cache = await caches.open(VERSION);
     const cached = await cache.match(request);
+    if (request.destination === 'document' || /\/(data|js|css)\//.test(new URL(request.url).pathname)) {
+      try { const fresh = await fetch(request, {cache: 'no-cache'}); if (fresh.ok) { await cache.put(request, fresh.clone()); return fresh; } } catch {}
+    }
     if (cached) {
       if (request.destination === 'document' || request.url.includes('/data/')) {
         fetch(request).then(response => { if (response.ok) cache.put(request, response.clone()); }).catch(() => {});

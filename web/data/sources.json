@@ -88,5 +88,20 @@
     "name": "Endfield Talos Wiki — individual item pages",
     "url": "https://endfield.wiki.gg/wiki/Item",
     "license": "Community-maintained wiki. Localized strings are transcribed from each page’s In Other Languages section."
+  },
+  "endfieldtools-thumbnails": {
+    "name": "EndfieldTools.DEV — game images © GRYPHLINE",
+    "url": "https://endfieldtools.dev/",
+    "license": "External references only. Individual client-ID image URLs are not exhaustively checked. Game assets remain the property of their rights holders."
+  },
+  "archive-locales-1.7": {
+    "name": "Endfield Archive — v1.7 다국어 명칭 색인 (팬 위키)",
+    "url": "https://wiki.nuts.fan/endfield/languages/",
+    "license": "Cross-language reference. Facilities: 131 listed rows, 125 unique English names. Threats: 95 names from previously collected directory; 59 empty directory rows not imported. Not a direct SKPORT API export."
+  },
+  "talos-locales": {
+    "name": "Endfield Talos Wiki — In Other Languages",
+    "url": "https://endfield.wiki.gg/wiki/Category:AIC_Products",
+    "license": "Community reference; localized names only."
   }
 }

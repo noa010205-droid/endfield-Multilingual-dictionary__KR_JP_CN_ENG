@@ -11,6 +11,10 @@ const el={
  footer:$('#footer'),toast:$('#toast'),dialog:$('#entry-detail'),detail:$('#detail-content')
 };
 const labels=['ko','ja','zh','en'];
+const elCategory=$('#category-filter'),elComplete=$('#complete-filter');
+elComplete.checked=storage.get('completeOnly',false);
+elCategory.addEventListener('change',()=>{storage.set('catalogCategory',elCategory.value);state.page=1;renderResults();});
+elComplete.addEventListener('change',()=>{storage.set('completeOnly',elComplete.checked);state.page=1;renderResults();});
 const state={rows:[],version:null,page:1,tab:storage.get('tab','dictionary')==='settings'?'settings':'dictionary',refreshSettings:null,toastTimer:0};
 const clean=v=>String(v??'').normalize('NFKC').toLocaleLowerCase().trim();
 const safe=fn=>{try{return fn()}catch{return undefined}};
@@ -30,7 +34,7 @@ async function copy(value){
 function byId(id){return state.rows.find(x=>x.id===id);}
 function nameText(row,lang){
  const v=row.names?.[lang];if(v)return v;
- const status=row.verified?.[lang];return status==='unverified'?'—':'—';
+ return ({ko:'미확인',ja:'未確認',zh:'未确认',en:'Unverified'})[ui()];
 }
 function saveQuery(){storage.set('query',el.query.value);state.page=1;renderResults();}
 function searchScore(row,q){
@@ -48,7 +52,7 @@ function searchScore(row,q){
 function matching(){
  const q=clean(el.query.value);
  return state.rows.map((row,index)=>({row,index,score:q?searchScore(row,q):1}))
-  .filter(x=>x.score)
+  .filter(x=>x.score && (elCategory.value==='all'||x.row.category===elCategory.value) && (!elComplete.checked||labels.every(l=>x.row.names?.[l]?.trim())))
   .sort((a,b)=>b.score-a.score||a.index-b.index).map(x=>x.row);
 }
 function makeCopyCell(row,lang,primary){
@@ -60,7 +64,7 @@ function makeCopyCell(row,lang,primary){
  const meta=document.createElement('div');meta.className='entry-meta';
  if(row.verified?.[lang]==='unverified')meta.textContent=t(ui(),'unchecked');
  const button=document.createElement('button');button.type='button';button.className='icon-btn copy-btn';button.setAttribute('aria-label',t(ui(),'copy')+' '+native[lang]);button.title=t(ui(),'copy');button.append(icon('copy'));
- button.onclick=()=>copy(row.names?.[lang]||'');
+ button.disabled=!row.names?.[lang];button.onclick=()=>{if(row.names?.[lang])copy(row.names[lang]);};
  cell.append(block,meta,button);word.onclick=()=>showDetails(row);word.tabIndex=0;word.setAttribute('role','button');word.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();showDetails(row);}};
  return cell;
 }
@@ -75,14 +79,36 @@ function actionCell(row,isPinned=false){
  }
  return actions;
 }
+// External game icons are loaded on demand. Missing assets never block search or copying.
+const failedThumbnailUrls=new Set();
+function thumbnail(row,large=false){
+ const box=document.createElement(large?'div':'button');
+ box.className=large?'detail-thumbnail':'entry-thumbnail';
+ if(!large){box.type='button';box.title=t(ui(),'details');box.setAttribute('aria-label',nameText(row,ui())+' · '+t(ui(),'details'));box.onclick=()=>showDetails(row);}
+ const urls=(row.thumbnail?.urls||[]).filter(url=>typeof url==='string'&&url.startsWith('https://'));
+ const fallback=document.createElement('span');fallback.className='thumbnail-fallback';fallback.textContent='—';fallback.setAttribute('aria-hidden','true');box.append(fallback);
+ if(!urls.length){box.classList.add('no-thumbnail');return box;}
+ const img=document.createElement('img');img.alt='';img.loading=large?'eager':'lazy';img.decoding='async';img.referrerPolicy='no-referrer';
+ let index=0;
+ const next=()=>{
+  while(index<urls.length&&failedThumbnailUrls.has(urls[index]))index++;
+  if(index>=urls.length){img.remove();box.classList.remove('has-image');box.classList.add('no-thumbnail');return;}
+  img.src=urls[index++];
+ };
+ img.addEventListener('load',()=>{box.classList.add('has-image');});
+ img.addEventListener('error',()=>{failedThumbnailUrls.add(img.src);next();});
+ box.append(img);next();return box;
+}
 function renderRow(row,{pinned=false}={}){
  const article=document.createElement('article');article.className='entry entry-grid';article.dataset.id=row.id;
  const order=[ui(),...languages.filter(x=>x!==ui())];
+ article.append(thumbnail(row));
  for(const lang of order)article.append(makeCopyCell(row,lang,lang===ui()));
  article.append(actionCell(row,pinned));return article;
 }
 function renderColumns(){
  el.columns.replaceChildren();
+ const preview=document.createElement('span');preview.textContent=({ko:'이미지',ja:'画像',zh:'图像',en:'Image'})[ui()];el.columns.append(preview);
  for(const lang of [ui(),...languages.filter(x=>x!==ui())]){const h=document.createElement('span');h.textContent=native[lang];if(lang===ui())h.style.fontWeight='800';el.columns.append(h);}
  el.columns.append(document.createElement('span'));
 }
@@ -129,7 +155,7 @@ function movePin(id,delta){
 function showDetails(row){
  el.detail.replaceChildren();
  const head=document.createElement('div');head.className='detail-name';
- const title=document.createElement('h2');title.textContent=nameText(row,ui());head.append(title);el.detail.append(head);
+ const title=document.createElement('h2');title.textContent=nameText(row,ui());head.append(thumbnail(row,true),title);el.detail.append(head);
  const list=document.createElement('dl');list.className='detail-dl';
  const add=(label,value)=>{const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=label;dd.textContent=value||'—';list.append(dt,dd);};
  for(const lang of languages){add(native[lang],row.names?.[lang]||'');const als=row.aliases?.[lang]||[];if(als.length)add(t(ui(),'aliases'),native[lang]+': '+als.join(', '));}
@@ -139,6 +165,7 @@ function showDetails(row){
  el.detail.append(list);
  const sources=document.createElement('div');sources.className='detail-sources';
  for(const id of row.sources||[]){const ref=window.endfieldSources?.[id];if(!ref)continue;const a=document.createElement('a');a.href=ref.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=ref.name;sources.append(a,document.createTextNode(' '));}
+ if(row.thumbnail){const a=document.createElement('a');a.href='https://endfieldtools.dev/';a.target='_blank';a.rel='noopener noreferrer';a.textContent='Images: EndfieldTools.DEV / © GRYPHLINE';sources.append(a);}
  if(sources.childElementCount)el.detail.append(sources);
  el.dialog.showModal();
 }
@@ -156,6 +183,10 @@ function apply(){
   const b=document.createElement('button');b.type='button';b.textContent=t(lang,key);b.setAttribute('aria-current',state.tab===id?'page':'false');b.onclick=()=>switchTab(id);el.tabs.append(b);
  }
  el.dictionary.hidden=state.tab!=='dictionary';el.settings.hidden=state.tab!=='settings';
+ const categories=[...new Set(state.rows.map(r=>r.category))].sort((a,b)=>categoryName(lang,a).localeCompare(categoryName(lang,b),lang));
+ elCategory.replaceChildren();for(const id of ['all',...categories]){const option=document.createElement('option');option.value=id;option.textContent=id==='all'?t(lang,'all'):categoryName(lang,id);elCategory.append(option);}
+ elCategory.value=storage.get('catalogCategory','all');if(!elCategory.value)elCategory.value='all';
+ $('#complete-label').textContent=({ko:'4개 언어 확인 항목만',ja:'4言語の名称が揃った項目のみ',zh:'仅显示四种语言齐全的条目',en:'Only entries with all four languages'})[lang];
  renderColumns();renderResults();renderHistory();
  renderFooter(el.footer,lang);
  if(state.version){const status=document.createElement('p');status.className='database-meta';status.textContent=String(state.version.updated||'')+' · '+String(state.version.gameVersion||'')+' · '+String(state.version.count||state.rows.length);el.footer.append(status);}
@@ -172,7 +203,7 @@ function addSource(name,url,license='Reference'){
 }
 async function load(){
  try{
-  const response=await fetch(new URL('../data/dictionary.json',import.meta.url),{cache:'default'});if(!response.ok)throw new Error('HTTP '+response.status);
+  const response=await fetch(new URL('../data/dictionary.json',import.meta.url),{cache:'no-cache'});if(!response.ok)throw new Error('HTTP '+response.status);
   const rows=await response.json();if(!Array.isArray(rows))throw new Error('Invalid dictionary');
   state.rows=rows;state.version=await fetch(new URL('../data/version.json',import.meta.url)).then(r=>r.ok?r.json():null).catch(()=>null);
   window.endfieldSources=await fetch(new URL('../data/sources.json',import.meta.url)).then(r=>r.ok?r.json():{}).catch(()=>({}));

@@ -12,12 +12,16 @@
     "count": 23
   },
   {
+    "id": "enemy",
+    "count": 95
+  },
+  {
     "id": "equipment",
     "count": 235
   },
   {
     "id": "facility",
-    "count": 211
+    "count": 217
   },
   {
     "id": "industry",
