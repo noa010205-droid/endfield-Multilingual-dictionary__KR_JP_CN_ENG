@@ -9468,5 +9468,1183 @@
     "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Buckpill_%28L%29",
     "gameVersion": "1.7",
     "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-flour",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Flour"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-xiranite",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Xiranite"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-cryston-fiber",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Cryston Fiber"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-steel",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Steel"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-xircon",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Xircon"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-heavy-xiranite",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Heavy Xiranite"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-luminarite",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Luminarite"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-turbidarite",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Turbidarite"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-equprium",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Equprium"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-equiranite",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Equiranite"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-cupkg-luminarite-component",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "CuPKG Luminarite Component"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-cupkg-heavy-ic",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "CuPKG Heavy IC"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-ground-pepper",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Ground Pepper"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-starch",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Starch"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-sugar",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Sugar"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-seed-oil",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Seed Oil"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-spice-mix-130",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Spice Mix 130"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-bumper-speed",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Bumper-Speed"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-bumper-supreme",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Bumper-Supreme"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-pingtuber-leaf-powder",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Pingtuber Leaf Powder"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-ballpea-pod-powder",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Ballpea Pod Powder"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-hetonite-bottle",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Hetonite Bottle"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-cuprium-canister",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Cuprium Canister"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-hc-wuling-battery",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "HC Wuling Battery"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-amethyst-part",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Amethyst Part"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-cryston-part",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Cryston Part"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-experimental-heavy-xiranite-part",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Experimental Heavy Xiranite Part"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-experimental-xiran-hue-atomizer",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Experimental Xiran-Hue Atomizer"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-xiranite-gourd",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Xiranite Gourd"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-xiranite-jade-gourd",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Xiranite Jade Gourd"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-experimental-heavy-xiranite-bottle",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Experimental Heavy Xiranite Bottle"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-experimental-heavy-xiranite-bottle-yazhen-solution",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Experimental Heavy Xiranite Bottle (Yazhen Solution)"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-proto-cuprium-frame",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Proto Cuprium Frame"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-proto-xiran-cuprium-frame",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Proto Xiran-Cuprium Frame"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-xiranite-chubby-lung",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Xiranite Chubby Lung"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-heavy-xiranite-chubby-lung",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Heavy Xiranite Chubby Lung"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-proto-xiranite",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Proto Xiranite"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-aic-proto-heavy-xiranite",
+    "category": "material",
+    "subcategory": "AIC Products",
+    "names": {
+      "ko": "",
+      "ja": "",
+      "zh": "",
+      "en": "Proto Heavy Xiranite"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-items"
+    ],
+    "official": false,
+    "verified": {
+      "ko": false,
+      "ja": false,
+      "zh": false,
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
   }
 ]

@@ -13,6 +13,6 @@ try {
   $reader = [IO.StreamReader]::new($entry.Open())
   try { $data = ConvertFrom-Json -InputObject $reader.ReadToEnd() } finally { $reader.Dispose() }
   $count = @($data).Count
-  if ($count -ne 303) { throw "Expected 303 entries inside release ZIP; found $count." }
+  if ($count -ne 341) { throw "Expected 341 entries inside release ZIP; found $count." }
   Write-Output "PASS: ZIP contains $($zip.Entries.Count) files; dictionary has $count entries; size $((Get-Item -LiteralPath $path).Length) bytes."
 } finally { $zip.Dispose() }

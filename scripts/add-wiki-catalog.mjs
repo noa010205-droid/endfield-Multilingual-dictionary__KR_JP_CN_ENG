@@ -123,6 +123,14 @@ if (talosite) {
   talosite.notes = 'Talos Wiki Talosite 문서의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Talosite';
 }
 
+// English names visible in the wiki's AIC Products module, with unknown translations left blank.
+const aicNames = JSON.parse(fs.readFileSync(path.join(root, 'scripts', 'wiki-aic-names.json'), 'utf8'));
+for (const en of aicNames) {
+  if (rows.some(row => row.names?.en?.toLowerCase() === en.toLowerCase())) continue;
+  const id = 'wiki-item-aic-' + en.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  if (rows.some(row => row.id === id)) throw new Error(`Duplicate generated ID: ${id}`);
+  rows.push({ id, category: 'material', subcategory: 'AIC Products', names: { ko: '', ja: '', zh: '', en }, aliases: { ko: [], ja: [], zh: [], en: [] }, sources: ['talos-wiki-items'], official: false, verified: { ko: false, ja: false, zh: false, en: 'wiki' }, glossary: true, notes: 'Talos Wiki Module:Item/AIC Products: https://endfield.wiki.gg/wiki/Module:Item/AIC_Products', gameVersion: '1.7', updated: '2026-12-07' });
+}
 // Dictionary catalog art was intentionally removed; retain only the app icon.
 for (const row of rows) { delete row.image; delete row.imageSource; }
 fs.writeFileSync(file, JSON.stringify(rows, null, 2) + '\n', 'utf8');
@@ -130,6 +138,6 @@ const categories = [...new Set(rows.map(row => row.category))].sort().map(id => 
 fs.writeFileSync(path.join(root, 'web', 'data', 'categories.json'), JSON.stringify(categories, null, 2) + '\n', 'utf8');
 const versionFile = path.join(root, 'web', 'data', 'version.json');
 const version = JSON.parse(fs.readFileSync(versionFile, 'utf8'));
-version.version = '2026.12.07.8'; version.updated = '2026-12-07'; version.count = rows.length;
+version.version = '2026.12.07.9'; version.updated = '2026-12-07'; version.count = rows.length;
 fs.writeFileSync(versionFile, JSON.stringify(version, null, 2) + '\n', 'utf8');
 console.log(`Wiki facility entries applied: ${facilities.length}; verified item pages applied: ${itemPages.length + 1}; total dictionary entries: ${rows.length}`);
