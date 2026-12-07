@@ -21,6 +21,14 @@ elCategory.addEventListener('change',()=>{storage.set('catalogCategory',elCatego
 elComplete.addEventListener('change',()=>{storage.set('completeOnly',elComplete.checked);state.page=1;renderResults();});
 const state={rows:[],version:null,page:1,tab:storage.get('tab','dictionary')==='settings'?'settings':'dictionary',refreshSettings:null,toastTimer:0};
 const clean=v=>String(v??'').normalize('NFKC').toLocaleLowerCase().trim();
+const romanKey=v=>clean(v).normalize('NFD').replace(/\p{M}/gu,'').replace(/[\s'’·・-]+/g,'');
+const pronunciationVisible=()=>storage.get('showPronunciation',true);
+function pronunciationNode(row,lang){
+ const value=row.pronunciations?.[lang];if(lang==='en'||!value||!pronunciationVisible())return null;
+ const node=document.createElement('span');node.className='pronunciation';node.textContent=value;node.lang=({ko:'ko-Latn',ja:'ja-Latn',zh:'zh-Latn'})[lang];
+ node.title=({ko:'자동 생성 발음 표기 (참고용)',ja:'自動生成の読み方（参考）',zh:'自动生成的读音（仅供参考）',en:'Automatically generated reading (reference only)'})[ui()];
+ return node;
+}
 const safe=fn=>{try{return fn()}catch{return undefined}};
 
 function icon(name){
@@ -44,6 +52,8 @@ function saveQuery(){storage.set('query',el.query.value);state.page=1;renderResu
 function searchScore(row,q){
  let best=0;
  for(const lang of languages){
+  const roman=romanKey(row.pronunciations?.[lang]),rq=romanKey(q);
+  if(roman&&rq&&/^[a-z0-9]+$/i.test(rq)){if(roman===rq)best=Math.max(best,4);else if(roman.startsWith(rq))best=Math.max(best,3);else if(roman.includes(rq))best=Math.max(best,2);}
   const terms=[row.names?.[lang],...(row.aliases?.[lang]||[])].filter(Boolean).map(clean);
   for(const value of terms){
    if(value===q)best=Math.max(best,4);
@@ -65,6 +75,7 @@ function makeCopyCell(row,lang,primary){
  const mini=document.createElement('span');mini.className='mini-label';mini.textContent=native[lang];
  const word=document.createElement('span');word.className='word';word.textContent=nameText(row,lang);
  block.append(mini,word);
+ const reading=pronunciationNode(row,lang);if(reading)block.append(reading);
  const meta=document.createElement('div');meta.className='entry-meta';
  if(row.verified?.[lang]==='unverified')meta.textContent=t(ui(),'unchecked');
  const button=document.createElement('button');button.type='button';button.className='icon-btn copy-btn';button.setAttribute('aria-label',t(ui(),'copy')+' '+native[lang]);button.title=t(ui(),'copy');button.append(icon('copy'));
@@ -162,14 +173,14 @@ function showDetails(row){
  const title=document.createElement('h2');title.textContent=nameText(row,ui());head.append(thumbnail(row,true),title);el.detail.append(head);
  const list=document.createElement('dl');list.className='detail-dl';
  const add=(label,value)=>{const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=label;dd.textContent=value||'—';list.append(dt,dd);};
- for(const lang of languages){add(native[lang],row.names?.[lang]||'');const als=row.aliases?.[lang]||[];if(als.length)add(t(ui(),'aliases'),native[lang]+': '+als.join(', '));}
+ for(const lang of languages){add(native[lang],row.names?.[lang]||'');const reading=pronunciationNode(row,lang);if(reading)list.lastElementChild.append(reading);const als=row.aliases?.[lang]||[];if(als.length)add(t(ui(),'aliases'),native[lang]+': '+als.join(', '));}
  add(t(ui(),'categories'),categoryName(ui(),row.category));
  add(t(ui(),'status'),row.official?t(ui(),'official'):row.glossary===false?t(ui(),'unchecked'):t(ui(),'community'));
  add(t(ui(),'game'),row.gameVersion||'—');add(t(ui(),'updated'),row.updated||'—');if(row.notes)add(t(ui(),'details'),row.notes);
  el.detail.append(list);
  const sources=document.createElement('div');sources.className='detail-sources';
  for(const id of row.sources||[]){const ref=window.endfieldSources?.[id];if(!ref)continue;const a=document.createElement('a');a.href=ref.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=ref.name;sources.append(a,document.createTextNode(' '));}
- if(row.thumbnail){const a=document.createElement('a');const war=row.thumbnail.source?.startsWith('warfarin-');a.href=war?(row.category==='equipment'?'https://warfarin.wiki/kr/gear':row.category==='facility'?'https://warfarin.wiki/kr/facilities':'https://warfarin.wiki/kr/items'):'https://endfieldtools.dev/';a.target='_blank';a.rel='noopener noreferrer';a.textContent=(war?'Images: Warfarin Wiki':'Images: EndfieldTools.DEV')+' / © GRYPHLINE';sources.append(a);if(row.thumbnail.representative)add(({ko:'이미지',ja:'画像',zh:'图片',en:'Image'})[ui()],({ko:'세트 대표 장비',ja:'セットの代表装備',zh:'套装代表装备',en:'Representative set piece'})[ui()]);}
+ if(row.thumbnail){const a=document.createElement('a');const war=row.thumbnail.source==='warfarin-facilities';a.href=war?'https://warfarin.wiki/kr/facilities':'https://endfieldtools.dev/';a.target='_blank';a.rel='noopener noreferrer';a.textContent=(war?'Images: Warfarin Wiki':'Images: EndfieldTools.DEV')+' / © GRYPHLINE';sources.append(a);if(row.thumbnail.representative)add(({ko:'이미지',ja:'画像',zh:'图片',en:'Image'})[ui()],({ko:'세트 대표 장비',ja:'セットの代表装備',zh:'套装代表装备',en:'Representative set piece'})[ui()]);}
  if(sources.childElementCount)el.detail.append(sources);
  el.dialog.showModal();
 }

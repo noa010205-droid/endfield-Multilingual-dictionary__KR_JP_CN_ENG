@@ -17,7 +17,7 @@
   },
   {
     "id": "equipment",
-    "count": 291
+    "count": 235
   },
   {
     "id": "facility",
@@ -37,7 +37,7 @@
   },
   {
     "id": "material",
-    "count": 471
+    "count": 362
   },
   {
     "id": "medal",
@@ -57,7 +57,7 @@
   },
   {
     "id": "resource",
-    "count": 37
+    "count": 35
   },
   {
     "id": "set",

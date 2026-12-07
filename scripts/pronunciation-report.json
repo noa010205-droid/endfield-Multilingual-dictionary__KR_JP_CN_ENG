@@ -1,0 +1,16 @@
+{
+  "mode": "preview",
+  "entries": 1895,
+  "eligible": {
+    "ko": 1876,
+    "ja": 1873,
+    "zh": 1875
+  },
+  "coverage": {
+    "ko": 1875,
+    "ja": 1031,
+    "zh": 1875
+  },
+  "missing": 843,
+  "notes": "Generated readings are approximations; game-specific readings are not official. English deliberately omitted."
+}

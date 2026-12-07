@@ -100,6 +100,11 @@ node scripts/smoke-http.mjs
 전체/오퍼레이터/무기/위협/기타 탭을 사용하고, 기타에서는 상세 분류를 선택할 수 있습니다. 기존 개별 장비 235개 및 세트 24개에 이미지 후보를 연결했습니다. 세트 이미지는 대표 장비이며 외부 서버의 가용성에 의존합니다. 매립형 파이프 4종의 현행 한국어 표기와 이전 명칭 검색 별칭을 반영했습니다. 재빌드 시 review-catalog.mjs가 자동 적용됩니다. 확인 범위와 잔여 문제는 CATALOG_REVIEW.md 및 scripts/catalog-review-report.json 참고.
 
 
-## 1.7 카탈로그 갱신 (빌드 16)
+## Build 16 — 로마자 발음 표기
 
-최신 작업 결과는 [CATALOG_UPDATE_1.7.md](CATALOG_UPDATE_1.7.md)를 참고하세요. 이전 기록의 개수는 과거 버전 기준입니다.
+- 한국어, 일본어, 중국어 명칭 아래에 자동 생성 발음 표시. 영어는 제외. 원본 명칭과 복사 결과는 그대로 유지.
+- 발음으로 검색할 때 성조 기호, 공백, 하이픈을 생략할 수 있음. 설정에서 숨기기 가능.
+- 배포 전 `python -m pip install -r scripts/requirements-pronunciation.txt` 실행. GitHub Actions는 자동 설치 후 전체 발음 생성.
+- 현재 ZIP은 인터넷 제한 때문에 ICU 및 수동 일본어 용어표를 활용한 오프라인 미리보기 데이터 포함. 일본어 미변환 항목은 배포 때 PyKakasi를 사용해 생성.
+- 모든 발음은 자동 생성 참고값이며 공식 보이스/후리가나로 검증되지 않음. 게임 고유명사 및 다독음 한자는 틀릴 수 있음.
+- `scripts/pronunciation-report.json`, `scripts/unresolved-pronunciation.tsv`에 실제 생성 결과 기록.

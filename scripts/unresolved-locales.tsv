@@ -1,4 +1,18 @@
-id	category	ko	ja	zh	en
+﻿id	category	ko	ja	zh	en
 water-treatment-node	facility	정수 노드			
-catalog17-bumper-double	material				Bumper-Double
-catalog17-bumper-excel	material				Bumper-Excel
+wiki-item-aic-luminarite	material				Luminarite
+wiki-item-aic-turbidarite	material				Turbidarite
+wiki-item-aic-equiranite	material				Equiranite
+wiki-item-aic-cupkg-luminarite-component	material				CuPKG Luminarite Component
+wiki-item-aic-cupkg-heavy-ic	material				CuPKG Heavy IC
+wiki-item-aic-seed-oil	material				Seed Oil
+wiki-item-aic-pingtuber-leaf-powder	material				Pingtuber Leaf Powder
+wiki-item-aic-ballpea-pod-powder	material				Ballpea Pod Powder
+wiki-item-aic-cuprium-canister	material				Cuprium Canister
+wiki-item-aic-hc-wuling-battery	material				HC Wuling Battery
+wiki-item-aic-proto-cuprium-frame	material				Proto Cuprium Frame
+wiki-item-aic-proto-xiran-cuprium-frame	material				Proto Xiran-Cuprium Frame
+wiki-item-aic-xiranite-chubby-lung	material				Xiranite Chubby Lung
+wiki-item-aic-heavy-xiranite-chubby-lung	material				Heavy Xiranite Chubby Lung
+wiki-item-aic-proto-xiranite	material				Proto Xiranite
+wiki-item-aic-proto-heavy-xiranite	material				Proto Heavy Xiranite
