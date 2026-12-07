@@ -168,3 +168,12 @@ Added romanization display, settings switch, accent-insensitive search and detai
 
 ### Build 19
 - Move each language copy button to the left of its name in search results and pinned entries. Preserve original copy behavior, pronunciation, data and category filters. Update the cache version.
+
+## Build 20
+- 232 category changes; 1910 stable entries.
+- 56 direct v1.7 catalog name checks; legacy review statuses: {'current-1.7-catalog': 56, 'latest-unverified': 12, 'client-2026-06-22': 51, 'prior-1.7-source': 29}.
+- 27 direct image links added; 172 entries have no image URL.
+- Full data regeneration, offline pronunciation preview, schema, grouped search and HTTP smoke checks passed. No live browser/deployment or all-image checks.
+
+## Build 21
+2026-12-07: Expanded equipment to 291 and covered 121 unique industrial product names; 2,028 total entries. See BUILD21_REVIEW.md. Full offline-preview regeneration and code checks pass; live browser policy prevents rendering validation.

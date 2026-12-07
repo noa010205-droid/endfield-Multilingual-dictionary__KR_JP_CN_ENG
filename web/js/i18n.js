@@ -304,6 +304,8 @@ const messages={
  ]
 };
 const categories={
+ "essence":["기질","武器基質","武器基质","Essences"],
+ "growth":["육성·강화 재료","育成・強化素材","养成与强化材料","Upgrade materials"],
  "recipe":["제작 공식·설계도","製作レシピ・設計図","配方与蓝图","Recipes & blueprints"],
  "operator": [
   "오퍼레이터",
@@ -390,7 +392,7 @@ const categories={
   "Resources"
  ],
  "material": [
-  "제작·육성 재료",
+  "공업 생산품·제작 재료",
   "素材",
   "材料",
   "Materials"

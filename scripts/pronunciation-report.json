@@ -1,16 +1,16 @@
 {
   "mode": "preview",
-  "entries": 1910,
+  "entries": 2028,
   "eligible": {
-    "ko": 1907,
-    "ja": 1905,
-    "zh": 1907
+    "ko": 2025,
+    "ja": 2023,
+    "zh": 2025
   },
   "coverage": {
-    "ko": 1906,
-    "ja": 1053,
-    "zh": 1907
+    "ko": 2024,
+    "ja": 1102,
+    "zh": 2025
   },
-  "missing": 853,
+  "missing": 922,
   "notes": "Generated readings are approximations; game-specific readings are not official. English deliberately omitted."
 }

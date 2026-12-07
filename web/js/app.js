@@ -15,10 +15,10 @@ const elCategory=$('#category-filter'),elComplete=$('#complete-filter'),elCatego
 const mainGroups=['all','operator','weapon','enemy','other'];
 // Fixed, task-oriented groups, rather than alphabetic category order.
 const otherGroups=[
- {id:'gear',labels:['장비·육성','装備・育成','装备与养成','Gear & progression'],categories:['equipment','set','class','recruitment']},
- {id:'factory',labels:['공장·제작','工場・製作','工厂与制作','Factory & crafting'],categories:['facility','material','resource','recipe','industry']},
- {id:'goods',labels:['아이템·재화','アイテム・通貨','物品与货币','Items & currencies'],categories:['item','currency']},
- {id:'world',labels:['임무·콘텐츠','任務・コンテンツ','任务与玩法','Missions & content'],categories:['story','content','medal','lore']}
+ {id:'gear',labels:['장비·육성','装備・育成','装备与养成','Gear & progression'],categories:['equipment','set','essence','growth','class','recruitment']},
+ {id:'factory',labels:['공장·제작','工場・製作','工厂与制作','Factory & crafting'],categories:['resource','material','facility','recipe','industry']},
+ {id:'goods',labels:['아이템·재화','アイテム・通貨','物品与货币','Items & currencies'],categories:['item','currency','shop']},
+ {id:'world',labels:['임무·콘텐츠','任務・コンテンツ','任务与玩法','Missions & content'],categories:['region','story','content','medal','lore']}
 ];
 const otherOrder=otherGroups.flatMap(g=>g.categories);
 const groupLabel=(g,lang)=>g.labels[languages.indexOf(lang)]||g.labels[0];
@@ -59,7 +59,8 @@ function nameText(row,lang){
  const v=row.names?.[lang];if(v)return v;
  return ({ko:'미확인',ja:'未確認',zh:'未确认',en:'Unverified'})[ui()];
 }
-function saveQuery(){storage.set('query',el.query.value);state.page=1;renderResults();}
+function resetEmptySearchScope(){if(el.query.value.trim() && !matching().length && state.rows.some(r=>searchScore(r,clean(el.query.value)))){mainCategory='all';storage.set('mainCatalogCategory','all');storage.set('catalogCategory','all');renderCatalogGroups();}}
+function saveQuery(){storage.set('query',el.query.value);state.page=1;resetEmptySearchScope();renderResults();}
 function searchScore(row,q){
  let best=0;
  for(const lang of languages){
@@ -192,7 +193,7 @@ function showDetails(row){
  el.detail.append(list);
  const sources=document.createElement('div');sources.className='detail-sources';
  for(const id of row.sources||[]){const ref=window.endfieldSources?.[id];if(!ref)continue;const a=document.createElement('a');a.href=ref.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=ref.name;sources.append(a,document.createTextNode(' '));}
- if(row.thumbnail){const a=document.createElement('a');const war=row.thumbnail.source?.startsWith('warfarin-');a.href=war?(row.thumbnail.source==='warfarin-rift-trekker'?'https://warfarin.wiki/kr/gear':'https://warfarin.wiki/kr/facilities'):'https://endfieldtools.dev/';a.target='_blank';a.rel='noopener noreferrer';a.textContent=(war?'Images: Warfarin Wiki':'Images: EndfieldTools.DEV')+' / © GRYPHLINE';sources.append(a);if(row.thumbnail.representative)add(({ko:'이미지',ja:'画像',zh:'图片',en:'Image'})[ui()],({ko:'세트 대표 장비',ja:'セットの代表装備',zh:'套装代表装备',en:'Representative set piece'})[ui()]);}
+ if(row.thumbnail){const a=document.createElement('a');const war=row.thumbnail.source?.startsWith('warfarin-');a.href=war?(row.thumbnail.source==='warfarin-rift-trekker'||row.thumbnail.source.endsWith('-gear')?'https://warfarin.wiki/kr/gear':row.thumbnail.source.endsWith('-items')?'https://warfarin.wiki/kr/items':'https://warfarin.wiki/kr/facilities'):'https://endfieldtools.dev/';a.target='_blank';a.rel='noopener noreferrer';a.textContent=(war?'Images: Warfarin Wiki':'Images: EndfieldTools.DEV')+' / © GRYPHLINE';sources.append(a);if(row.thumbnail.representative)add(({ko:'이미지',ja:'画像',zh:'图片',en:'Image'})[ui()],({ko:'세트 대표 장비',ja:'セットの代表装備',zh:'套装代表装备',en:'Representative set piece'})[ui()]);}
  if(sources.childElementCount)el.detail.append(sources);
  el.dialog.showModal();
 }
@@ -226,23 +227,23 @@ function apply(){
  $('#complete-label').textContent=({ko:'4개 언어 확인 항목만',ja:'4言語の名称が揃った項目のみ',zh:'仅显示四种语言齐全的条目',en:'Only entries with all four languages'})[lang];
  renderColumns();renderResults();renderHistory();
  renderFooter(el.footer,lang);
- if(state.version){const status=document.createElement('p');status.className='database-meta';status.textContent=String(state.version.updated||'')+' · '+String(state.version.gameVersion||'')+' · '+String(state.version.count||state.rows.length);el.footer.append(status);}
+ if(state.version){const status=document.createElement('p');status.className='database-meta';status.textContent=String(state.version.updated||'')+' · '+String(state.version.gameVersion||'')+' · '+String(state.version.count||state.rows.length)+' · Build '+String(state.version.version||'').split('.').pop();el.footer.append(status);}
  state.refreshSettings?.();
 }
 function switchTab(id){state.tab=id;storage.set('tab',id);apply();}
 function handleSearch(){
  const value=el.query.value.trim();storage.set('query',el.query.value);state.page=1;
  if(value&&storage.get('saveHistory',true)){const prior=storage.get('history',[]),history=[value,...prior.filter(x=>clean(x)!==clean(value))].slice(0,storage.get('historyLimit',30));storage.set('history',history);}
- renderResults();renderHistory();
+ resetEmptySearchScope();renderResults();renderHistory();
 }
 function addSource(name,url,license='Reference'){
  return {name,url,license};
 }
 async function load(){
  try{
-  const response=await fetch(new URL('../data/dictionary.json',import.meta.url),{cache:'no-cache'});if(!response.ok)throw new Error('HTTP '+response.status);
+  const response=await fetch(new URL('../data/dictionary.json?v=2026.12.07.21',import.meta.url),{cache:'reload'});if(!response.ok)throw new Error('HTTP '+response.status);
   const rows=await response.json();if(!Array.isArray(rows))throw new Error('Invalid dictionary');
-  state.rows=rows;state.version=await fetch(new URL('../data/version.json',import.meta.url)).then(r=>r.ok?r.json():null).catch(()=>null);
+  state.rows=rows;state.version=await fetch(new URL('../data/version.json?v=2026.12.07.21',import.meta.url),{cache:'reload'}).then(r=>r.ok?r.json():null).catch(()=>null);
   window.endfieldSources=await fetch(new URL('../data/sources.json',import.meta.url)).then(r=>r.ok?r.json():{}).catch(()=>({}));
   if(!state.rows.length)throw new Error('Empty dictionary');
   el.query.value=storage.get('query','');

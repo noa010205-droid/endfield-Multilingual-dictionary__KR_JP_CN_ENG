@@ -128,5 +128,35 @@
     "name": "Warfarin Wiki v1.7 — Rift Trekker / 심연을 건너는 자",
     "url": "https://warfarin.wiki/kr/gear",
     "license": "Fan wiki: same numbered entries in KR/JP/CN/EN gear catalog. Individual gear page IDs; game asset © GRYPHLINE. CDN paths follow item ID convention."
+  },
+  "review-exact-client-text": {
+    "name": "2026-06-22 client localization — four-language exact string match",
+    "url": "https://github.com/3aKHP/EndFieldGameData",
+    "license": "User-provided localization tables; same string ID across KR/JP/CN/EN. This is not proof of current live version."
+  },
+  "review-images-1.7": {
+    "name": "EndfieldTools.DEV EF 1.7 — directly inspected item and enemy image URLs",
+    "url": "https://endfieldtools.dev/items/",
+    "license": "Direct external game image references; asset © GRYPHLINE."
+  },
+  "review-warfarin-operators": {
+    "name": "Warfarin Wiki 1.7 — operators (2026-11-25)",
+    "url": "https://warfarin.wiki/kr/operators",
+    "license": "Four localized catalog pages compared by corresponding entry; fan wiki, not official API."
+  },
+  "review-warfarin-gear": {
+    "name": "Warfarin Wiki 1.7 — gear (2026-11-25)",
+    "url": "https://warfarin.wiki/kr/gear",
+    "license": "Four localized catalog pages compared by corresponding entry; fan wiki, not official API."
+  },
+  "warfarin-1.7-current-gear": {
+    "name": "Warfarin Wiki v1.7 — gear four localized catalogs (2026-11-25)",
+    "url": "https://warfarin.wiki/kr/gear",
+    "license": "Fan wiki; matching catalog entries and detail IDs, not SKPORT official API. Images © GRYPHLINE."
+  },
+  "warfarin-1.7-current-items": {
+    "name": "Warfarin Wiki v1.7 — items four localized catalogs (2026-11-25)",
+    "url": "https://warfarin.wiki/kr/items",
+    "license": "Fan wiki; matching catalog entries and detail IDs, not SKPORT official API. Images © GRYPHLINE."
   }
 }

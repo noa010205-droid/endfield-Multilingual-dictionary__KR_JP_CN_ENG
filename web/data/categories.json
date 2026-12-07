@@ -5,11 +5,11 @@
   },
   {
     "id": "content",
-    "count": 11
+    "count": 12
   },
   {
     "id": "currency",
-    "count": 23
+    "count": 25
   },
   {
     "id": "enemy",
@@ -17,27 +17,35 @@
   },
   {
     "id": "equipment",
-    "count": 250
+    "count": 291
+  },
+  {
+    "id": "essence",
+    "count": 20
   },
   {
     "id": "facility",
-    "count": 217
+    "count": 141
+  },
+  {
+    "id": "growth",
+    "count": 101
   },
   {
     "id": "industry",
-    "count": 16
+    "count": 3
   },
   {
     "id": "item",
-    "count": 342
+    "count": 350
   },
   {
     "id": "lore",
-    "count": 7
+    "count": 4
   },
   {
     "id": "material",
-    "count": 362
+    "count": 250
   },
   {
     "id": "medal",
@@ -49,19 +57,27 @@
   },
   {
     "id": "recipe",
-    "count": 146
+    "count": 225
   },
   {
     "id": "recruitment",
     "count": 24
   },
   {
+    "id": "region",
+    "count": 5
+  },
+  {
     "id": "resource",
-    "count": 35
+    "count": 99
   },
   {
     "id": "set",
     "count": 24
+  },
+  {
+    "id": "shop",
+    "count": 1
   },
   {
     "id": "story",

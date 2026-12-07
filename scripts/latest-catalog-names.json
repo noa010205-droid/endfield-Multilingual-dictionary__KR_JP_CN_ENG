@@ -1,0 +1,562 @@
+{
+  "legacy-operator-kay-001": {
+    "names": {
+      "ko": "케르",
+      "ja": "ケーちゃん",
+      "zh": "小刻",
+      "en": "Kay"
+    },
+    "catalog": "operators",
+    "entry": 28
+  },
+  "legacy-operator-argent-flow-007": {
+    "names": {
+      "ko": "명하",
+      "ja": "ミンホ",
+      "zh": "明河",
+      "en": "Argent Flow"
+    },
+    "catalog": "operators",
+    "entry": 29
+  },
+  "legacy-operator-si-006": {
+    "names": {
+      "ko": "사",
+      "ja": "スー",
+      "zh": "祀",
+      "en": "Si"
+    },
+    "catalog": "operators",
+    "entry": 30
+  },
+  "legacy-operator-liino-011": {
+    "names": {
+      "ko": "리노",
+      "ja": "リーノ",
+      "zh": "梨诺",
+      "en": "Liino"
+    },
+    "catalog": "operators",
+    "entry": 31
+  },
+  "legacy-operator-typhoeus-008": {
+    "names": {
+      "ko": "티프로스",
+      "ja": "ティフォロス",
+      "zh": "提弗洛斯",
+      "en": "Typhoeus"
+    },
+    "catalog": "operators",
+    "entry": 32
+  },
+  "legacy-operator-camille-013": {
+    "names": {
+      "ko": "카뮤",
+      "ja": "カミーユ",
+      "zh": "卡缪",
+      "en": "Camille"
+    },
+    "catalog": "operators",
+    "entry": 33
+  },
+  "legacy-operator-arcane-010": {
+    "names": {
+      "ko": "결",
+      "ja": "オクギ",
+      "zh": "诀",
+      "en": "Arcane"
+    },
+    "catalog": "operators",
+    "entry": 34
+  },
+  "legacy-operator-mi-fu-012": {
+    "names": {
+      "ko": "미브",
+      "ja": "ミ・フ",
+      "zh": "弭弗",
+      "en": "Mi Fu"
+    },
+    "catalog": "operators",
+    "entry": 35
+  },
+  "legacy-operator-zhuang-fangyi-014": {
+    "names": {
+      "ko": "장방이",
+      "ja": "ゾアン・ファンイ",
+      "zh": "庄方宜",
+      "en": "Zhuang Fangyi"
+    },
+    "catalog": "operators",
+    "entry": 36
+  },
+  "legacy-operator-rossi-016": {
+    "names": {
+      "ko": "로시",
+      "ja": "ロッシ",
+      "zh": "洛茜",
+      "en": "Rossi"
+    },
+    "catalog": "operators",
+    "entry": 37
+  },
+  "legacy-operator-tangtang-015": {
+    "names": {
+      "ko": "탕탕",
+      "ja": "タンタン",
+      "zh": "汤汤",
+      "en": "Tangtang"
+    },
+    "catalog": "operators",
+    "entry": 38
+  },
+  "legacy-operator-pogranichnik-024": {
+    "names": {
+      "ko": "포그라니치니크",
+      "ja": "ポグラニチニク",
+      "zh": "骏卫",
+      "en": "Pogranichnik"
+    },
+    "catalog": "operators",
+    "entry": 39
+  },
+  "legacy-operator-last-rite-022": {
+    "names": {
+      "ko": "라스트 라이트",
+      "ja": "ラストライト",
+      "zh": "别礼",
+      "en": "Last Rite"
+    },
+    "catalog": "operators",
+    "entry": 40
+  },
+  "legacy-operator-ardelia-020": {
+    "names": {
+      "ko": "아델리아",
+      "ja": "アルデリア",
+      "zh": "艾尔黛拉",
+      "en": "Ardelia"
+    },
+    "catalog": "operators",
+    "entry": 41
+  },
+  "legacy-operator-yvonne-018": {
+    "names": {
+      "ko": "이본",
+      "ja": "イヴォンヌ",
+      "zh": "伊冯",
+      "en": "Yvonne"
+    },
+    "catalog": "operators",
+    "entry": 42
+  },
+  "legacy-operator-laevatain-017": {
+    "names": {
+      "ko": "레바테인",
+      "ja": "レーヴァテイン",
+      "zh": "莱万汀",
+      "en": "Laevatain"
+    },
+    "catalog": "operators",
+    "entry": 43
+  },
+  "legacy-operator-lifeng-023": {
+    "names": {
+      "ko": "여풍",
+      "ja": "リーフォン",
+      "zh": "黎风",
+      "en": "Lifeng"
+    },
+    "catalog": "operators",
+    "entry": 44
+  },
+  "legacy-operator-gilberta-019": {
+    "names": {
+      "ko": "질베르타",
+      "ja": "ギルベルタ",
+      "zh": "洁尔佩塔",
+      "en": "Gilberta"
+    },
+    "catalog": "operators",
+    "entry": 45
+  },
+  "legacy-operator-ember-021": {
+    "names": {
+      "ko": "엠버",
+      "ja": "エンバー",
+      "zh": "余烬",
+      "en": "Ember"
+    },
+    "catalog": "operators",
+    "entry": 46
+  },
+  "legacy-operator-endministrator-003": {
+    "names": {
+      "ko": "관리자",
+      "ja": "管理人",
+      "zh": "管理员",
+      "en": "Endministrator"
+    },
+    "catalog": "operators",
+    "entry": 47
+  },
+  "legacy-operator-purrchena-009": {
+    "names": {
+      "ko": "푸치나",
+      "ja": "プチエナ",
+      "zh": "噗切娜",
+      "en": "Purrchena"
+    },
+    "catalog": "operators",
+    "entry": 48
+  },
+  "legacy-operator-alesh-025": {
+    "names": {
+      "ko": "알레쉬",
+      "ja": "アレッシュ",
+      "zh": "阿列什",
+      "en": "Alesh"
+    },
+    "catalog": "operators",
+    "entry": 49
+  },
+  "legacy-operator-da-pan-028": {
+    "names": {
+      "ko": "판",
+      "ja": "ダパン",
+      "zh": "大潘",
+      "en": "Da Pan"
+    },
+    "catalog": "operators",
+    "entry": 50
+  },
+  "legacy-operator-snowshine-029": {
+    "names": {
+      "ko": "스노우샤인",
+      "ja": "スノーシャイン",
+      "zh": "昼雪",
+      "en": "Snowshine"
+    },
+    "catalog": "operators",
+    "entry": 51
+  },
+  "legacy-operator-avywenna-027": {
+    "names": {
+      "ko": "아비웨나",
+      "ja": "アイビーエナ",
+      "zh": "艾维文娜",
+      "en": "Avywenna"
+    },
+    "catalog": "operators",
+    "entry": 52
+  },
+  "legacy-operator-xaihi-031": {
+    "names": {
+      "ko": "자이히",
+      "ja": "ザイヒ",
+      "zh": "赛希",
+      "en": "Xaihi"
+    },
+    "catalog": "operators",
+    "entry": 53
+  },
+  "legacy-operator-arclight-026": {
+    "names": {
+      "ko": "아크라이트",
+      "ja": "アークライト",
+      "zh": "弧光",
+      "en": "Arclight"
+    },
+    "catalog": "operators",
+    "entry": 54
+  },
+  "legacy-operator-wulfgard-030": {
+    "names": {
+      "ko": "울프가드",
+      "ja": "ウルフガード",
+      "zh": "狼卫",
+      "en": "Wulfgard"
+    },
+    "catalog": "operators",
+    "entry": 55
+  },
+  "legacy-operator-chen-qianyu-005": {
+    "names": {
+      "ko": "진천우",
+      "ja": "チェン・センユー",
+      "zh": "陈千语",
+      "en": "Chen Qianyu"
+    },
+    "catalog": "operators",
+    "entry": 56
+  },
+  "legacy-operator-perlica-004": {
+    "names": {
+      "ko": "펠리카",
+      "ja": "ペリカ",
+      "zh": "佩丽卡",
+      "en": "Perlica"
+    },
+    "catalog": "operators",
+    "entry": 57
+  },
+  "legacy-operator-antal-033": {
+    "names": {
+      "ko": "안탈",
+      "ja": "アンタル",
+      "zh": "安塔尔",
+      "en": "Antal"
+    },
+    "catalog": "operators",
+    "entry": 58
+  },
+  "legacy-operator-fluorite-036": {
+    "names": {
+      "ko": "플루라이트",
+      "ja": "フローライト",
+      "zh": "萤石",
+      "en": "Fluorite"
+    },
+    "catalog": "operators",
+    "entry": 59
+  },
+  "legacy-operator-estella-035": {
+    "names": {
+      "ko": "에스텔라",
+      "ja": "エステーラ",
+      "zh": "埃特拉",
+      "en": "Estella"
+    },
+    "catalog": "operators",
+    "entry": 60
+  },
+  "legacy-operator-catcher-034": {
+    "names": {
+      "ko": "카치르",
+      "ja": "キャッチャー",
+      "zh": "卡契尔",
+      "en": "Catcher"
+    },
+    "catalog": "operators",
+    "entry": 61
+  },
+  "legacy-operator-akekuri-032": {
+    "names": {
+      "ko": "아케쿠리",
+      "ja": "アケクリ",
+      "zh": "秋栗",
+      "en": "Akekuri"
+    },
+    "catalog": "operators",
+    "entry": 62
+  },
+  "legacy-equipment-eternal-xiranite-light-armor-102": {
+    "names": {
+      "ko": "식양의 숨결 경량 방어구",
+      "ja": "流転軽防具",
+      "zh": "长息轻护甲",
+      "en": "Eternal Xiranite Light Armor"
+    },
+    "catalog": "gear",
+    "entry": 187
+  },
+  "legacy-equipment-eternal-xiranite-mod-armor-103": {
+    "names": {
+      "ko": "식양의 숨결 개조 방어구",
+      "ja": "流転改造防具",
+      "zh": "长息改装护甲",
+      "en": "Eternal Xiranite MOD Armor"
+    },
+    "catalog": "gear",
+    "entry": 188
+  },
+  "legacy-equipment-eternal-xiranite-armor-104": {
+    "names": {
+      "ko": "식양의 숨결 경장갑",
+      "ja": "流転マント",
+      "zh": "长息装甲",
+      "en": "Eternal Xiranite Armor"
+    },
+    "catalog": "gear",
+    "entry": 189
+  },
+  "legacy-equipment-eternal-xiranite-light-armor-t1-105": {
+    "names": {
+      "ko": "식양의 숨결 경량 방어구 · I",
+      "ja": "流転軽防具Ⅰ",
+      "zh": "长息轻护甲·壹型",
+      "en": "Eternal Xiranite Light Armor T1"
+    },
+    "catalog": "gear",
+    "entry": 190
+  },
+  "legacy-equipment-eternal-xiranite-overalls-106": {
+    "names": {
+      "ko": "식양의 숨결 방호복",
+      "ja": "流転防護服",
+      "zh": "长息防护服",
+      "en": "Eternal Xiranite Overalls"
+    },
+    "catalog": "gear",
+    "entry": 191
+  },
+  "legacy-equipment-eternal-xiranite-wraps-107": {
+    "names": {
+      "ko": "식양의 숨결 보호대",
+      "ja": "流転ハンドガード",
+      "zh": "长息裹手",
+      "en": "Eternal Xiranite Wraps"
+    },
+    "catalog": "gear",
+    "entry": 192
+  },
+  "legacy-equipment-eternal-xiranite-gloves-t1-108": {
+    "names": {
+      "ko": "식양의 숨결 보호 장갑 · I",
+      "ja": "流転ガントレットⅠ",
+      "zh": "长息护手·壹型",
+      "en": "Eternal Xiranite Gloves T1"
+    },
+    "catalog": "gear",
+    "entry": 193
+  },
+  "legacy-equipment-eternal-xiranite-gloves-109": {
+    "names": {
+      "ko": "식양의 숨결 보호 장갑",
+      "ja": "流転ガントレット",
+      "zh": "长息护手",
+      "en": "Eternal Xiranite Gloves"
+    },
+    "catalog": "gear",
+    "entry": 194
+  },
+  "legacy-equipment-eternal-xiranite-hands-110": {
+    "names": {
+      "ko": "식양의 숨결 장갑",
+      "ja": "流転グローブ",
+      "zh": "长息手套",
+      "en": "Eternal Xiranite Hands"
+    },
+    "catalog": "gear",
+    "entry": 195
+  },
+  "legacy-equipment-eternal-xiranite-channeling-gloves-111": {
+    "names": {
+      "ko": "식양의 숨결 전도 보호 장갑",
+      "ja": "流転伝導プロテクター",
+      "zh": "长息导能护手",
+      "en": "Eternal Xiranite Channeling Gloves"
+    },
+    "catalog": "gear",
+    "entry": 196
+  },
+  "legacy-equipment-eternal-xiranite-hvy-gauntlets-112": {
+    "names": {
+      "ko": "식양의 숨결 중형 금속 장갑",
+      "ja": "流転ヘビーガントレット",
+      "zh": "长息重手甲",
+      "en": "Eternal Xiranite HVY Gauntlets"
+    },
+    "catalog": "gear",
+    "entry": 197
+  },
+  "legacy-equipment-eternal-xiranite-bracing-slab-113": {
+    "names": {
+      "ko": "식양의 숨결 강화판",
+      "ja": "流転補強板",
+      "zh": "长息加固板",
+      "en": "Eternal Xiranite Bracing Slab"
+    },
+    "catalog": "gear",
+    "entry": 198
+  },
+  "legacy-equipment-eternal-xiranite-power-core-114": {
+    "names": {
+      "ko": "식양의 숨결 충전 코어",
+      "ja": "流転蓄電装置",
+      "zh": "长息蓄电核",
+      "en": "Eternal Xiranite Power Core"
+    },
+    "catalog": "gear",
+    "entry": 199
+  },
+  "legacy-equipment-eternal-xiranite-power-core-t1-115": {
+    "names": {
+      "ko": "식양의 숨결 충전 코어 · I",
+      "ja": "流転蓄電装置Ⅰ",
+      "zh": "长息蓄电核·壹型",
+      "en": "Eternal Xiranite Power Core T1"
+    },
+    "catalog": "gear",
+    "entry": 200
+  },
+  "legacy-equipment-eternal-xiranite-auxiliary-arm-116": {
+    "names": {
+      "ko": "식양의 숨결 보조 어깨",
+      "ja": "流転ロボットアーム",
+      "zh": "长息辅助臂",
+      "en": "Eternal Xiranite Auxiliary Arm"
+    },
+    "catalog": "gear",
+    "entry": 201
+  },
+  "legacy-equipment-eternal-xiranite-bracing-slab-t1-117": {
+    "names": {
+      "ko": "식양의 숨결 강화판 · I",
+      "ja": "流転補強板Ⅰ",
+      "zh": "长息加固板·壹型",
+      "en": "Eternal Xiranite Bracing Slab T1"
+    },
+    "catalog": "gear",
+    "entry": 202
+  },
+  "legacy-equipment-eternal-xiranite-heavy-slab-118": {
+    "names": {
+      "ko": "식양의 숨결 중보호판",
+      "ja": "流転重量プレート",
+      "zh": "长息重护板",
+      "en": "Eternal Xiranite Heavy Slab"
+    },
+    "catalog": "gear",
+    "entry": 203
+  },
+  "legacy-equipment-eternal-xiranite-rangefinder-119": {
+    "names": {
+      "ko": "식양의 숨결 거리 측정기",
+      "ja": "流転レンジファインダー",
+      "zh": "长息测距仪",
+      "en": "Eternal Xiranite Rangefinder"
+    },
+    "catalog": "gear",
+    "entry": 204
+  },
+  "legacy-equipment-type-50-yinglung-soft-armor-127": {
+    "names": {
+      "ko": "응룡 50식 연갑",
+      "ja": "50式応龍ソフトアーマー",
+      "zh": "50式应龙软甲",
+      "en": "Type 50 Yinglung Soft Armor"
+    },
+    "catalog": "gear",
+    "entry": 52
+  },
+  "legacy-equipment-type-50-yinglung-hands-ppe-129": {
+    "names": {
+      "ko": "응룡 50식 장갑",
+      "ja": "50式応龍グローブ",
+      "zh": "50式应龙手套",
+      "en": "Type 50 Yinglung Hands PPE"
+    },
+    "catalog": "gear",
+    "entry": 54
+  },
+  "legacy-equipment-type-50-yinglung-beacon-131": {
+    "names": {
+      "ko": "응룡 50식 신호기",
+      "ja": "50式応龍ビーコン",
+      "zh": "50式应龙信标",
+      "en": "Type 50 Yinglung Beacon"
+    },
+    "catalog": "gear",
+    "entry": 56
+  }
+}

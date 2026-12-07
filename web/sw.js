@@ -1,11 +1,11 @@
-const VERSION = 'endfield-dictionary-2026.12.07.19';
+const VERSION = 'endfield-dictionary-2026.12.07.21';
 const CORE = [
   './', './index.html', './manifest.webmanifest', './css/style.css', './css/overrides.css',
   './js/app.js', './js/i18n.js', './js/settings.js',
   './data/dictionary.json', './data/categories.json', './data/sources.json', './data/version.json'
 ];
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(VERSION).then(cache => cache.addAll(CORE)));
+  event.waitUntil(caches.open(VERSION).then(cache => cache.addAll(CORE)).then(() => self.skipWaiting()));
 });
 self.addEventListener('message', event => {
   if (event.data?.type === 'SKIP_WAITING') self.skipWaiting();
@@ -18,7 +18,7 @@ self.addEventListener('fetch', event => {
   if (request.method !== 'GET' || new URL(request.url).origin !== self.location.origin) return;
   event.respondWith((async () => {
     const cache = await caches.open(VERSION);
-    const cached = await cache.match(request);
+    const cached = (await cache.match(request)) || (await cache.match(request, {ignoreSearch: true}));
     if (request.destination === 'document' || /\/(data|js|css)\//.test(new URL(request.url).pathname)) {
       try { const fresh = await fetch(request, {cache: 'no-cache'}); if (fresh.ok) { await cache.put(request, fresh.clone()); return fresh; } } catch {}
     }

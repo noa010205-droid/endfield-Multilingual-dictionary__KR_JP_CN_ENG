@@ -128,3 +128,10 @@ node scripts/smoke-http.mjs
 
 ### Build 19
 - Move each language copy button to the left of its name in search results and pinned entries. Preserve original copy behavior, pronunciation, data and category filters. Update the cache version.
+
+## Build 20 — legacy review and category cleanup
+
+The persistent `scripts/latest-review.mjs` build stage reclassifies resource ores, raw crops, upgrade materials, essences, facility templates, regional and system terms. Existing row IDs, aliases, and search behavior are preserved. `scripts/latest-review-report.json` lists reclassified rows and evidence status. `scripts/latest-catalog-names.json` records the 2026-11-25 Warfarin v1.7 four-language operator/gear catalog entries directly checked in this review; `scripts/legacy-exact-localization.json` records exact four-language matches from the user-provided June 22 client strings. A historical match is not a live version verification. `scripts/latest-verified-images.json` contains image URLs opened directly from matching EndfieldTools catalog entries. Remaining missing images are listed in `scripts/unresolved-images.tsv`. Full online pronunciation generation remains part of GitHub Actions; local release uses offline preview. All IDs are preserved, including existing exact duplicates for bookmarks.
+
+## Build 21
+See [BUILD21_REVIEW.md](BUILD21_REVIEW.md) for the latest catalog expansion, verification limits, and deployment notes. Replace existing repository contents (keep the local `.git` directory), commit and push. After successful Pages deployment, refresh and confirm footer `Build 21`.

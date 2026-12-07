@@ -1,0 +1,42 @@
+index	ko	ja	zh	en	part
+28	개척자 가중 강철 방어구	パイオニア重量鋼製防具	拓荒增重钢甲	Frontiers HVY Steel Plate	방어구
+34	개척자 경량 방어구	パイオニア軽量防具	拓荒减重护甲	Frontiers LITE Armor	방어구
+36	개척자 가중 금속 장갑	パイオニア重量ガントレット	拓荒增重手甲	Frontiers HVY Gauntlets	글러브
+39	개척자 경량 보호 장갑	パイオニア軽量プロテクター	拓荒减重护手	Frontiers LITE Gloves	글러브
+41	개척자 압착판	パイオニア積層板	拓荒压合板	Frontiers Compressed Slab	부품
+47	개척자 다층 강철판	パイオニア多層鋼板	拓荒多层钢板	Frontiers Composite RHA	부품
+76	낙조 경갑 · I	干潮軽防具Ⅰ	落潮轻甲·壹型	Tide Fall Light Armor T1	방어구
+78	파도 중장갑	奔浪ヘビーアーマー	涌浪重装甲	Wave Swell Heavy Armor	방어구
+80	잠수 장갑	沈水グローブ	沉水手套	Deepsink Gloves	글러브
+81	탁류 화염 절단기 · I	濁流ホットカッターⅠ	浊流切割炬·壹型	Turbid Cutting Torch T1	부품
+121	열 작업용 보호 장갑	火山用プロテクター	动火用护手	Hot Work Hands PPE	글러브
+125	열 작업용 단열판	火山用遮熱板	动火用隔温板	Hot Work Insulation Slab	부품
+126	통합 실전 훈련 방어구	集成訓練防具	集成实训护甲	AIC Fieldwork Armor	방어구
+127	통합 실전 훈련 강철 방어구	集成訓練鋼製防具	集成实训钢甲	AIC Fieldwork Plate	방어구
+128	통합 실전 훈련 흉갑	集成訓練ベスト	集成实训胸甲	AIC Fieldwork Vest	방어구
+129	통합 실전 훈련 습격 방어구	集成訓練強襲防具	集成实训突袭护甲	AIC Fieldwork Assault Armor	방어구
+130	통합 실전 훈련 의료 방어구	集成訓練医療防具	集成实训医疗护甲	AIC Fieldwork Medic Armor	방어구
+131	통합 실전 훈련 도검형 방어구	集成訓練剣術防具	集成实训刃装护甲	AIC Fieldwork CQB Armor	방어구
+132	통합 실전 훈련 중장비 방어구	集成訓練重装防具	集成实训重械护甲	AIC Fieldwork Mecha-Armor	방어구
+133	통합 실전 훈련 도검형 보호 장갑	集成訓練剣術プロテクター	集成实训刃装护手	AIC Fieldwork CQB Gloves	글러브
+134	통합 실전 훈련 장갑	集成訓練グローブ	集成实训手套	AIC Fieldwork Gloves	글러브
+135	통합 실전 훈련 보호 장갑	集成訓練プロテクター	集成实训护手	AIC Fieldwork Hands	글러브
+136	통합 실전 훈련 붕대	集成訓練サポーター	集成实训缠带	AIC Fieldwork Wraps	글러브
+137	통합 실전 훈련 습격 보호 장갑	集成訓練強襲プロテクター	集成实训突袭护手	AIC Fieldwork Assault Gloves	글러브
+138	통합 실전 훈련 의료 보호 장갑	集成訓練医療プロテクター	集成实训医疗护手	AIC Fieldwork Medic Gloves	글러브
+139	통합 실전 훈련 중장비 보호 장갑	集成訓練重装プロテクター	集成实训重械护手	AIC Fieldwork Mecha-Gloves	글러브
+140	통합 실전 훈련 중장비 강철판	集成訓練重装鋼板	集成实训重械钢板	AIC Fieldwork Mecha-Slab	부품
+141	통합 실전 훈련 정글도	集成訓練多機能ナイフ	集成实训排障刀	AIC Fieldwork Machete	부품
+142	통합 실전 훈련 점화석	集成訓練火種石	集成实训火种石	AIC Fieldwork Ember	부품
+143	통합 실전 훈련 조명 장치	集成訓練ライト	集成实训照明器	AIC Fieldwork Flashlight	부품
+144	통합 실전 훈련 습격 단검	集成訓練強襲ナイフ	集成实训突袭刺刃	AIC Fieldwork Assault Push Knife	부품
+145	통합 실전 훈련 동력 공급 장치	集成訓練電力プラグ	集成实训供能栓	AIC Fieldwork Power Bank	부품
+146	통합 실전 훈련 도검형 톱	集成訓練剣術チェーンソー	集成实训刃装短锯	AIC Fieldwork CQB Hacksaw	부품
+147	생체 보조 흉갑 · I	生物補助ベストⅠ	生物辅助胸甲·壹型	LYNX Cuirass T1	방어구
+151	생체 보조 금속 장갑 · I	生物補助手袋Ⅰ	生物辅助手甲·壹型	LYNX Gauntlets T1	글러브
+177	펄스식 경갑	パルス式軽防具	脉冲式轻甲	Pulser Labs Light Armor	방어구
+178	펄스식 경량 보호 장갑	パルス式プロテクター	脉冲式轻护手	Pulser Labs Light Gauntlets	글러브
+183	펄스식 방탄 방어구	パルス式装甲板	脉冲式护甲板	Pulser Labs Armor Slab	부품
+184	관문 장갑	天険防具	险关装甲	Deep Rampart Armor	방어구
+185	관문 금속 장갑	天険ガントレット	险关手甲	Deep Rampart Gauntlets	글러브
+186	관문 통신기	天険通信機	险关通信器	Deep Rampart Comms	부품

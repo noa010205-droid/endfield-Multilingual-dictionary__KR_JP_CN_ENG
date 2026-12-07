@@ -1,0 +1,2954 @@
+{
+  "total": 1910,
+  "changes": [
+    {
+      "id": "legacy-lore-omv-dijiang-051",
+      "ko": "제강호",
+      "en": "OMV Dijiang",
+      "from": "lore",
+      "to": "region",
+      "reason": "legacy 용도 기준"
+    },
+    {
+      "id": "legacy-lore-tele-protocol-tp-053",
+      "ko": "프로토콜 전송",
+      "en": "Tele-Protocol (TP)",
+      "from": "lore",
+      "to": "industry",
+      "reason": "legacy 용도 기준"
+    },
+    {
+      "id": "legacy-lore-automated-industry-complex-aic-054",
+      "ko": "통합 공업 시스템",
+      "en": "Automated Industry Complex (AIC)",
+      "from": "lore",
+      "to": "industry",
+      "reason": "legacy 용도 기준"
+    },
+    {
+      "id": "legacy-industry-valley-iv-055",
+      "ko": "4번 협곡",
+      "en": "Valley IV",
+      "from": "industry",
+      "to": "region",
+      "reason": "legacy 용도 기준"
+    },
+    {
+      "id": "legacy-industry-wuling-056",
+      "ko": "무릉",
+      "en": "Wuling",
+      "from": "industry",
+      "to": "region",
+      "reason": "legacy 용도 기준"
+    },
+    {
+      "id": "legacy-industry-origin-lodespring-057",
+      "ko": "광맥 구역",
+      "en": "Origin Lodespring",
+      "from": "industry",
+      "to": "region",
+      "reason": "legacy 용도 기준"
+    },
+    {
+      "id": "legacy-industry-sky-king-flats-construction-site-058",
+      "ko": "천왕 평지 건설 지원소",
+      "en": "Sky King Flats Construction Site",
+      "from": "industry",
+      "to": "region",
+      "reason": "legacy 용도 기준"
+    },
+    {
+      "id": "legacy-industry-blueprint-059",
+      "ko": "청사진",
+      "en": "blueprint",
+      "from": "industry",
+      "to": "recipe",
+      "reason": "legacy 용도 기준"
+    },
+    {
+      "id": "legacy-industry-system-blueprint-060",
+      "ko": "시스템 청사진",
+      "en": "System Blueprint",
+      "from": "industry",
+      "to": "recipe",
+      "reason": "legacy 용도 기준"
+    },
+    {
+      "id": "legacy-industry-cuprium-ore-066",
+      "ko": "적동 광석",
+      "en": "Cuprium Ore",
+      "from": "industry",
+      "to": "resource",
+      "reason": "legacy 용도 기준"
+    },
+    {
+      "id": "legacy-industry-essence-067",
+      "ko": "기질",
+      "en": "essence",
+      "from": "industry",
+      "to": "essence",
+      "reason": "legacy 용도 기준"
+    },
+    {
+      "id": "legacy-industry-stock-redistribution-068",
+      "ko": "물자 관리",
+      "en": "Stock Redistribution",
+      "from": "industry",
+      "to": "shop",
+      "reason": "legacy 용도 기준"
+    },
+    {
+      "id": "legacy-industry-depot-node-069",
+      "ko": "저장고 노드",
+      "en": "Depot Node",
+      "from": "industry",
+      "to": "facility",
+      "reason": "legacy 용도 기준"
+    },
+    {
+      "id": "legacy-industry-environment-monitoring-070",
+      "ko": "환경 관측",
+      "en": "Environment Monitoring",
+      "from": "industry",
+      "to": "content",
+      "reason": "legacy 용도 기준"
+    },
+    {
+      "id": "legacy-industry-aurylene-072",
+      "ko": "오리렌",
+      "en": "Aurylene",
+      "from": "industry",
+      "to": "resource",
+      "reason": "legacy 용도 기준"
+    },
+    {
+      "id": "legacy-industry-sanity-073",
+      "ko": "이성",
+      "en": "Sanity",
+      "from": "industry",
+      "to": "currency",
+      "reason": "legacy 용도 기준"
+    },
+    {
+      "id": "legacy-industry-sanity-meds-074",
+      "ko": "이성 약제",
+      "en": "Sanity Meds",
+      "from": "industry",
+      "to": "item",
+      "reason": "legacy 용도 기준"
+    },
+    {
+      "id": "legacy-industry-oroberyl-075",
+      "ko": "오로베릴",
+      "en": "Oroberyl",
+      "from": "industry",
+      "to": "currency",
+      "reason": "legacy 용도 기준"
+    },
+    {
+      "id": "endfieldgg-recipes-aketine",
+      "ko": "아케톤",
+      "en": "Aketine",
+      "from": "material",
+      "to": "resource",
+      "reason": "채집·재배 원료"
+    },
+    {
+      "id": "endfieldgg-recipes-aketine-seed",
+      "ko": "아케톤 씨앗",
+      "en": "Aketine Seed",
+      "from": "material",
+      "to": "resource",
+      "reason": "채집·재배 원료"
+    },
+    {
+      "id": "endfieldgg-recipes-amber-rice-seed",
+      "ko": "금석벼 씨앗",
+      "en": "Amber Rice Seed",
+      "from": "material",
+      "to": "resource",
+      "reason": "채집·재배 원료"
+    },
+    {
+      "id": "endfieldgg-recipes-jincao",
+      "ko": "금초",
+      "en": "Jincao",
+      "from": "material",
+      "to": "resource",
+      "reason": "채집·재배 원료"
+    },
+    {
+      "id": "endfieldgg-recipes-jincao-seed",
+      "ko": "금초 씨앗",
+      "en": "Jincao Seed",
+      "from": "material",
+      "to": "resource",
+      "reason": "채집·재배 원료"
+    },
+    {
+      "id": "endfieldgg-recipes-redjade-ginseng-seed",
+      "ko": "홍옥 인삼 씨앗",
+      "en": "Redjade Ginseng Seed",
+      "from": "material",
+      "to": "resource",
+      "reason": "채집·재배 원료"
+    },
+    {
+      "id": "endfieldgg-recipes-reed-rye-seed",
+      "ko": "회보리 씨앗",
+      "en": "Reed Rye Seed",
+      "from": "material",
+      "to": "resource",
+      "reason": "채집·재배 원료"
+    },
+    {
+      "id": "endfieldgg-recipes-sandleaf",
+      "ko": "샌드리프",
+      "en": "Sandleaf",
+      "from": "material",
+      "to": "resource",
+      "reason": "채집·재배 원료"
+    },
+    {
+      "id": "endfieldgg-recipes-sandleaf-seed",
+      "ko": "샌드리프 씨앗",
+      "en": "Sandleaf Seed",
+      "from": "material",
+      "to": "resource",
+      "reason": "채집·재배 원료"
+    },
+    {
+      "id": "endfieldgg-recipes-tartpepper-seed",
+      "ko": "쓴맛 나는 고추 씨앗",
+      "en": "Tartpepper Seed",
+      "from": "material",
+      "to": "resource",
+      "reason": "채집·재배 원료"
+    },
+    {
+      "id": "endfieldgg-recipes-yazhen",
+      "ko": "야침",
+      "en": "Yazhen",
+      "from": "material",
+      "to": "resource",
+      "reason": "채집·재배 원료"
+    },
+    {
+      "id": "endfieldgg-recipes-yazhen-seed",
+      "ko": "야침 씨앗",
+      "en": "Yazhen Seed",
+      "from": "material",
+      "to": "resource",
+      "reason": "채집·재배 원료"
+    },
+    {
+      "id": "client-item-item_expcard_stage1_high",
+      "ko": "고급 작전 기록",
+      "en": "Advanced Combat Record",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_expcard_stage1_low",
+      "ko": "초급 작전 기록",
+      "en": "Elementary Combat Record",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_expcard_stage1_mid",
+      "ko": "중급 작전 기록",
+      "en": "Intermediate Combat Record",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_expcard_stage2_high",
+      "ko": "고급 인지 매개체",
+      "en": "Advanced Cognitive Carrier",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_expcard_stage2_low",
+      "ko": "초급 인지 매개체",
+      "en": "Elementary Cognitive Carrier",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_originium_ore",
+      "ko": "오리지늄 광물",
+      "en": "Originium Ore",
+      "from": "material",
+      "to": "resource",
+      "reason": "천연 채굴 자원"
+    },
+    {
+      "id": "client-item-item_plant_sp_1",
+      "ko": "회보리",
+      "en": "Reed Rye",
+      "from": "material",
+      "to": "resource",
+      "reason": "채집·재배 원료"
+    },
+    {
+      "id": "client-item-item_plant_sp_2",
+      "ko": "쓴맛 나는 고추",
+      "en": "Tartpepper",
+      "from": "material",
+      "to": "resource",
+      "reason": "채집·재배 원료"
+    },
+    {
+      "id": "client-item-item_plant_sp_3",
+      "ko": "홍옥 인삼",
+      "en": "Redjade Ginseng",
+      "from": "material",
+      "to": "resource",
+      "reason": "채집·재배 원료"
+    },
+    {
+      "id": "client-item-item_plant_sp_4",
+      "ko": "금석벼",
+      "en": "Amber Rice",
+      "from": "material",
+      "to": "resource",
+      "reason": "채집·재배 원료"
+    },
+    {
+      "id": "client-item-item_bp_battle_cannon_1",
+      "ko": "유탄 타워 템플릿",
+      "en": "Grenade Tower Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_battle_cannon_2",
+      "ko": "고폭 유탄 타워 템플릿",
+      "en": "HE Grenade Tower Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_battle_debuff_1",
+      "ko": "'피클링' MK-I 템플릿",
+      "en": "Acid Soaker Mk I Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_battle_fog_1",
+      "ko": "'포이즌 머드' MK-I 템플릿",
+      "en": "Marsh Gas Mk I Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_battle_frost_1",
+      "ko": "액체 질소 타워 템플릿",
+      "en": "LN Tower Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_battle_jet_1",
+      "ko": "급류 타워 템플릿",
+      "en": "Deluge Tower Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_battle_laser_1",
+      "ko": "빔 타워 템플릿",
+      "en": "Beam Tower Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_battle_laser_2",
+      "ko": "고에너지 빔 타워 템플릿",
+      "en": "Hyper Beam Tower Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_battle_lightning_1",
+      "ko": "전류 타워 템플릿",
+      "en": "Surge Tower Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_battle_medic_1",
+      "ko": "의료 타워 템플릿",
+      "en": "Medical Tower Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_battle_rocket_1",
+      "ko": "중추 박격포 템플릿",
+      "en": "Sledgehammer Mortar Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_battle_shockwave_1",
+      "ko": "전 방향 음파 타워 템플릿",
+      "en": "Omnidirectional Sonic Tower Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_battle_sniper_1",
+      "ko": "감시 타워 템플릿",
+      "en": "Sentry Tower Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_battle_trap_1",
+      "ko": "AF1 '아머 멜터' 템플릿",
+      "en": "AF1 Armor Fragger Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_battle_turret_1",
+      "ko": "총기 타워 템플릿",
+      "en": "Gun Tower Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_battle_turret_2",
+      "ko": "확장 총기 타워 템플릿",
+      "en": "Heavy Gun Tower Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_bus_supply_1",
+      "ko": "창고 입출력 포트 템플릿",
+      "en": "Depot Loader/Unloader Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_carrier_1",
+      "ko": "간편 보관소 템플릿",
+      "en": "Easy Stash Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_cmpt_mc_1",
+      "ko": "부품 가공기 템플릿",
+      "en": "Fitting Unit Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_dumper_1",
+      "ko": "액체 배출 장치 템플릿",
+      "en": "Fluid Supply Unit Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_filling_mode_1",
+      "ko": "충진기 - 액체 모드",
+      "en": "Filling Unit: Fluid Mode",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_filling_pd_mc_1",
+      "ko": "충진기 템플릿",
+      "en": "Filling Unit Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_furnance_1",
+      "ko": "정련로 템플릿",
+      "en": "Refining Unit Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_furnance_mode_1",
+      "ko": "정련로 - 액체 모드",
+      "en": "Refining Unit: Fluid Mode",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_grinder_1",
+      "ko": "분쇄기 템플릿",
+      "en": "Shredding Unit Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_liquid_cleaner_1",
+      "ko": "오염수 처리기 템플릿",
+      "en": "Water Treatment Unit Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_liquid_dismantler_1",
+      "ko": "분해기 템플릿",
+      "en": "Separating Unit Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_liquid_purifier_1",
+      "ko": "정제기 템플릿",
+      "en": "Purification Unit Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_liquid_storager_1",
+      "ko": "액체 저장 탱크 템플릿",
+      "en": "Fluid Tank Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_loader_1",
+      "ko": "창고 입력 포트 템플릿",
+      "en": "Depot Loader Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_log_hongs_bus",
+      "ko": "창고 입출력 라인 기초 장치 템플릿",
+      "en": "Depot Bus Section Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_log_hongs_bus_source",
+      "ko": "창고 입출력 라인 핵심 장치 템플릿",
+      "en": "Depot Bus Port Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_marker_1",
+      "ko": "전언 신호기 템플릿",
+      "en": "Memo Beacon Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_miner_1",
+      "ko": "휴대용 오리지늄 채굴기 템플릿",
+      "en": "Portable Originium Rig Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_miner_2",
+      "ko": "전동 채굴기 템플릿",
+      "en": "Electric Mining Rig Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_miner_3",
+      "ko": "전동 채굴기 II 템플릿",
+      "en": "Electric Mining Rig Mk II Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_miner_4",
+      "ko": "수력 채굴기 템플릿",
+      "en": "Hydro Mining Rig Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_mix_pool_1",
+      "ko": "반응기 템플릿",
+      "en": "Reactor Crucible Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_mix_pool_1_unlock",
+      "ko": "반응기 - 캐시 확장",
+      "en": "Reactor Crucible: Larger Cache",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_mix_pool_2",
+      "ko": "확장 반응기 템플릿",
+      "en": "Expanded Crucible Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_planter_1",
+      "ko": "재배기 템플릿",
+      "en": "Planting Unit Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_planter_mode_1",
+      "ko": "재배기 - 액체 모드",
+      "en": "Planting Unit: Fluid Mode",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_power_diffuser_1",
+      "ko": "전력 공급기 템플릿",
+      "en": "Electric Pylon Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_power_diffuser_2",
+      "ko": "식양 전력 공급기 템플릿",
+      "en": "Xiranite Pylon Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_power_pole_2",
+      "ko": "중계기 템플릿",
+      "en": "Relay Tower Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_power_pole_3",
+      "ko": "식양 중계기 템플릿",
+      "en": "Xiranite Relay Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_power_sta_1",
+      "ko": "열에너지 뱅크 템플릿",
+      "en": "Thermal Bank Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_pump_1",
+      "ko": "양수기 템플릿",
+      "en": "Fluid Pump Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_pump_2",
+      "ko": "내산성 양수기 II 템플릿",
+      "en": "Acid Resistant Pump Mk II Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_seedcol_1",
+      "ko": "씨앗 추출기 템플릿",
+      "en": "Seed-Picking Unit Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_shaper_1",
+      "ko": "성형기 템플릿",
+      "en": "Moulding Unit Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_shaper_mode_1",
+      "ko": "성형기 - 액체 모드",
+      "en": "Moulding Unit: Fluid Mode",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_squirter_1",
+      "ko": "스프링클러 템플릿",
+      "en": "Sprinkler Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_storager_1",
+      "ko": "프로토콜 저장함 템플릿",
+      "en": "Protocol Stash Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_thickener_1",
+      "ko": "연마기 템플릿",
+      "en": "Grinding Unit Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_tools_asm_mc_1",
+      "ko": "포장기 템플릿",
+      "en": "Packaging Unit Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_travel_pole_1",
+      "ko": "집라인 후크 템플릿",
+      "en": "Zipline Pylon Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_travel_pole_2",
+      "ko": "장거리 집라인 후크 템플릿",
+      "en": "Zipline Tower Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_udpipe_loader_1",
+      "ko": "암관 입구 템플릿",
+      "en": "Conduit Inlet Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_udpipe_loader_2",
+      "ko": "다중 암관 입구 템플릿",
+      "en": "Conduit Inlet Manifold Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_udpipe_unloader_1",
+      "ko": "암관 출구 템플릿",
+      "en": "Conduit Outlet Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_udpipe_unloader_2",
+      "ko": "다중 암관 출구 템플릿",
+      "en": "Conduit Outlet Manifold Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_unloader_1",
+      "ko": "창고 출력 포트 템플릿",
+      "en": "Depot Unloader Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_winder_1",
+      "ko": "장비 부품 합성기 템플릿",
+      "en": "Gearing Unit Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_bp_xiranite_oven_1",
+      "ko": "천화로 템플릿",
+      "en": "Forge of the Sky Template",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_factech_tundra_bus_lv1",
+      "ko": "창고 입출력 라인 I",
+      "en": "Depot Bus I",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_factech_tundra_bus_lv2",
+      "ko": "창고 입출력 라인 II",
+      "en": "Depot Bus II",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_factech_tundra_diffuser_connectable_1",
+      "ko": "전력 공급기 송전",
+      "en": "Pylon Relaying",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_factech_tundra_field_lv1",
+      "ko": "부지 확대 I",
+      "en": "Expansion I",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_factech_tundra_field_lv2",
+      "ko": "부지 확대 II",
+      "en": "Expansion II",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_factech_tundra_pole_supply_1",
+      "ko": "중계기 전력 공급",
+      "en": "Relay Redistribution",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_factech_wuling_oven_amount_1",
+      "ko": "화로 확장 I",
+      "en": "Forge Expansion I",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_factech_wuling_oven_amount_2",
+      "ko": "화로 확장 II",
+      "en": "Forge Expansion II",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_factech_wuling_oven_amount_3",
+      "ko": "화로 확장 III",
+      "en": "Forge Expansion III",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_factech_wuling_oven_amount_4",
+      "ko": "화로 확장 IV",
+      "en": "Forge Expansion IV",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_wuling_oven_amount_4_unlock",
+      "ko": "천화로 연구 기록",
+      "en": "Forge of the Sky Research Log",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-item_wuling_xiranite_enr_unlock",
+      "ko": "중식양 연구 기록",
+      "en": "Heavy Xiranite Research Log",
+      "from": "facility",
+      "to": "recipe",
+      "reason": "설비 자체가 아닌 원본 type 12 템플릿"
+    },
+    {
+      "id": "client-item-gem_claym_0003_442",
+      "ko": "무결 기질",
+      "en": "Flawless Essence",
+      "from": "material",
+      "to": "essence",
+      "reason": "원본 type 19"
+    },
+    {
+      "id": "client-item-gem_claym_0010_42",
+      "ko": "순수 기질",
+      "en": "Pure Essence",
+      "from": "material",
+      "to": "essence",
+      "reason": "원본 type 19"
+    },
+    {
+      "id": "client-item-item_gem_rarity_1",
+      "ko": "혼탁 기질",
+      "en": "Turbid Essence",
+      "from": "material",
+      "to": "essence",
+      "reason": "원본 type 19"
+    },
+    {
+      "id": "client-item-item_gem_rarity_2",
+      "ko": "안정 기질",
+      "en": "Stable Essence",
+      "from": "material",
+      "to": "essence",
+      "reason": "원본 type 19"
+    },
+    {
+      "id": "client-item-item_gem_rarity_3",
+      "ko": "세련 기질",
+      "en": "Clean Essence",
+      "from": "material",
+      "to": "essence",
+      "reason": "원본 type 19"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_break",
+      "ko": "무결 기질 · 잔혹",
+      "en": "Flawless Essence: Brutality",
+      "from": "material",
+      "to": "essence",
+      "reason": "원본 type 19"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_burst",
+      "ko": "무결 기질 · 방출",
+      "en": "Flawless Essence: Detonate",
+      "from": "material",
+      "to": "essence",
+      "reason": "원본 type 19"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_combo",
+      "ko": "무결 기질 · 추격",
+      "en": "Flawless Essence: Pursuit",
+      "from": "material",
+      "to": "essence",
+      "reason": "원본 type 19"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_crit",
+      "ko": "무결 기질 · 골절",
+      "en": "Flawless Essence: Fracture",
+      "from": "material",
+      "to": "essence",
+      "reason": "원본 type 19"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_force",
+      "ko": "무결 기질 · 강공",
+      "en": "Flawless Essence: Assault",
+      "from": "material",
+      "to": "essence",
+      "reason": "원본 type 19"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_heal",
+      "ko": "무결 기질 · 의료",
+      "en": "Flawless Essence: Medicant",
+      "from": "material",
+      "to": "essence",
+      "reason": "원본 type 19"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_keyword",
+      "ko": "무결 기질 · 효율",
+      "en": "Flawless Essence: Efficacy",
+      "from": "material",
+      "to": "essence",
+      "reason": "원본 type 19"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_magabn",
+      "ko": "무결 기질 · 고통",
+      "en": "Flawless Essence: Infliction",
+      "from": "material",
+      "to": "essence",
+      "reason": "원본 type 19"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_phyabn",
+      "ko": "무결 기질 · 기예",
+      "en": "Flawless Essence: Combative",
+      "from": "material",
+      "to": "essence",
+      "reason": "원본 type 19"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_smash",
+      "ko": "무결 기질 · 분쇄",
+      "en": "Flawless Essence: Crusher",
+      "from": "material",
+      "to": "essence",
+      "reason": "원본 type 19"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_spirit",
+      "ko": "무결 기질 · 사기",
+      "en": "Flawless Essence: Inspiring",
+      "from": "material",
+      "to": "essence",
+      "reason": "원본 type 19"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_tacafter",
+      "ko": "무결 기질 · 흐름",
+      "en": "Flawless Essence: Flow",
+      "from": "material",
+      "to": "essence",
+      "reason": "원본 type 19"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_tactic",
+      "ko": "무결 기질 · 억제",
+      "en": "Flawless Essence: Suppression",
+      "from": "material",
+      "to": "essence",
+      "reason": "원본 type 19"
+    },
+    {
+      "id": "client-item-item_preset_gem_5_ult",
+      "ko": "무결 기질 · 어둠",
+      "en": "Flawless Essence: Twilight",
+      "from": "material",
+      "to": "essence",
+      "reason": "원본 type 19"
+    },
+    {
+      "id": "client-item-item_weapon_expcard_high",
+      "ko": "무기 점검 세트",
+      "en": "Arms INSP Set",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weapon_expcard_low",
+      "ko": "무기 점검 유닛",
+      "en": "Arms Inspector",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weapon_expcard_mid",
+      "ko": "무기 점검 장치",
+      "en": "Arms INSP Kit",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weapon_break_high",
+      "ko": "중형 모형 틀",
+      "en": "Heavy Cast Die",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weapon_break_low",
+      "ko": "모형 틀",
+      "en": "Cast Die",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_char_break_stage_1_2",
+      "ko": "프로토콜 디스크",
+      "en": "Protodisk",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_char_break_stage_3_4",
+      "ko": "프로토콜 디스크 세트",
+      "en": "Protoset",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_char_skill_level_10_12",
+      "ko": "프로토콜 추출물",
+      "en": "Proto-Extract",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_char_skill_level_1_6",
+      "ko": "프로토콜 프리즘",
+      "en": "Protoprism",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_char_skill_level_7_12",
+      "ko": "프로토콜 프리즘 세트",
+      "en": "Protohedron",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0002_endminm",
+      "ko": "관리자의 증표",
+      "en": "Endministrator's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0004_pelica",
+      "ko": "펠리카의 증표",
+      "en": "Perlica's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0005_chen",
+      "ko": "진천우의 증표",
+      "en": "Chen Qianyu's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0006_wolfgd",
+      "ko": "울프가드의 증표",
+      "en": "Wulfgard's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0007_ikut",
+      "ko": "아크라이트의 증표",
+      "en": "Arclight's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0009_azrila",
+      "ko": "엠버의 증표",
+      "en": "Ember's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0011_seraph",
+      "ko": "자이히의 증표",
+      "en": "Xaihi's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0012_avywen",
+      "ko": "아비웨나의 증표",
+      "en": "Avywenna's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0013_aglina",
+      "ko": "질베르타의 증표",
+      "en": "Gilberta's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0014_aurora",
+      "ko": "스노우샤인의 증표",
+      "en": "Snowshine's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0015_lifeng",
+      "ko": "여풍의 증표",
+      "en": "Lifeng's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0016_laevat",
+      "ko": "레바테인의 증표",
+      "en": "Laevatain's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0017_yvonne",
+      "ko": "이본의 증표",
+      "en": "Yvonne's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0018_dapan",
+      "ko": "판의 증표",
+      "en": "Da Pan's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0019_karin",
+      "ko": "아케쿠리의 증표",
+      "en": "Akekuri's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0020_meurs",
+      "ko": "카치르의 증표",
+      "en": "Catcher's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0021_whiten",
+      "ko": "에스텔라의 증표",
+      "en": "Estella's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0022_bounda",
+      "ko": "플루라이트의 증표",
+      "en": "Fluorite's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0023_antal",
+      "ko": "안탈의 증표",
+      "en": "Antal's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0024_deepfin",
+      "ko": "알레쉬의 증표",
+      "en": "Alesh's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0025_ardelia",
+      "ko": "아델리아의 증표",
+      "en": "Ardelia's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0026_lastrite",
+      "ko": "라스트 라이트의 증표",
+      "en": "Last Rite's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0027_tangtang",
+      "ko": "탕탕의 증표",
+      "en": "Tangtang's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0028_wulfa",
+      "ko": "로시의 증표",
+      "en": "Rossi's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0029_pograni",
+      "ko": "포그라니치니크의 증표",
+      "en": "Pogranichnik's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0030_zhuangfy",
+      "ko": "장방이의 증표",
+      "en": "Zhuang Fangyi's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_charpotentialup_chr_0031_mifu",
+      "ko": "미브의 증표",
+      "en": "Mi Fu's Token",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_ore_1_1",
+      "ko": "미형성 소결핵",
+      "en": "Malformed Nodule [S]",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_ore_1_2",
+      "ko": "미형성 중결핵",
+      "en": "Malformed Nodule [M]",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_ore_1_3",
+      "ko": "미형성 대결핵",
+      "en": "Malformed Nodule [L]",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_ore_1_4",
+      "ko": "거친 소결핵",
+      "en": "Rough Nodule [S]",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_ore_1_5",
+      "ko": "거친 중결핵",
+      "en": "Rough Nodule [M]",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_ore_1_6",
+      "ko": "거친 대결핵",
+      "en": "Rough Nodule [L]",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_ore_2_1",
+      "ko": "일반 소결핵",
+      "en": "Common Nodule [S]",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_ore_2_2",
+      "ko": "일반 중결핵",
+      "en": "Common Nodule [M]",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_ore_2_3",
+      "ko": "일반 대결핵",
+      "en": "Common Nodule [L]",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_ore_3_1",
+      "ko": "양질 소결핵",
+      "en": "Fine Nodule [S]",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_ore_3_2",
+      "ko": "양질 중결핵",
+      "en": "Fine Nodule [M]",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_ore_3_3",
+      "ko": "양질 대결핵",
+      "en": "Fine Nodule [L]",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_ore_4_1",
+      "ko": "희귀 소결핵",
+      "en": "Rare Nodule [S]",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_ore_4_2",
+      "ko": "희귀 중결핵",
+      "en": "Rare Nodule [M]",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_ore_4_3",
+      "ko": "희귀 대결핵",
+      "en": "Rare Nodule [L]",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_ore_5_1",
+      "ko": "진귀 소결핵",
+      "en": "Precious Nodule [S]",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_ore_5_2",
+      "ko": "진귀 중결핵",
+      "en": "Precious Nodule [M]",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_ore_5_3",
+      "ko": "진귀 대결핵",
+      "en": "Precious Nodule [L]",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_ore_6_1",
+      "ko": "찬란 소결핵",
+      "en": "Sparkling Nodule [S]",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_ore_6_2",
+      "ko": "찬란 중결핵",
+      "en": "Sparkling Nodule [M]",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_ore_6_3",
+      "ko": "찬란 대결핵",
+      "en": "Sparkling Nodule [L]",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_0",
+      "ko": "작전 진도 최대치 증가",
+      "en": "Higher Operation Metrics",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_1_1",
+      "ko": "프로토콜 안정 칩 1",
+      "en": "Protocol Stabilizing Chip 1",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_1_10",
+      "ko": "프로토콜 안정 칩 10",
+      "en": "Protocol Stabilizing Chip 10",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_1_2",
+      "ko": "프로토콜 안정 칩 2",
+      "en": "Protocol Stabilizing Chip 2",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_1_3",
+      "ko": "프로토콜 안정 칩 3",
+      "en": "Protocol Stabilizing Chip 3",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_1_4",
+      "ko": "프로토콜 안정 칩 4",
+      "en": "Protocol Stabilizing Chip 4",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_1_5",
+      "ko": "프로토콜 안정 칩 5",
+      "en": "Protocol Stabilizing Chip 5",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_1_6",
+      "ko": "프로토콜 안정 칩 6",
+      "en": "Protocol Stabilizing Chip 6",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_1_7",
+      "ko": "프로토콜 안정 칩 7",
+      "en": "Protocol Stabilizing Chip 7",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_1_8",
+      "ko": "프로토콜 안정 칩 8",
+      "en": "Protocol Stabilizing Chip 8",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_1_9",
+      "ko": "프로토콜 안정 칩 9",
+      "en": "Protocol Stabilizing Chip 9",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_2_1",
+      "ko": "포장 확장 칩 1",
+      "en": "Container Expansion Chip 1",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_2_2",
+      "ko": "포장 확장 칩 2",
+      "en": "Container Expansion Chip 2",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_2_3",
+      "ko": "포장 확장 칩 3",
+      "en": "Container Expansion Chip 3",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_2_4",
+      "ko": "포장 확장 칩 4",
+      "en": "Container Expansion Chip 4",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_2_5",
+      "ko": "포장 확장 칩 5",
+      "en": "Container Expansion Chip 5",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_2_6",
+      "ko": "포장 확장 칩 6",
+      "en": "Container Expansion Chip 6",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_2_7",
+      "ko": "포장 확장 칩 7",
+      "en": "Container Expansion Chip 7",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_2_8",
+      "ko": "포장 확장 칩 8",
+      "en": "Container Expansion Chip 8",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_3_1",
+      "ko": "혼란 저항 칩 1",
+      "en": "Derangement Tolerance Chip 1",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_3_2",
+      "ko": "혼란 저항 칩 2",
+      "en": "Derangement Tolerance Chip 2",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_4_1",
+      "ko": "폭발물 휴대 칩 1",
+      "en": "Portable Explosives Chip 1",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_4_2",
+      "ko": "폭발물 휴대 칩 2",
+      "en": "Portable Explosives Chip 2",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_5_1",
+      "ko": "결핵 정련 칩 1",
+      "en": "Nodule Refining Chip 1",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_5_2",
+      "ko": "결핵 정련 칩 2",
+      "en": "Nodule Refining Chip 2",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_6_1",
+      "ko": "조각화 의료 칩",
+      "en": "Fragmented Treatment Chip",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_6_2",
+      "ko": "전술 흐름 칩",
+      "en": "Tactical Tempo Chip",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_6_3",
+      "ko": "장갑 코팅 칩",
+      "en": "Armor Gilding Chip",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_6_4",
+      "ko": "에너지 충전 폭발 칩",
+      "en": "Charge Burst Chip",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_6_5",
+      "ko": "에너지 수집 칩",
+      "en": "Energy Capture Chip",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_weekraid_tech_6_6",
+      "ko": "응력 반작용 칩",
+      "en": "Stress Feedback Chip",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_wpnpotentialup_bp",
+      "ko": "프로토콜 무기 프로토타입",
+      "en": "Protocolized Weapon Pattern",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_equip_enhance_wuling",
+      "ko": "무릉 정밀 단조제",
+      "en": "Wuling Artificing Catalyst",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_char_skill_specialize_1",
+      "ko": "초거리 빛 반사 파이프",
+      "en": "Metadiastima Photoemission Tube",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_char_skill_specialize_2",
+      "ko": "D96강 시제품 4번",
+      "en": "D96 Steel Sample 4",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_char_skill_specialize_3",
+      "ko": "타키온 차폐 구조체",
+      "en": "Tachyon Screening Lattice",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_char_skill_specialize_4",
+      "ko": "정합용 유체",
+      "en": "Quadrant Fitting Fluid",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    },
+    {
+      "id": "client-item-item_char_skill_specialize_5",
+      "ko": "3상 나노 플레이크 칩",
+      "en": "Triphasic Nanoflake",
+      "from": "material",
+      "to": "growth",
+      "reason": "원본 육성용 아이템 유형"
+    }
+  ],
+  "legacy": [
+    {
+      "id": "legacy-operator-kay-001",
+      "category": "operator",
+      "ko": "케르",
+      "en": "Kay",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-mimino-002",
+      "category": "operator",
+      "ko": "미미노",
+      "en": "Mimino",
+      "status": "latest-unverified"
+    },
+    {
+      "id": "legacy-operator-endministrator-003",
+      "category": "operator",
+      "ko": "관리자",
+      "en": "Endministrator",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-perlica-004",
+      "category": "operator",
+      "ko": "펠리카",
+      "en": "Perlica",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-chen-qianyu-005",
+      "category": "operator",
+      "ko": "진천우",
+      "en": "Chen Qianyu",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-si-006",
+      "category": "operator",
+      "ko": "사",
+      "en": "Si",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-argent-flow-007",
+      "category": "operator",
+      "ko": "명하",
+      "en": "Argent Flow",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-typhoeus-008",
+      "category": "operator",
+      "ko": "티프로스",
+      "en": "Typhoeus",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-purrchena-009",
+      "category": "operator",
+      "ko": "푸치나",
+      "en": "Purrchena",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-arcane-010",
+      "category": "operator",
+      "ko": "결",
+      "en": "Arcane",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-liino-011",
+      "category": "operator",
+      "ko": "리노",
+      "en": "Liino",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-mi-fu-012",
+      "category": "operator",
+      "ko": "미브",
+      "en": "Mi Fu",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-camille-013",
+      "category": "operator",
+      "ko": "카뮤",
+      "en": "Camille",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-zhuang-fangyi-014",
+      "category": "operator",
+      "ko": "장방이",
+      "en": "Zhuang Fangyi",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-tangtang-015",
+      "category": "operator",
+      "ko": "탕탕",
+      "en": "Tangtang",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-rossi-016",
+      "category": "operator",
+      "ko": "로시",
+      "en": "Rossi",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-laevatain-017",
+      "category": "operator",
+      "ko": "레바테인",
+      "en": "Laevatain",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-yvonne-018",
+      "category": "operator",
+      "ko": "이본",
+      "en": "Yvonne",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-gilberta-019",
+      "category": "operator",
+      "ko": "질베르타",
+      "en": "Gilberta",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-ardelia-020",
+      "category": "operator",
+      "ko": "아델리아",
+      "en": "Ardelia",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-ember-021",
+      "category": "operator",
+      "ko": "엠버",
+      "en": "Ember",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-last-rite-022",
+      "category": "operator",
+      "ko": "라스트 라이트",
+      "en": "Last Rite",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-lifeng-023",
+      "category": "operator",
+      "ko": "여풍",
+      "en": "Lifeng",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-pogranichnik-024",
+      "category": "operator",
+      "ko": "포그라니치니크",
+      "en": "Pogranichnik",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-alesh-025",
+      "category": "operator",
+      "ko": "알레쉬",
+      "en": "Alesh",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-arclight-026",
+      "category": "operator",
+      "ko": "아크라이트",
+      "en": "Arclight",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-avywenna-027",
+      "category": "operator",
+      "ko": "아비웨나",
+      "en": "Avywenna",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-da-pan-028",
+      "category": "operator",
+      "ko": "판",
+      "en": "Da Pan",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-snowshine-029",
+      "category": "operator",
+      "ko": "스노우샤인",
+      "en": "Snowshine",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-wulfgard-030",
+      "category": "operator",
+      "ko": "울프가드",
+      "en": "Wulfgard",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-xaihi-031",
+      "category": "operator",
+      "ko": "자이히",
+      "en": "Xaihi",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-akekuri-032",
+      "category": "operator",
+      "ko": "아케쿠리",
+      "en": "Akekuri",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-antal-033",
+      "category": "operator",
+      "ko": "안탈",
+      "en": "Antal",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-catcher-034",
+      "category": "operator",
+      "ko": "카치르",
+      "en": "Catcher",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-estella-035",
+      "category": "operator",
+      "ko": "에스텔라",
+      "en": "Estella",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-operator-fluorite-036",
+      "category": "operator",
+      "ko": "플루라이트",
+      "en": "Fluorite",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-class-guard-037",
+      "category": "class",
+      "ko": "가드",
+      "en": "Guard",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-class-caster-038",
+      "category": "class",
+      "ko": "캐스터",
+      "en": "Caster",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-class-supporter-039",
+      "category": "class",
+      "ko": "서포터",
+      "en": "Supporter",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-class-defender-040",
+      "category": "class",
+      "ko": "디펜더",
+      "en": "Defender",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-class-vanguard-041",
+      "category": "class",
+      "ko": "뱅가드",
+      "en": "Vanguard",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-class-striker-042",
+      "category": "class",
+      "ko": "스트라이커",
+      "en": "Striker",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-class-heat-043",
+      "category": "class",
+      "ko": "열기",
+      "en": "Heat",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-class-cryo-044",
+      "category": "class",
+      "ko": "냉기",
+      "en": "Cryo",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-class-electric-045",
+      "category": "class",
+      "ko": "전기",
+      "en": "Electric",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-class-nature-046",
+      "category": "class",
+      "ko": "자연",
+      "en": "Nature",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-class-physical-047",
+      "category": "class",
+      "ko": "물리",
+      "en": "Physical",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-lore-arknights-endfield-048",
+      "category": "lore",
+      "ko": "명일방주: 엔드필드",
+      "en": "Arknights: Endfield",
+      "status": "latest-unverified"
+    },
+    {
+      "id": "legacy-lore-talos-ii-049",
+      "category": "lore",
+      "ko": "탈로스 II",
+      "en": "Talos-II",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-lore-endfield-industries-050",
+      "category": "lore",
+      "ko": "엔드필드 공업",
+      "en": "Endfield Industries",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-lore-omv-dijiang-051",
+      "category": "region",
+      "ko": "제강호",
+      "en": "OMV Dijiang",
+      "status": "latest-unverified"
+    },
+    {
+      "id": "legacy-lore-protocol-originium-052",
+      "category": "lore",
+      "ko": "프로토콜 오리지늄",
+      "en": "Protocol-Originium",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-lore-tele-protocol-tp-053",
+      "category": "industry",
+      "ko": "프로토콜 전송",
+      "en": "Tele-Protocol (TP)",
+      "status": "latest-unverified"
+    },
+    {
+      "id": "legacy-lore-automated-industry-complex-aic-054",
+      "category": "industry",
+      "ko": "통합 공업 시스템",
+      "en": "Automated Industry Complex (AIC)",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-valley-iv-055",
+      "category": "region",
+      "ko": "4번 협곡",
+      "en": "Valley IV",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-wuling-056",
+      "category": "region",
+      "ko": "무릉",
+      "en": "Wuling",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-origin-lodespring-057",
+      "category": "region",
+      "ko": "광맥 구역",
+      "en": "Origin Lodespring",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-sky-king-flats-construction-site-058",
+      "category": "region",
+      "ko": "천왕 평지 건설 지원소",
+      "en": "Sky King Flats Construction Site",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-blueprint-059",
+      "category": "recipe",
+      "ko": "청사진",
+      "en": "blueprint",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-system-blueprint-060",
+      "category": "recipe",
+      "ko": "시스템 청사진",
+      "en": "System Blueprint",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-hydro-mining-rig-061",
+      "category": "facility",
+      "ko": "수력 채굴기",
+      "en": "Hydro Mining Rig",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-industry-conduit-inlet-062",
+      "category": "facility",
+      "ko": "매립형 파이프 입구",
+      "en": "Conduit Inlet",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-industry-conduit-outlet-063",
+      "category": "facility",
+      "ko": "매립형 파이프 출구",
+      "en": "Conduit Outlet",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-industry-deluge-tower-064",
+      "category": "facility",
+      "ko": "급류 타워",
+      "en": "Deluge Tower",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-industry-af1-armor-fragger-065",
+      "category": "facility",
+      "ko": "AF1 '아머 멜터'",
+      "en": "AF1 Armor Fragger",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-industry-cuprium-ore-066",
+      "category": "resource",
+      "ko": "적동 광석",
+      "en": "Cuprium Ore",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-essence-067",
+      "category": "essence",
+      "ko": "기질",
+      "en": "essence",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-stock-redistribution-068",
+      "category": "shop",
+      "ko": "물자 관리",
+      "en": "Stock Redistribution",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-depot-node-069",
+      "category": "facility",
+      "ko": "저장고 노드",
+      "en": "Depot Node",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-environment-monitoring-070",
+      "category": "content",
+      "ko": "환경 관측",
+      "en": "Environment Monitoring",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-aic-steward-071",
+      "category": "industry",
+      "ko": "통합 관리 도우미",
+      "en": "AIC Steward",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-aurylene-072",
+      "category": "resource",
+      "ko": "오리렌",
+      "en": "Aurylene",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-sanity-073",
+      "category": "currency",
+      "ko": "이성",
+      "en": "Sanity",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-sanity-meds-074",
+      "category": "item",
+      "ko": "이성 약제",
+      "en": "Sanity Meds",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-industry-oroberyl-075",
+      "category": "currency",
+      "ko": "오로베릴",
+      "en": "Oroberyl",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-recruitment-chartered-headhunting-076",
+      "category": "recruitment",
+      "ko": "특별 허가 헤드헌팅",
+      "en": "Chartered Headhunting",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-recruitment-winter-hunt-077",
+      "category": "recruitment",
+      "ko": "겨울 사냥",
+      "en": "Winter Hunt",
+      "status": "latest-unverified"
+    },
+    {
+      "id": "legacy-set-frontiers-078",
+      "category": "set",
+      "ko": "개척",
+      "en": "Frontiers",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-set-type-50-yinglung-079",
+      "category": "set",
+      "ko": "응룡 50식",
+      "en": "Type 50 Yinglung",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-set-bonekrusha-080",
+      "category": "set",
+      "ko": "본 크러셔",
+      "en": "Bonekrusha",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-set-tide-surge-081",
+      "category": "set",
+      "ko": "조류의 물결",
+      "en": "Tide Surge",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-set-qingbo-082",
+      "category": "set",
+      "ko": "청파",
+      "en": "Qingbo",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-set-mi-security-083",
+      "category": "set",
+      "ko": "M. I. 경찰용",
+      "en": "MI Security",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-set-grizzled-edge-084",
+      "category": "set",
+      "ko": "고검의 잔향",
+      "en": "Grizzled Edge",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-set-xiranflow-085",
+      "category": "set",
+      "ko": "식양의 흐름",
+      "en": "Xiranflow",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-set-hot-work-086",
+      "category": "set",
+      "ko": "열 작업용",
+      "en": "Hot Work",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-set-aic-fieldwork-087",
+      "category": "set",
+      "ko": "통합 실전 훈련",
+      "en": "AIC Fieldwork",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-set-lynx-088",
+      "category": "set",
+      "ko": "생체 보조",
+      "en": "LYNX",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-set-swordmancer-089",
+      "category": "set",
+      "ko": "검술사",
+      "en": "Swordmancer",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-set-thertech-090",
+      "category": "set",
+      "ko": "경량 초자연",
+      "en": "Æthertech",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-set-pulser-labs-091",
+      "category": "set",
+      "ko": "펄스식",
+      "en": "Pulser Labs",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-set-deep-rampart-092",
+      "category": "set",
+      "ko": "관문",
+      "en": "Deep Rampart",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-set-eternal-xiranite-093",
+      "category": "set",
+      "ko": "식양의 숨결",
+      "en": "Eternal Xiranite",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-set-roving-msgr-094",
+      "category": "set",
+      "ko": "순행 전달자",
+      "en": "Roving MSGR",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-set-aburrey-s-legacy-095",
+      "category": "set",
+      "ko": "아부레이의 메아리",
+      "en": "Aburrey's Legacy",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-set-armored-msgr-096",
+      "category": "set",
+      "ko": "중장갑 전달자",
+      "en": "Armored MSGR",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-set-catastrophe-097",
+      "category": "set",
+      "ko": "재앙 방호",
+      "en": "Catastrophe",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-set-mordvolt-resistant-098",
+      "category": "set",
+      "ko": "침식 방호",
+      "en": "Mordvolt Resistant",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-set-mordvolt-insulation-099",
+      "category": "set",
+      "ko": "침식 차단",
+      "en": "Mordvolt Insulation",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-set-aic-heavy-100",
+      "category": "set",
+      "ko": "통합 중량형 모델",
+      "en": "AIC Heavy",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-set-aic-light-101",
+      "category": "set",
+      "ko": "통합 경량형 모델",
+      "en": "AIC Light",
+      "status": "prior-1.7-source"
+    },
+    {
+      "id": "legacy-equipment-eternal-xiranite-light-armor-102",
+      "category": "equipment",
+      "ko": "식양의 숨결 경량 방어구",
+      "en": "Eternal Xiranite Light Armor",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-equipment-eternal-xiranite-mod-armor-103",
+      "category": "equipment",
+      "ko": "식양의 숨결 개조 방어구",
+      "en": "Eternal Xiranite MOD Armor",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-equipment-eternal-xiranite-armor-104",
+      "category": "equipment",
+      "ko": "식양의 숨결 경장갑",
+      "en": "Eternal Xiranite Armor",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-equipment-eternal-xiranite-light-armor-t1-105",
+      "category": "equipment",
+      "ko": "식양의 숨결 경량 방어구 · I",
+      "en": "Eternal Xiranite Light Armor T1",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-equipment-eternal-xiranite-overalls-106",
+      "category": "equipment",
+      "ko": "식양의 숨결 방호복",
+      "en": "Eternal Xiranite Overalls",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-equipment-eternal-xiranite-wraps-107",
+      "category": "equipment",
+      "ko": "식양의 숨결 보호대",
+      "en": "Eternal Xiranite Wraps",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-equipment-eternal-xiranite-gloves-t1-108",
+      "category": "equipment",
+      "ko": "식양의 숨결 보호 장갑 · I",
+      "en": "Eternal Xiranite Gloves T1",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-equipment-eternal-xiranite-gloves-109",
+      "category": "equipment",
+      "ko": "식양의 숨결 보호 장갑",
+      "en": "Eternal Xiranite Gloves",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-equipment-eternal-xiranite-hands-110",
+      "category": "equipment",
+      "ko": "식양의 숨결 장갑",
+      "en": "Eternal Xiranite Hands",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-equipment-eternal-xiranite-channeling-gloves-111",
+      "category": "equipment",
+      "ko": "식양의 숨결 전도 보호 장갑",
+      "en": "Eternal Xiranite Channeling Gloves",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-equipment-eternal-xiranite-hvy-gauntlets-112",
+      "category": "equipment",
+      "ko": "식양의 숨결 중형 금속 장갑",
+      "en": "Eternal Xiranite HVY Gauntlets",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-equipment-eternal-xiranite-bracing-slab-113",
+      "category": "equipment",
+      "ko": "식양의 숨결 강화판",
+      "en": "Eternal Xiranite Bracing Slab",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-equipment-eternal-xiranite-power-core-114",
+      "category": "equipment",
+      "ko": "식양의 숨결 충전 코어",
+      "en": "Eternal Xiranite Power Core",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-equipment-eternal-xiranite-power-core-t1-115",
+      "category": "equipment",
+      "ko": "식양의 숨결 충전 코어 · I",
+      "en": "Eternal Xiranite Power Core T1",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-equipment-eternal-xiranite-auxiliary-arm-116",
+      "category": "equipment",
+      "ko": "식양의 숨결 보조 어깨",
+      "en": "Eternal Xiranite Auxiliary Arm",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-equipment-eternal-xiranite-bracing-slab-t1-117",
+      "category": "equipment",
+      "ko": "식양의 숨결 강화판 · I",
+      "en": "Eternal Xiranite Bracing Slab T1",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-equipment-eternal-xiranite-heavy-slab-118",
+      "category": "equipment",
+      "ko": "식양의 숨결 중보호판",
+      "en": "Eternal Xiranite Heavy Slab",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-equipment-eternal-xiranite-rangefinder-119",
+      "category": "equipment",
+      "ko": "식양의 숨결 거리 측정기",
+      "en": "Eternal Xiranite Rangefinder",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-equipment-xiranflow-light-armor-120",
+      "category": "equipment",
+      "ko": "식양의 흐름 경갑",
+      "en": "Xiranflow Light Armor",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-equipment-xiranflow-gloves-121",
+      "category": "equipment",
+      "ko": "식양의 흐름 보호 장갑",
+      "en": "Xiranflow Gloves",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-equipment-xiranflow-baton-122",
+      "category": "equipment",
+      "ko": "식양의 흐름 단봉",
+      "en": "Xiranflow Baton",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-equipment-type-50-yinglung-heavy-armor-t2-123",
+      "category": "equipment",
+      "ko": "응룡 50식 중갑 · II",
+      "en": "Type 50 Yinglung Heavy Armor T2",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-equipment-type-50-yinglung-heavy-armor-t1-124",
+      "category": "equipment",
+      "ko": "응룡 50식 중갑 · I",
+      "en": "Type 50 Yinglung Heavy Armor T1",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-equipment-type-50-yinglung-heavy-armor-125",
+      "category": "equipment",
+      "ko": "응룡 50식 중갑",
+      "en": "Type 50 Yinglung Heavy Armor",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-equipment-type-50-yinglung-light-armor-126",
+      "category": "equipment",
+      "ko": "응룡 50식 경갑",
+      "en": "Type 50 Yinglung Light Armor",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-equipment-type-50-yinglung-soft-armor-127",
+      "category": "equipment",
+      "ko": "응룡 50식 연갑",
+      "en": "Type 50 Yinglung Soft Armor",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-equipment-type-50-yinglung-gloves-t1-128",
+      "category": "equipment",
+      "ko": "응룡 50식 보호 장갑 · I",
+      "en": "Type 50 Yinglung Gloves T1",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-equipment-type-50-yinglung-hands-ppe-129",
+      "category": "equipment",
+      "ko": "응룡 50식 장갑",
+      "en": "Type 50 Yinglung Hands PPE",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-equipment-type-50-yinglung-gloves-130",
+      "category": "equipment",
+      "ko": "응룡 50식 보호 장갑",
+      "en": "Type 50 Yinglung Gloves",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-equipment-type-50-yinglung-beacon-131",
+      "category": "equipment",
+      "ko": "응룡 50식 신호기",
+      "en": "Type 50 Yinglung Beacon",
+      "status": "current-1.7-catalog"
+    },
+    {
+      "id": "legacy-equipment-type-50-yinglung-knife-132",
+      "category": "equipment",
+      "ko": "응룡 50식 단검",
+      "en": "Type 50 Yinglung Knife",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-equipment-type-50-yinglung-radar-133",
+      "category": "equipment",
+      "ko": "응룡 50식 탐지기",
+      "en": "Type 50 Yinglung Radar",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-equipment-type-50-yinglung-radar-t1-134",
+      "category": "equipment",
+      "ko": "응룡 50식 탐지기 · I",
+      "en": "Type 50 Yinglung Radar T1",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-equipment-type-50-yinglung-radar-t2-135",
+      "category": "equipment",
+      "ko": "응룡 50식 탐지기 · II",
+      "en": "Type 50 Yinglung Radar T2",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-equipment-type-50-yinglung-knife-t1-136",
+      "category": "equipment",
+      "ko": "응룡 50식 단검 · I",
+      "en": "Type 50 Yinglung Knife T1",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-content-echoes-of-war-137",
+      "category": "content",
+      "ko": "전쟁의 메아리",
+      "en": "Echoes of War",
+      "status": "latest-unverified"
+    },
+    {
+      "id": "legacy-content-contingency-contract-138",
+      "category": "content",
+      "ko": "위기 협약",
+      "en": "Contingency Contract",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-content-contingency-contract-indigo-experimental-operation-139",
+      "category": "content",
+      "ko": "위기 협약 · 잿빛 실험 작전",
+      "en": "Contingency Contract: Indigo Experimental Operation",
+      "status": "latest-unverified"
+    },
+    {
+      "id": "legacy-content-umbral-monument-140",
+      "category": "content",
+      "ko": "그림자 이정표",
+      "en": "Umbral Monument",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-content-murmurs-of-the-deep-forest-141",
+      "category": "content",
+      "ko": "깊은 숲의 잠꼬대",
+      "en": "Murmurs of the Deep Forest",
+      "status": "latest-unverified"
+    },
+    {
+      "id": "legacy-content-delver-of-the-cryptic-142",
+      "category": "content",
+      "ko": "숨겨진 구역의 여행자",
+      "en": "Delver of the Cryptic",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-content-contingency-readiness-143",
+      "category": "content",
+      "ko": "위기 대응 준비",
+      "en": "Contingency Readiness",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-content-sanity-supply-144",
+      "category": "content",
+      "ko": "이성 보급",
+      "en": "Sanity Supply",
+      "status": "client-2026-06-22"
+    },
+    {
+      "id": "legacy-content-arena-of-games-145",
+      "category": "content",
+      "ko": "다채로운 연무",
+      "en": "Arena of Games",
+      "status": "latest-unverified"
+    },
+    {
+      "id": "legacy-content-carly-s-verdant-anthology-146",
+      "category": "content",
+      "ko": "칼리의 꽃과 풀 동화",
+      "en": "Carly's Verdant Anthology",
+      "status": "latest-unverified"
+    },
+    {
+      "id": "talosite",
+      "category": "currency",
+      "ko": "유령수정",
+      "en": "Talosite",
+      "status": "latest-unverified"
+    },
+    {
+      "id": "contingency-contract",
+      "category": "content",
+      "ko": "위기협약",
+      "en": "Contingency Contract",
+      "status": "latest-unverified"
+    }
+  ],
+  "newImages": [
+    "wiki-item-t-cuprium",
+    "wiki-item-t-cuprium-part",
+    "wiki-item-aic-flour",
+    "wiki-item-aic-luminarite",
+    "wiki-item-aic-turbidarite",
+    "wiki-item-aic-equprium",
+    "wiki-item-aic-equiranite",
+    "wiki-item-aic-cupkg-luminarite-component",
+    "wiki-item-aic-cupkg-heavy-ic",
+    "wiki-item-aic-ground-pepper",
+    "wiki-item-aic-starch",
+    "wiki-item-aic-sugar",
+    "wiki-item-aic-seed-oil",
+    "wiki-item-aic-spice-mix-130",
+    "wiki-item-aic-bumper-speed",
+    "wiki-item-aic-bumper-supreme",
+    "wiki-item-aic-pingtuber-leaf-powder",
+    "wiki-item-aic-ballpea-pod-powder",
+    "wiki-item-aic-cuprium-canister",
+    "wiki-item-aic-hc-wuling-battery",
+    "wiki-item-aic-proto-cuprium-frame",
+    "wiki-item-aic-proto-xiran-cuprium-frame",
+    "wiki-item-aic-xiranite-chubby-lung",
+    "wiki-item-aic-heavy-xiranite-chubby-lung",
+    "wiki-item-aic-proto-xiranite",
+    "wiki-item-aic-proto-heavy-xiranite",
+    "archive-enemy-acid-originium-slug"
+  ],
+  "currentCatalogCount": 56,
+  "missingImages": 172,
+  "categoryCounts": {
+    "class": 11,
+    "content": 12,
+    "currency": 25,
+    "enemy": 95,
+    "equipment": 250,
+    "essence": 20,
+    "facility": 141,
+    "growth": 101,
+    "industry": 3,
+    "item": 343,
+    "lore": 4,
+    "material": 225,
+    "medal": 115,
+    "operator": 36,
+    "recipe": 225,
+    "recruitment": 24,
+    "region": 5,
+    "resource": 54,
+    "set": 24,
+    "shop": 1,
+    "story": 110,
+    "weapon": 86
+  }
+}

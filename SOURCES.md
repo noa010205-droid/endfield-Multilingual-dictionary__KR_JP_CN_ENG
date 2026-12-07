@@ -109,3 +109,13 @@ Talos Wiki Item 안내 페이지는 Under Construction 상태이며 항목별 �
 ## Build 18
 - https://warfarin.wiki/kr/gear · /jp/gear · /cn/gear · /en/gear : 동일 색인 번호 266, 269–273, 286–291, 306–308 대응.
 - https://endfield.gryphline.com/ko-kr/news/0740 : 심연을 건너는 자 공식 명칭. 절망은 사용자 지정 검색 별칭.
+
+### Build 20 sources
+- Warfarin Wiki v1.7, 2026-11-25: https://warfarin.wiki/kr/operators, /jp/operators, /cn/operators, /en/operators; similarly /kr/gear, /jp/gear, /cn/gear, /en/gear. Corresponding numbered entries checked for operators and selected gear groups.
+- EndfieldTools EF 1.7 item and enemy pages: https://endfieldtools.dev/items/ and https://endfieldtools.dev/enemies/; direct image URLs recorded in `scripts/latest-verified-images.json`.
+- Cuprium Ore category: https://endfieldtools.dev/items/cuprium-ore/ and https://endfield.wiki.gg/wiki/Module:Item/Naturals.
+- User-provided 2026-06-22 client localization: https://github.com/3aKHP/EndFieldGameData. Exact matches are historical, not confirmation of current live names.
+
+### Build 21 catalog expansion
+- Requested official pages: https://wiki.skport.com/endfield/catalog?mainTypeId=1&subTypeId=4&filterIds=&header=0 and https://wiki.skport.com/endfield/catalog?mainTypeId=1&subTypeId=6&filterIds=&header=0 (dynamic lists inaccessible).
+- Warfarin Wiki v1.7: https://warfarin.wiki/kr/gear and https://warfarin.wiki/kr/items, plus corresponding EN/JP/CN localized lists. Matched IDs and exact names are retained in `scripts/current-*-1.7.tsv` and `scripts/current-catalog-ids.json`. Image URLs based on confirmed game IDs are candidates until individually loaded.

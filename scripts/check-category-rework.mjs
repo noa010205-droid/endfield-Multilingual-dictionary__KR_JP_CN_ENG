@@ -8,12 +8,15 @@ const slice=(a,b)=>app.slice(app.indexOf(a),app.indexOf(b));
 const node=()=>({children:[],value:'',append(...n){this.children.push(...n)},replaceChildren(){this.children=[]},setAttribute(){}});
 const elCategory=node(),elCategoryTabs=node(),elComplete={checked:false},el={query:{value:''}};
 const ctx=vm.createContext({rows,languages,t,categoryName,elCategory,elCategoryTabs,elComplete,el,ui:()=> 'ko',state:{rows,page:1},storage:{get:(k,d)=>d,set(){}},document:{createElement:node},$:node});
-vm.runInContext(slice('const mainGroups=','const state=') .split('let mainCategory=')[0]+"\nlet mainCategory='all';"+slice('const clean=','const pronunciationVisible=')+slice('function searchScore','function makeCopyCell')+slice('function renderCatalogGroups','function apply()'),ctx);
+vm.runInContext(slice('const mainGroups=','const state=') .split('let mainCategory=')[0]+"\nlet mainCategory='all';"+slice('const clean=','const pronunciationVisible=')+slice('function resetEmptySearchScope','function makeCopyCell')+slice('function renderCatalogGroups','function apply()'),ctx);
 const run=s=>vm.runInContext(s,ctx);
 for(const [q,term,n] of [['절망','심연을 건너는 자',15],['절망 장갑','심연을 건너는 자 장갑',1],['탈로사이트','유령수정',1],['암관','매립형 파이프 입구',4],['매립형입구','매립형 파이프 입구',1]]){
  el.query.value=q;elCategory.value='all';const results=run('matching()');assert(results.length>=n);assert(results.some(r=>r.names.ko.includes(term)));console.log(q,results.length);
 }
 el.query.value='';run("mainCategory='other';renderCatalogGroups()");assert.deepEqual(elCategory.children.filter(n=>n.label).map(n=>n.label),['장비·육성','공장·제작','아이템·재화','임무·콘텐츠']);
-for(const [id,n] of [['equipment',250],['group:gear',309],['group:factory',776],['group:goods',365],['group:world',243]]){elCategory.value=id;assert.equal(run('matching().length'),n);}
+for(const id of ['equipment','essence','growth','resource','region','group:gear','group:factory','group:goods','group:world']){elCategory.value=id;assert.equal(run('matching().length'),run(`rows.filter(r=>groupOf(r)==='other'&&categoryMatch(r,${JSON.stringify(id)})).length`));assert(run('matching().length')>0);}
+assert(rows.filter(r=>r.names.en==='Cuprium Ore').every(r=>r.category==='resource'));assert(rows.filter(r=>r.names.en==='Originium Ore').every(r=>r.category==='resource'));
 elCategory.value='equipment';el.query.value='절망';assert.equal(run('matching().length'),15);
+for(const [q,en] of [['적동 명양부품','CuPKG Luminarite Component'],['CuPKG Luminarite Component','CuPKG Luminarite Component'],['명형 식양','Luminarite'],['Luminarite','Luminarite'],['Frontiers HVY Steel Plate','Frontiers HVY Steel Plate']]){run("mainCategory='all'");elCategory.value='all';el.query.value=q;assert(run('matching()').some(r=>r.names.en===en));console.log('PASS',q);}
+run("mainCategory='operator'");elCategory.value='all';el.query.value='명형 식양';assert.equal(run('matching().length'),0);run('resetEmptySearchScope()');assert(run('matching()').some(r=>r.names.en==='Luminarite'));assert.equal(run('mainCategory'),'all');console.log('PASS: empty filtered search expands to all');
 console.log('PASS: actual application search, grouped options and category filtering (DOM stub)');

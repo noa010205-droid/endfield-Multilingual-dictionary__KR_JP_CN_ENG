@@ -1,0 +1,35 @@
+index	ko	ja	zh	en
+207	수증기	水蒸気	水蒸气	Aquagen
+208	기체 산성	酸性ガス	酸气	Acridgen
+209	기체 중식양	重息壌ガス	重息壤气	Heavy Xiragen
+210	기체 적동	赤銅ガス	气态赤铜	Cuprium Gas
+211	기체 혁동	緋銅ガス	气态赫铜	Hetonite Gas
+212	기체 작동	焔銅ガス	气态灼铜	Pyrrolite Gas
+213	기체 형동	衡銅ガス	气态衡铜	Equprium Gas
+214	기체 형식양	衡息壌ガス	气态衡息壤	Equiragen
+215	탁한 기체 휘동	輝銅ガス・濁	浊型辉铜气	Turbid Lucidolite Gas
+216	맑은 기체 휘동	輝銅ガス・清	清型辉铜气	Clean Lucidolite Gas
+227	작동 조각	焔銅塊	灼铜块	Pyrrolite
+228	명형 적동	赤銅・明	明状赤铜	L-Cuprium
+229	회형 적동	赤銅・晦	晦状赤铜	T-Cuprium
+230	형동	衡銅	衡铜	Equprium
+231	휘동	輝銅	辉铜	Lucidolite
+237	명형 식양	息壌・明	明状息壤	Luminarite
+238	회형 식양	息壌・晦	晦状息壤	Turbidarite
+239	형식양	衡息壌	衡息壤	Equiranite
+270	작동 부품	焔銅部品	灼铜零件	Pyrrolite Part
+271	명형 적동 부품	赤銅部品・明	明状赤铜零件	L-Cuprium Part
+272	회형 적동 부품	赤銅部品・晦	晦状赤铜零件	T-Cuprium Part
+273	휘동 부품	輝銅部品	辉铜零件	Lucidolite Part
+280	작동 장비 부품	焔銅装備部品	灼铜装备原件	Pyrrolite Component
+287	분리 필터	分離コア	分离芯	Separator Core
+288	적동 명양 부품	銅封明壌部品	铜封明壤元件	CuPKG Luminarite Component
+289	적동 중장갑 부품	銅封重モジュール	铜封重装组件	CuPKG Heavy IC
+290	휘동 에너지 블록	輝銅エネルギーブロック	辉铜能量块	Lucidolite Energy Brick
+299	실험용 드래곤 버블 외피	実験用龍泡泡シェル	实验龙泡泡外壳	Proto Chubby Lung Shell
+302	실험용 드래곤 버블 중외피	実験用龍泡泡ヘビーシェル	实验龙泡泡重壳	Proto Chubby Lung Heavy Shell
+303	실험용 기체 식양 구리	実験用息壌銅ガス	实验息壤铜气	Proto Xiran-Cuprium Gas
+304	실험용 식양 구리 덩어리	実験用息壌銅塊	实验息壤铜锭	Proto Xiran-Cuprium Material
+305	실험용 식양 구리 부품	実験用息壌銅部品	实验息壤铜零件	Proto Xiran-Cuprium Part
+317	포만 사료	満腹飼料	饱食饲料	Yummy Feed
+318	복합 포만 사료	複合満腹飼料	双效饱食饲料	Double-Yummy Feed

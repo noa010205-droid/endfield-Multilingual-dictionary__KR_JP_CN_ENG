@@ -31,18 +31,18 @@
       "complete": 11
     },
     "content": {
-      "total": 11,
+      "total": 12,
       "images": 0,
-      "complete": 11
+      "complete": 12
     },
     "currency": {
-      "total": 23,
-      "images": 21,
-      "complete": 23
+      "total": 25,
+      "images": 23,
+      "complete": 25
     },
     "enemy": {
       "total": 95,
-      "images": 0,
+      "images": 1,
       "complete": 95
     },
     "equipment": {
@@ -50,30 +50,40 @@
       "images": 250,
       "complete": 250
     },
+    "essence": {
+      "total": 20,
+      "images": 19,
+      "complete": 20
+    },
     "facility": {
-      "total": 217,
-      "images": 208,
-      "complete": 217
+      "total": 141,
+      "images": 131,
+      "complete": 141
+    },
+    "growth": {
+      "total": 101,
+      "images": 101,
+      "complete": 101
     },
     "industry": {
-      "total": 16,
-      "images": 4,
-      "complete": 16
+      "total": 3,
+      "images": 0,
+      "complete": 3
     },
     "item": {
-      "total": 342,
+      "total": 343,
       "images": 342,
-      "complete": 342
+      "complete": 343
     },
     "lore": {
-      "total": 7,
+      "total": 4,
       "images": 0,
-      "complete": 7
+      "complete": 4
     },
     "material": {
-      "total": 362,
-      "images": 333,
-      "complete": 362
+      "total": 225,
+      "images": 222,
+      "complete": 225
     },
     "medal": {
       "total": 115,
@@ -86,24 +96,34 @@
       "complete": 36
     },
     "recipe": {
-      "total": 146,
-      "images": 146,
-      "complete": 146
+      "total": 225,
+      "images": 224,
+      "complete": 225
     },
     "recruitment": {
       "total": 24,
       "images": 22,
       "complete": 24
     },
+    "region": {
+      "total": 5,
+      "images": 0,
+      "complete": 5
+    },
     "resource": {
-      "total": 35,
-      "images": 35,
-      "complete": 35
+      "total": 54,
+      "images": 53,
+      "complete": 54
     },
     "set": {
       "total": 24,
       "images": 24,
       "complete": 24
+    },
+    "shop": {
+      "total": 1,
+      "images": 0,
+      "complete": 1
     },
     "story": {
       "total": 110,
@@ -117,6 +137,6 @@
     }
   },
   "missingLocaleRows": 0,
-  "missingImageRows": 199,
+  "missingImageRows": 172,
   "notes": "Image candidate URLs do not guarantee HTTP availability. SKPORT dynamic list not readable. 112 Warfarin facility names matched; no direct SKPORT completeness claim."
 }
