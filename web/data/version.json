@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.07.14",
+  "version": "2026.12.07.15",
   "gameVersion": "1.7",
   "updated": "2026-12-07",
   "count": 1895,
@@ -7,5 +7,5 @@
   "clientExport": "2026-06-22",
   "clientItemIds": 2348,
   "clientNameGroups": 1616,
-  "thumbnailCandidates": 1618
+  "thumbnailCandidates": 1696
 }

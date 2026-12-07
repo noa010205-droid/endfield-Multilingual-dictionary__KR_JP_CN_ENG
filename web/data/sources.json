@@ -103,5 +103,15 @@
     "name": "Endfield Talos Wiki — In Other Languages",
     "url": "https://endfield.wiki.gg/wiki/Category:AIC_Products",
     "license": "Community reference; localized names only."
+  },
+  "official-rename-1.6": {
+    "name": "GRYPHLINE — 단청도 업데이트 공식 명칭 변경",
+    "url": "https://endfield.gryphline.com/ko-kr/news/9560",
+    "license": "Official notice; Korean conduit name updated."
+  },
+  "warfarin-facilities": {
+    "name": "Warfarin Wiki v1.7 — facility catalog / game assets © GRYPHLINE",
+    "url": "https://warfarin.wiki/kr/facilities",
+    "license": "Fan wiki; 112 listed names checked against dictionary English/Korean; building IDs from individual pages. Some image URLs are candidates following verified CDN pattern, not individually tested."
   }
 }

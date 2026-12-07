@@ -89,3 +89,10 @@ Talos Wiki Item 안내 페이지는 Under Construction 상태이며 항목별 �
 - npm run build:data 및 npm run check 통과. 실제 브라우저 로컬 접속은 실행 환경 관리자 제한으로 실패; 브라우저 UI와 외부 이미지 응답 전체는 미검증.
 - 요청 원본 URL: https://wiki.skport.com/endfield/catalog?mainTypeId=1&subTypeId=5&filterIds=&header=0 / https://wiki.skport.com/endfield/catalog?mainTypeId=1&subTypeId=3&filterIds=&header=0 / https://wiki.skport.com/endfield/catalog?mainTypeId=1&subTypeId=2&filterIds=&header=0 / https://wiki.skport.com/endfield/catalog?mainTypeId=1&subTypeId=16&filterIds=&header=0
 - 실제 보완 출처: https://wiki.nuts.fan/endfield/languages/ (ko/ja/zh) 및 https://endfield.wiki.gg/wiki/Category:AIC_Products 의 개별 문서.
+
+## Build 15 도감 재검토
+- 요청 도감: https://wiki.skport.com/endfield/catalog?mainTypeId=1&subTypeId=6&filterIds=&header=0 및 https://wiki.skport.com/endfield/catalog?mainTypeId=1&subTypeId=5&filterIds=&header=0 (동적 목록 직접 추출 불가).
+- 개별 장비 이미지: https://endfieldtools.dev/equipment/ 및 개별 세트 페이지. 누락 15개 이미지 주소 직접 확인.
+- 설비 명칭 및 건물 이미지 ID: https://warfarin.wiki/ 및 https://static.warfarin.wiki/ . 목록 112개 영문명을 대조했고 이미지 경로는 일부만 직접 확인.
+- 공식 한국어 업데이트 안내에서 암관 → 매립형 파이프 명칭 변경 확인. 이름 변경 전 검색 별칭 보존. 기계 번역 없음.
+- 실제 매핑 자료: scripts/review-image-map.json, scripts/facility-review-names.json. 이미지 후보의 확인 여부 및 출처는 매핑 자료에 기록.

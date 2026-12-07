@@ -137,3 +137,10 @@
 - npm run build:data 및 npm run check 통과. 실제 브라우저 로컬 접속은 실행 환경 관리자 제한으로 실패; 브라우저 UI와 외부 이미지 응답 전체는 미검증.
 - 요청 원본 URL: https://wiki.skport.com/endfield/catalog?mainTypeId=1&subTypeId=5&filterIds=&header=0 / https://wiki.skport.com/endfield/catalog?mainTypeId=1&subTypeId=3&filterIds=&header=0 / https://wiki.skport.com/endfield/catalog?mainTypeId=1&subTypeId=2&filterIds=&header=0 / https://wiki.skport.com/endfield/catalog?mainTypeId=1&subTypeId=16&filterIds=&header=0
 - 실제 보완 출처: https://wiki.nuts.fan/endfield/languages/ (ko/ja/zh) 및 https://endfield.wiki.gg/wiki/Category:AIC_Products 의 개별 문서.
+
+## 2026-12-07 도감 재검토 (build 15)
+- 기존 1,895개 및 원본 2,348개 ID 유지. 기존 장비 235개 중 누락된 15개 이미지의 직접 주소를 확인하고 추가. 24개 장비 세트에 대표 장비 이미지 후보 추가(세트 전체 이미지 아님).
+- 최신 설비 대조 목록 112개 모두 기존 항목과 대응. 암관 입구/출구 및 다중형 4개를 최신 매립형 파이프 표기로 변경하고 이전 표기는 검색 별칭으로 유지. 설비 이미지 주소 후보 43개 보완, 기존 설비 217개 중 208개에 이미지 후보 보유.
+- 전체 / 오퍼레이터 / 무기 / 위협 / 기타 탭, 기타 하위 분류 선택 추가. 기존 즐겨찾기 ID와 상세 분류 유지.
+- 이미지 후보 총 1,696개. 모든 외부 이미지의 실제 응답은 검증되지 않았으며 SKPORT 동적 목록 직접 추출도 불가. 미확인 이미지/언어는 scripts/unresolved-images.tsv 및 scripts/unresolved-locales.tsv 참고.
+- npm run build:data 및 npm run check 통과. Chromium 실제 접속은 관리자 제한으로 실패.

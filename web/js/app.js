@@ -11,7 +11,11 @@ const el={
  footer:$('#footer'),toast:$('#toast'),dialog:$('#entry-detail'),detail:$('#detail-content')
 };
 const labels=['ko','ja','zh','en'];
-const elCategory=$('#category-filter'),elComplete=$('#complete-filter');
+const elCategory=$('#category-filter'),elComplete=$('#complete-filter'),elCategoryTabs=$('#category-tabs');
+const mainGroups=['all','operator','weapon','enemy','other'];
+const groupOf=r=>['operator','weapon','enemy','boss'].includes(r.category)?(r.category==='boss'?'enemy':r.category):'other';
+let mainCategory=storage.get('mainCatalogCategory','all');
+if(!mainGroups.includes(mainCategory))mainCategory='all';
 elComplete.checked=storage.get('completeOnly',false);
 elCategory.addEventListener('change',()=>{storage.set('catalogCategory',elCategory.value);state.page=1;renderResults();});
 elComplete.addEventListener('change',()=>{storage.set('completeOnly',elComplete.checked);state.page=1;renderResults();});
@@ -52,7 +56,7 @@ function searchScore(row,q){
 function matching(){
  const q=clean(el.query.value);
  return state.rows.map((row,index)=>({row,index,score:q?searchScore(row,q):1}))
-  .filter(x=>x.score && (elCategory.value==='all'||x.row.category===elCategory.value) && (!elComplete.checked||labels.every(l=>x.row.names?.[l]?.trim())))
+  .filter(x=>x.score && (mainCategory==='all'||groupOf(x.row)===mainCategory) && (elCategory.value==='all'||x.row.category===elCategory.value) && (!elComplete.checked||labels.every(l=>x.row.names?.[l]?.trim())))
   .sort((a,b)=>b.score-a.score||a.index-b.index).map(x=>x.row);
 }
 function makeCopyCell(row,lang,primary){
@@ -165,9 +169,17 @@ function showDetails(row){
  el.detail.append(list);
  const sources=document.createElement('div');sources.className='detail-sources';
  for(const id of row.sources||[]){const ref=window.endfieldSources?.[id];if(!ref)continue;const a=document.createElement('a');a.href=ref.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=ref.name;sources.append(a,document.createTextNode(' '));}
- if(row.thumbnail){const a=document.createElement('a');a.href='https://endfieldtools.dev/';a.target='_blank';a.rel='noopener noreferrer';a.textContent='Images: EndfieldTools.DEV / © GRYPHLINE';sources.append(a);}
+ if(row.thumbnail){const a=document.createElement('a');const war=row.thumbnail.source==='warfarin-facilities';a.href=war?'https://warfarin.wiki/kr/facilities':'https://endfieldtools.dev/';a.target='_blank';a.rel='noopener noreferrer';a.textContent=(war?'Images: Warfarin Wiki':'Images: EndfieldTools.DEV')+' / © GRYPHLINE';sources.append(a);if(row.thumbnail.representative)add(({ko:'이미지',ja:'画像',zh:'图片',en:'Image'})[ui()],({ko:'세트 대표 장비',ja:'セットの代表装備',zh:'套装代表装备',en:'Representative set piece'})[ui()]);}
  if(sources.childElementCount)el.detail.append(sources);
  el.dialog.showModal();
+}
+function renderCatalogGroups(){
+ const lang=ui();elCategoryTabs.replaceChildren();elCategoryTabs.setAttribute('aria-label',t(lang,'categories'));
+ for(const id of mainGroups){const b=document.createElement('button');b.type='button';b.textContent=(id==='all'?t(lang,'allCat'):categoryName(lang,id))+' ('+state.rows.filter(r=>id==='all'||groupOf(r)===id).length+')';b.setAttribute('aria-pressed',String(mainCategory===id));b.onclick=()=>{mainCategory=id;storage.set('mainCatalogCategory',id);storage.set('catalogCategory','all');state.page=1;renderCatalogGroups();renderResults();};elCategoryTabs.append(b);}
+ const categories=[...new Set(state.rows.filter(r=>groupOf(r)==='other').map(r=>r.category))].sort((a,b)=>categoryName(lang,a).localeCompare(categoryName(lang,b),lang));
+ elCategory.replaceChildren();for(const id of ['all',...categories]){const option=document.createElement('option');option.value=id;option.textContent=id==='all'?t(lang,'allCat'):categoryName(lang,id);elCategory.append(option);}
+ elCategory.value=mainCategory==='other'?storage.get('catalogCategory','all'):'all';if(!elCategory.value)elCategory.value='all';
+ elCategory.hidden=mainCategory!=='other';$('#subcategory-label').hidden=mainCategory!=='other';
 }
 function apply(){
  const lang=ui();document.documentElement.lang=lang==='zh'?'zh-Hans':lang;
@@ -183,9 +195,7 @@ function apply(){
   const b=document.createElement('button');b.type='button';b.textContent=t(lang,key);b.setAttribute('aria-current',state.tab===id?'page':'false');b.onclick=()=>switchTab(id);el.tabs.append(b);
  }
  el.dictionary.hidden=state.tab!=='dictionary';el.settings.hidden=state.tab!=='settings';
- const categories=[...new Set(state.rows.map(r=>r.category))].sort((a,b)=>categoryName(lang,a).localeCompare(categoryName(lang,b),lang));
- elCategory.replaceChildren();for(const id of ['all',...categories]){const option=document.createElement('option');option.value=id;option.textContent=id==='all'?t(lang,'all'):categoryName(lang,id);elCategory.append(option);}
- elCategory.value=storage.get('catalogCategory','all');if(!elCategory.value)elCategory.value='all';
+ renderCatalogGroups();
  $('#complete-label').textContent=({ko:'4개 언어 확인 항목만',ja:'4言語の名称が揃った項目のみ',zh:'仅显示四种语言齐全的条目',en:'Only entries with all four languages'})[lang];
  renderColumns();renderResults();renderHistory();
  renderFooter(el.footer,lang);

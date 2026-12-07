@@ -2727,7 +2727,8 @@
       "legacy-glossary",
       "talos-wiki-facilities",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -2765,14 +2766,15 @@
     "category": "facility",
     "subcategory": null,
     "names": {
-      "ko": "암관 입구",
+      "ko": "매립형 파이프 입구",
       "ja": "地下配管（入）",
       "zh": "暗管入口",
       "en": "Conduit Inlet"
     },
     "aliases": {
       "ko": [
-        "매립형 파이프 입구"
+        "매립형 파이프 입구",
+        "암관 입구"
       ],
       "ja": [],
       "zh": [],
@@ -2782,11 +2784,13 @@
       "legacy-glossary",
       "talos-wiki-facilities",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "official-rename-1.6",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
+      "ko": "wiki",
       "ja": "client",
       "zh": "client",
       "en": "client"
@@ -2806,13 +2810,15 @@
     "clientExport": "2026-06-22",
     "thumbnail": {
       "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_udpipe_loader_1.webp",
         "https://endfieldtools.dev/assets/images/endfield/itemicon/item_port_udpipe_loader_1.png",
         "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_port_udpipe_loader_1.png"
       ],
-      "source": "endfieldtools",
-      "match": "client-icon-id",
+      "source": "warfarin-facilities",
+      "match": "catalog-image-verified",
       "itemId": "item_port_udpipe_loader_1",
-      "iconId": "item_port_udpipe_loader_1"
+      "iconId": "item_port_udpipe_loader_1",
+      "buildingId": "udpipe_loader_1"
     }
   },
   {
@@ -2820,14 +2826,15 @@
     "category": "facility",
     "subcategory": null,
     "names": {
-      "ko": "암관 출구",
+      "ko": "매립형 파이프 출구",
       "ja": "地下配管（出）",
       "zh": "暗管出口",
       "en": "Conduit Outlet"
     },
     "aliases": {
       "ko": [
-        "매립형 파이프 출구"
+        "매립형 파이프 출구",
+        "암관 출구"
       ],
       "ja": [],
       "zh": [],
@@ -2837,11 +2844,13 @@
       "legacy-glossary",
       "talos-wiki-facilities",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "official-rename-1.6",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
+      "ko": "wiki",
       "ja": "client",
       "zh": "client",
       "en": "client"
@@ -2861,13 +2870,15 @@
     "clientExport": "2026-06-22",
     "thumbnail": {
       "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_udpipe_unloader_1.webp",
         "https://endfieldtools.dev/assets/images/endfield/itemicon/item_port_udpipe_unloader_1.png",
         "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_port_udpipe_unloader_1.png"
       ],
-      "source": "endfieldtools",
-      "match": "client-icon-id",
+      "source": "warfarin-facilities",
+      "match": "catalog-image-verified",
       "itemId": "item_port_udpipe_unloader_1",
-      "iconId": "item_port_udpipe_unloader_1"
+      "iconId": "item_port_udpipe_unloader_1",
+      "buildingId": "udpipe_unloader_1"
     }
   },
   {
@@ -2890,7 +2901,8 @@
       "legacy-glossary",
       "talos-wiki-facilities",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -2943,7 +2955,8 @@
       "legacy-glossary",
       "talos-wiki-facilities",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -3426,7 +3439,8 @@
     },
     "sources": [
       "legacy-glossary",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -3438,7 +3452,17 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "representative": true,
+      "representativeId": "client-item-item_equip_t4_suit_atb01_body_01",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_atb01_body_01.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_atb01_body_01.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "set-representative-name-match"
+    }
   },
   {
     "id": "legacy-set-type-50-yinglung-079",
@@ -3458,7 +3482,8 @@
     },
     "sources": [
       "legacy-glossary",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -3470,7 +3495,17 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "representative": true,
+      "representativeId": "legacy-equipment-type-50-yinglung-heavy-armor-t2-123",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_atk02_body_03.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_atk02_body_03.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "set-representative-name-match"
+    }
   },
   {
     "id": "legacy-set-bonekrusha-080",
@@ -3490,7 +3525,8 @@
     },
     "sources": [
       "legacy-glossary",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -3502,7 +3538,17 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "representative": true,
+      "representativeId": "client-item-item_equip_t4_suit_attri01_body_01",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_attri01_body_01.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_attri01_body_01.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "set-representative-name-match"
+    }
   },
   {
     "id": "legacy-set-tide-surge-081",
@@ -3522,7 +3568,8 @@
     },
     "sources": [
       "legacy-glossary",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -3534,7 +3581,17 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "representative": true,
+      "representativeId": "client-item-item_equip_t4_suit_burst01_hand_01",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_burst01_hand_01.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_burst01_hand_01.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "set-representative-name-match"
+    }
   },
   {
     "id": "legacy-set-qingbo-082",
@@ -3554,7 +3611,8 @@
     },
     "sources": [
       "legacy-glossary",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -3566,7 +3624,17 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "representative": true,
+      "representativeId": "client-item-item_equip_t4_suit_combo_cd01_body_01",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_combo_cd01_body_01.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_combo_cd01_body_01.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "set-representative-name-match"
+    }
   },
   {
     "id": "legacy-set-mi-security-083",
@@ -3586,7 +3654,8 @@
     },
     "sources": [
       "legacy-glossary",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -3598,7 +3667,17 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "representative": true,
+      "representativeId": "client-item-item_equip_t4_suit_criti01_body_01",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_criti01_body_01.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_criti01_body_01.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "set-representative-name-match"
+    }
   },
   {
     "id": "legacy-set-grizzled-edge-084",
@@ -3618,7 +3697,8 @@
     },
     "sources": [
       "legacy-glossary",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -3630,7 +3710,17 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "representative": true,
+      "representativeId": "client-item-item_equip_t4_suit_crush_fracture_body_01",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_crush_fracture_body_01.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_crush_fracture_body_01.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "set-representative-name-match"
+    }
   },
   {
     "id": "legacy-set-xiranflow-085",
@@ -3650,7 +3740,8 @@
     },
     "sources": [
       "legacy-glossary",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -3662,7 +3753,17 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "representative": true,
+      "representativeId": "legacy-equipment-xiranflow-light-armor-120",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_expend_spell01_body_02.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_expend_spell01_body_02.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "set-representative-name-match"
+    }
   },
   {
     "id": "legacy-set-hot-work-086",
@@ -3682,7 +3783,8 @@
     },
     "sources": [
       "legacy-glossary",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -3694,7 +3796,17 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "representative": true,
+      "representativeId": "client-item-item_equip_t4_suit_fire_natr01_body_01",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_fire_natr01_body_01.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_fire_natr01_body_01.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "set-representative-name-match"
+    }
   },
   {
     "id": "legacy-set-aic-fieldwork-087",
@@ -3714,7 +3826,8 @@
     },
     "sources": [
       "legacy-glossary",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -3726,7 +3839,16 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "representative": true,
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_parts_wuling00_body_01.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_parts_wuling00_body_01.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "set-representative-verified"
+    }
   },
   {
     "id": "legacy-set-lynx-088",
@@ -3746,7 +3868,8 @@
     },
     "sources": [
       "legacy-glossary",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -3758,7 +3881,17 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "representative": true,
+      "representativeId": "client-item-item_equip_t4_suit_heal01_body_01",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_heal01_body_01.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_heal01_body_01.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "set-representative-name-match"
+    }
   },
   {
     "id": "legacy-set-swordmancer-089",
@@ -3778,7 +3911,8 @@
     },
     "sources": [
       "legacy-glossary",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -3790,7 +3924,17 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "representative": true,
+      "representativeId": "client-item-item_equip_t4_suit_phy01_body_01",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_phy01_body_01.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_phy01_body_01.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "set-representative-name-match"
+    }
   },
   {
     "id": "legacy-set-thertech-090",
@@ -3810,7 +3954,8 @@
     },
     "sources": [
       "legacy-glossary",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -3822,7 +3967,17 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "representative": true,
+      "representativeId": "client-item-item_equip_t4_suit_poise01_body_01",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_poise01_body_01.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_poise01_body_01.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "set-representative-name-match"
+    }
   },
   {
     "id": "legacy-set-pulser-labs-091",
@@ -3842,7 +3997,8 @@
     },
     "sources": [
       "legacy-glossary",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -3854,7 +4010,17 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "representative": true,
+      "representativeId": "client-item-item_equip_t4_suit_pulse_cryst01_body_01",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_pulse_cryst01_body_01.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_pulse_cryst01_body_01.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "set-representative-name-match"
+    }
   },
   {
     "id": "legacy-set-deep-rampart-092",
@@ -3874,7 +4040,8 @@
     },
     "sources": [
       "legacy-glossary",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -3886,7 +4053,16 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "representative": true,
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_spellburst_body_01.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_spellburst_body_01.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "set-representative-verified"
+    }
   },
   {
     "id": "legacy-set-eternal-xiranite-093",
@@ -3906,7 +4082,8 @@
     },
     "sources": [
       "legacy-glossary",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -3918,7 +4095,17 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "representative": true,
+      "representativeId": "legacy-equipment-eternal-xiranite-light-armor-102",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_usp02_body_03.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_usp02_body_03.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "set-representative-name-match"
+    }
   },
   {
     "id": "legacy-set-roving-msgr-094",
@@ -3938,7 +4125,8 @@
     },
     "sources": [
       "legacy-glossary",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -3950,7 +4138,17 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "representative": true,
+      "representativeId": "client-item-item_equip_t2_suit_agi01_body_01",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t2_suit_agi01_body_01.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t2_suit_agi01_body_01.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "set-representative-name-match"
+    }
   },
   {
     "id": "legacy-set-aburrey-s-legacy-095",
@@ -3970,7 +4168,8 @@
     },
     "sources": [
       "legacy-glossary",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -3982,7 +4181,16 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "representative": true,
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t3_suit_atk01_body_01.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t3_suit_atk01_body_01.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "set-representative-verified"
+    }
   },
   {
     "id": "legacy-set-armored-msgr-096",
@@ -4002,7 +4210,8 @@
     },
     "sources": [
       "legacy-glossary",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -4014,7 +4223,17 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "representative": true,
+      "representativeId": "client-item-item_equip_t2_suit_str01_body_01",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t2_suit_str01_body_01.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t2_suit_str01_body_01.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "set-representative-name-match"
+    }
   },
   {
     "id": "legacy-set-catastrophe-097",
@@ -4034,7 +4253,8 @@
     },
     "sources": [
       "legacy-glossary",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -4046,7 +4266,17 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "representative": true,
+      "representativeId": "client-item-item_equip_t3_suit_usp01_body_01",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t3_suit_usp01_body_01.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t3_suit_usp01_body_01.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "set-representative-name-match"
+    }
   },
   {
     "id": "legacy-set-mordvolt-resistant-098",
@@ -4066,7 +4296,8 @@
     },
     "sources": [
       "legacy-glossary",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -4078,7 +4309,17 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "representative": true,
+      "representativeId": "client-item-item_equip_t2_suit_will01_body_01",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t2_suit_will01_body_01.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t2_suit_will01_body_01.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "set-representative-name-match"
+    }
   },
   {
     "id": "legacy-set-mordvolt-insulation-099",
@@ -4098,7 +4339,8 @@
     },
     "sources": [
       "legacy-glossary",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -4110,7 +4352,17 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "representative": true,
+      "representativeId": "client-item-item_equip_t2_suit_wisd01_body_01",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t2_suit_wisd01_body_01.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t2_suit_wisd01_body_01.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "set-representative-name-match"
+    }
   },
   {
     "id": "legacy-set-aic-heavy-100",
@@ -4130,7 +4382,8 @@
     },
     "sources": [
       "legacy-glossary",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -4142,7 +4395,17 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "representative": true,
+      "representativeId": "client-item-item_equip_t1_suit_stragi01_body_01",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t1_suit_stragi01_body_01.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t1_suit_stragi01_body_01.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "set-representative-name-match"
+    }
   },
   {
     "id": "legacy-set-aic-light-101",
@@ -4162,7 +4425,8 @@
     },
     "sources": [
       "legacy-glossary",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -4174,7 +4438,17 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "representative": true,
+      "representativeId": "client-item-item_equip_t1_suit_wisdwill01_body_01",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t1_suit_wisdwill01_body_01.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t1_suit_wisdwill01_body_01.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "set-representative-name-match"
+    }
   },
   {
     "id": "legacy-equipment-eternal-xiranite-light-armor-102",
@@ -4193,7 +4467,8 @@
       "en": []
     },
     "sources": [
-      "legacy-glossary"
+      "legacy-glossary",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -4205,7 +4480,16 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_usp02_body_03",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_usp02_body_03.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_usp02_body_03.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "catalog-image-verified"
+    }
   },
   {
     "id": "legacy-equipment-eternal-xiranite-mod-armor-103",
@@ -4224,7 +4508,8 @@
       "en": []
     },
     "sources": [
-      "legacy-glossary"
+      "legacy-glossary",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -4236,7 +4521,16 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_usp02_body_06",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_usp02_body_06.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_usp02_body_06.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "catalog-image-verified"
+    }
   },
   {
     "id": "legacy-equipment-eternal-xiranite-armor-104",
@@ -4312,7 +4606,8 @@
       "en": []
     },
     "sources": [
-      "legacy-glossary"
+      "legacy-glossary",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -4324,7 +4619,16 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_usp02_body_04",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_usp02_body_04.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_usp02_body_04.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "catalog-image-verified"
+    }
   },
   {
     "id": "legacy-equipment-eternal-xiranite-overalls-106",
@@ -4343,7 +4647,8 @@
       "en": []
     },
     "sources": [
-      "legacy-glossary"
+      "legacy-glossary",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -4355,7 +4660,16 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_usp02_body_05",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_usp02_body_05.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_usp02_body_05.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "catalog-image-verified"
+    }
   },
   {
     "id": "legacy-equipment-eternal-xiranite-wraps-107",
@@ -4374,7 +4688,8 @@
       "en": []
     },
     "sources": [
-      "legacy-glossary"
+      "legacy-glossary",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -4386,7 +4701,16 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_usp02_hand_03",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_usp02_hand_03.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_usp02_hand_03.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "catalog-image-verified"
+    }
   },
   {
     "id": "legacy-equipment-eternal-xiranite-gloves-t1-108",
@@ -4519,7 +4843,8 @@
       "en": []
     },
     "sources": [
-      "legacy-glossary"
+      "legacy-glossary",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -4531,7 +4856,16 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_usp02_hand_04",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_usp02_hand_04.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_usp02_hand_04.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "catalog-image-verified"
+    }
   },
   {
     "id": "legacy-equipment-eternal-xiranite-channeling-gloves-111",
@@ -4550,7 +4884,8 @@
       "en": []
     },
     "sources": [
-      "legacy-glossary"
+      "legacy-glossary",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -4562,7 +4897,16 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_usp02_hand_05",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_usp02_hand_05.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_usp02_hand_05.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "catalog-image-verified"
+    }
   },
   {
     "id": "legacy-equipment-eternal-xiranite-hvy-gauntlets-112",
@@ -4581,7 +4925,8 @@
       "en": []
     },
     "sources": [
-      "legacy-glossary"
+      "legacy-glossary",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -4593,7 +4938,16 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_usp02_hand_06",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_usp02_hand_06.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_usp02_hand_06.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "catalog-image-verified"
+    }
   },
   {
     "id": "legacy-equipment-eternal-xiranite-bracing-slab-113",
@@ -4612,7 +4966,8 @@
       "en": []
     },
     "sources": [
-      "legacy-glossary"
+      "legacy-glossary",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -4624,7 +4979,16 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_usp02_edc_04",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_usp02_edc_04.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_usp02_edc_04.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "catalog-image-verified"
+    }
   },
   {
     "id": "legacy-equipment-eternal-xiranite-power-core-114",
@@ -4814,7 +5178,8 @@
       "en": []
     },
     "sources": [
-      "legacy-glossary"
+      "legacy-glossary",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -4826,7 +5191,16 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_usp02_edc_05",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_usp02_edc_05.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_usp02_edc_05.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "catalog-image-verified"
+    }
   },
   {
     "id": "legacy-equipment-eternal-xiranite-heavy-slab-118",
@@ -4845,7 +5219,8 @@
       "en": []
     },
     "sources": [
-      "legacy-glossary"
+      "legacy-glossary",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -4857,7 +5232,16 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_usp02_edc_06",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_usp02_edc_06.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_usp02_edc_06.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "catalog-image-verified"
+    }
   },
   {
     "id": "legacy-equipment-eternal-xiranite-rangefinder-119",
@@ -4876,7 +5260,8 @@
       "en": []
     },
     "sources": [
-      "legacy-glossary"
+      "legacy-glossary",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -4888,7 +5273,16 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_usp02_edc_07",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_usp02_edc_07.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_usp02_edc_07.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "catalog-image-verified"
+    }
   },
   {
     "id": "legacy-equipment-xiranflow-light-armor-120",
@@ -5306,7 +5700,8 @@
       "en": []
     },
     "sources": [
-      "legacy-glossary"
+      "legacy-glossary",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -5318,7 +5713,16 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_atk02_body_05",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_atk02_body_05.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_atk02_body_05.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "catalog-image-verified"
+    }
   },
   {
     "id": "legacy-equipment-type-50-yinglung-gloves-t1-128",
@@ -5394,7 +5798,8 @@
       "en": []
     },
     "sources": [
-      "legacy-glossary"
+      "legacy-glossary",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -5406,7 +5811,16 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_atk02_hand_03",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_atk02_hand_03.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_atk02_hand_03.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "catalog-image-verified"
+    }
   },
   {
     "id": "legacy-equipment-type-50-yinglung-gloves-130",
@@ -5482,7 +5896,8 @@
       "en": []
     },
     "sources": [
-      "legacy-glossary"
+      "legacy-glossary",
+      "endfieldtools-thumbnails"
     ],
     "official": false,
     "verified": {
@@ -5494,7 +5909,16 @@
     "glossary": false,
     "notes": "이전 수집 자료에서 유지한 용어입니다. 최신 인게임 표기와 4개 언어 명칭을 다시 확인해야 합니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "iconId": "item_equip_t4_suit_atk02_edc_06",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemicon/item_equip_t4_suit_atk02_edc_06.png",
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_equip_t4_suit_atk02_edc_06.png"
+      ],
+      "source": "endfieldtools-thumbnails",
+      "match": "catalog-image-verified"
+    }
   },
   {
     "id": "legacy-equipment-type-50-yinglung-knife-132",
@@ -6529,7 +6953,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "verified": {
       "ko": "client",
@@ -6624,7 +7049,8 @@
       "talos-wiki",
       "talos-wiki-facilities",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "verified": {
       "ko": "client",
@@ -6894,7 +7320,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -6906,7 +7333,16 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "mushman_1",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_port_mushman_1.png",
+        "https://static.warfarin.wiki/v5/buildingimage/image_mushman_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "catalog-image-verified"
+    }
   },
   {
     "id": "wiki-facility-forge-of-sweetness",
@@ -6926,7 +7362,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -6938,7 +7375,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "dg017oven_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_dg017oven_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-idol-pose-ad-stand",
@@ -6958,7 +7403,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -6970,7 +7416,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "display_stand_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_display_stand_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-morning-star-companion-type-figurine",
@@ -6990,7 +7444,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -7002,7 +7457,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "doll_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_doll_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-ribbon-voice-microphone",
@@ -7022,7 +7485,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -7034,7 +7498,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "microphone_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_microphone_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-acid-resistant-pump-mk-ii",
@@ -7055,7 +7527,8 @@
     "sources": [
       "talos-wiki-facilities",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -7107,7 +7580,8 @@
     "sources": [
       "talos-wiki-facilities",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -7160,7 +7634,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -7219,7 +7694,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -7276,7 +7752,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -7288,7 +7765,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "crystal_ball_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_crystal_ball_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-ballpea-plot",
@@ -7308,7 +7793,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -7320,7 +7806,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "soil_corp_bean_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_soil_corp_bean_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-beam-tower",
@@ -7342,7 +7836,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -7444,7 +7939,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -7456,7 +7952,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "magic_spawner_2",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_magic_spawner_2.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-buckflower-plot",
@@ -7479,7 +7983,8 @@
       "talos-wiki-item-pages",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -7536,7 +8041,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -7548,7 +8054,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "soil_corp_cabbage_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_soil_corp_cabbage_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-cabbage-plot-a",
@@ -7603,7 +8117,8 @@
     "sources": [
       "talos-wiki-facilities",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -7655,7 +8170,8 @@
     "sources": [
       "talos-wiki-facilities",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -7708,7 +8224,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -7752,14 +8269,15 @@
     "category": "facility",
     "subcategory": null,
     "names": {
-      "ko": "다중 암관 입구",
+      "ko": "다중 매립형 파이프 입구",
       "ja": "多口地下配管（入）",
       "zh": "多口暗管入口",
       "en": "Conduit Inlet Manifold"
     },
     "aliases": {
       "ko": [
-        "다중 매립형 파이프 입구"
+        "다중 매립형 파이프 입구",
+        "다중 암관 입구"
       ],
       "ja": [],
       "zh": [],
@@ -7768,11 +8286,13 @@
     "sources": [
       "talos-wiki-facilities",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "official-rename-1.6",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
+      "ko": "wiki",
       "ja": "client",
       "zh": "client",
       "en": "client"
@@ -7792,13 +8312,15 @@
     "clientExport": "2026-06-22",
     "thumbnail": {
       "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_udpipe_loader_2.webp",
         "https://endfieldtools.dev/assets/images/endfield/itemicon/item_port_udpipe_loader_2.png",
         "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_port_udpipe_loader_2.png"
       ],
-      "source": "endfieldtools",
-      "match": "client-icon-id",
+      "source": "warfarin-facilities",
+      "match": "catalog-image-verified",
       "itemId": "item_port_udpipe_loader_2",
-      "iconId": "item_port_udpipe_loader_2"
+      "iconId": "item_port_udpipe_loader_2",
+      "buildingId": "udpipe_loader_2"
     }
   },
   {
@@ -7806,14 +8328,15 @@
     "category": "facility",
     "subcategory": null,
     "names": {
-      "ko": "다중 암관 출구",
+      "ko": "다중 매립형 파이프 출구",
       "ja": "多口地下配管（出）",
       "zh": "多口暗管出口",
       "en": "Conduit Outlet Manifold"
     },
     "aliases": {
       "ko": [
-        "다중 매립형 파이프 출구"
+        "다중 매립형 파이프 출구",
+        "다중 암관 출구"
       ],
       "ja": [],
       "zh": [],
@@ -7822,11 +8345,13 @@
     "sources": [
       "talos-wiki-facilities",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "official-rename-1.6",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
-      "ko": "client",
+      "ko": "wiki",
       "ja": "client",
       "zh": "client",
       "en": "client"
@@ -7846,13 +8371,15 @@
     "clientExport": "2026-06-22",
     "thumbnail": {
       "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_udpipe_unloader_2.webp",
         "https://endfieldtools.dev/assets/images/endfield/itemicon/item_port_udpipe_unloader_2.png",
         "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_port_udpipe_unloader_2.png"
       ],
-      "source": "endfieldtools",
-      "match": "client-icon-id",
+      "source": "warfarin-facilities",
+      "match": "catalog-image-verified",
       "itemId": "item_port_udpipe_unloader_2",
-      "iconId": "item_port_udpipe_unloader_2"
+      "iconId": "item_port_udpipe_unloader_2",
+      "buildingId": "udpipe_unloader_2"
     }
   },
   {
@@ -7924,7 +8451,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -7936,7 +8464,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "soil_corp_sugarcane_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_soil_corp_sugarcane_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-depot-bus-port",
@@ -7958,7 +8494,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -8011,7 +8548,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -8064,7 +8602,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -8117,7 +8656,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -8170,7 +8710,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -8223,7 +8764,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -8276,7 +8818,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -8381,7 +8924,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -8432,7 +8976,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -8444,7 +8989,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "battle_lightning_2",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_battle_lightning_2.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-expanded-crucible",
@@ -8465,7 +9018,8 @@
     "sources": [
       "talos-wiki-facilities",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -8519,7 +9073,8 @@
       "endfieldgg-recipes",
       "endfieldtools-items",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -8573,7 +9128,8 @@
       "endfieldgg-recipes",
       "endfieldtools-items",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -8627,7 +9183,8 @@
       "endfieldgg-recipes",
       "endfieldtools-items",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -8680,7 +9237,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -8733,7 +9291,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -8784,7 +9343,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -8796,7 +9356,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "transmuter_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_transmuter_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-forge-of-equilibrium",
@@ -8816,7 +9384,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -8828,7 +9397,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "magic_balancer_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_magic_balancer_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-forge-of-luminance",
@@ -8848,7 +9425,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -8860,7 +9438,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "magic_spawner_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_magic_spawner_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-forge-of-the-sky",
@@ -8882,7 +9468,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -8933,7 +9520,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -8945,7 +9533,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "vaporizer_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_vaporizer_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-gas-extractor",
@@ -8965,7 +9561,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -8977,7 +9574,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "gas_pump_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_gas_pump_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "catalog-image-verified"
+    }
   },
   {
     "id": "wiki-facility-gas-reactor-globe",
@@ -8997,7 +9602,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -9009,7 +9615,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "gas_reactor_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_gas_reactor_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-gas-tank",
@@ -9029,7 +9643,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -9041,7 +9656,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "gas_storager_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_gas_storager_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-grenade-tower",
@@ -9063,7 +9686,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -9117,7 +9741,8 @@
       "endfieldgg-recipes",
       "endfieldtools-items",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -9170,7 +9795,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -9223,7 +9849,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -9276,7 +9903,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -9327,7 +9955,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -9339,7 +9968,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "barbecue_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_barbecue_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-howlerbeast-playground",
@@ -9359,7 +9996,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -9371,7 +10009,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "cat_tree_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_cat_tree_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-hyper-beam-tower",
@@ -9392,7 +10038,8 @@
     "sources": [
       "talos-wiki-facilities",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -9496,7 +10143,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -9555,7 +10203,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -9606,7 +10255,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -9618,7 +10268,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "burger_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_burger_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-lucid-dream",
@@ -9638,7 +10296,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -9650,7 +10309,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "dream_bubble_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_dream_bubble_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-lung-by-the-lantern",
@@ -9670,7 +10337,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -9682,7 +10350,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "ugly_paint_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_ugly_paint_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-marsh-gas-mk-i",
@@ -9704,7 +10380,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -9755,7 +10432,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -9767,7 +10445,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "soil_corp_tomato_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_soil_corp_tomato_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-medical-tower",
@@ -9789,7 +10475,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -9843,7 +10530,8 @@
       "endfieldgg-recipes",
       "endfieldtools-items",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -9895,7 +10583,8 @@
     "sources": [
       "talos-wiki-facilities",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -9949,7 +10638,8 @@
       "endfieldgg-recipes",
       "endfieldtools-items",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -10000,7 +10690,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -10012,7 +10703,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "soil_corp_canolaflower_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_soil_corp_canolaflower_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-omnidirectional-sonic-tower",
@@ -10034,7 +10733,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -10088,7 +10788,8 @@
       "endfieldgg-recipes",
       "endfieldtools-items",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -10139,7 +10840,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -10151,7 +10853,16 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "soil_corp_potato_1",
+      "urls": [
+        "https://endfieldtools.dev/assets/images/endfield/itemiconbig/item_port_soil_corp_potato_1.png",
+        "https://static.warfarin.wiki/v5/buildingimage/image_soil_corp_potato_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "catalog-image-verified"
+    }
   },
   {
     "id": "wiki-facility-pipe-bridge",
@@ -10327,7 +11038,8 @@
       "endfieldgg-recipes",
       "endfieldtools-items",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -10380,7 +11092,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -10484,7 +11197,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -10536,7 +11250,8 @@
     "sources": [
       "talos-wiki-facilities",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -10587,7 +11302,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -10599,7 +11315,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "rainbow_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_rainbow_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-reactor-crucible",
@@ -10621,7 +11345,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -10672,7 +11397,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -10684,7 +11410,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "wonder_supply_port_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_wonder_supply_port_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-redistribution-made-manifest",
@@ -10704,7 +11438,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -10716,7 +11451,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "stock_board_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_stock_board_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-redjade-ginseng-plot",
@@ -10738,7 +11481,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -10797,7 +11541,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -10857,7 +11602,8 @@
       "endfieldgg-recipes",
       "endfieldtools-items",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -10911,7 +11657,8 @@
       "endfieldgg-recipes",
       "endfieldtools-items",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -10962,7 +11709,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -10974,7 +11722,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "soil_corp_mushroom_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_soil_corp_mushroom_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-relishroom-plot-a",
@@ -11030,7 +11786,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -11087,7 +11844,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -11099,7 +11857,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "photo_frame_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_photo_frame_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-seed-picking-unit",
@@ -11121,7 +11887,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -11174,7 +11941,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -11227,7 +11995,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -11278,7 +12047,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -11290,7 +12060,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "signboard_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_signboard_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-shredding-unit",
@@ -11313,7 +12091,8 @@
       "endfieldgg-recipes",
       "endfieldtools-items",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -11364,7 +12143,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -11376,7 +12156,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "transmuter_2",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_transmuter_2.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-sourberry-plot",
@@ -11396,7 +12184,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -11408,7 +12197,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "soil_corp_strawberry_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_soil_corp_strawberry_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-sourberry-plot-a",
@@ -11464,7 +12261,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -11569,7 +12367,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -11620,7 +12419,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -11632,7 +12432,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "biscuitmountain_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_biscuitmountain_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-tartpepper-plot",
@@ -11654,7 +12462,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -11713,7 +12522,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -11765,7 +12575,8 @@
     "sources": [
       "talos-wiki-facilities",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -11816,7 +12627,8 @@
     },
     "sources": [
       "talos-wiki-facilities",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -11828,7 +12640,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "battle_turret_3",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_battle_turret_3.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-transport-belt",
@@ -11900,7 +12720,8 @@
     "sources": [
       "talos-wiki-facilities",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -11952,7 +12773,8 @@
     "sources": [
       "talos-wiki-facilities",
       "endfieldtools-items",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -11964,7 +12786,15 @@
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "liquid_cleaner_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_liquid_cleaner_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "wiki-facility-xiranite-pylon",
@@ -11986,7 +12816,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -12039,7 +12870,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -12092,7 +12924,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -12151,7 +12984,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -12210,7 +13044,8 @@
       "talos-wiki-facilities",
       "endfieldgg-recipes",
       "endfield-game-data",
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": true,
     "verified": {
@@ -43523,7 +44358,9 @@
       "en": "Conduit Inlet Template"
     },
     "aliases": {
-      "ko": [],
+      "ko": [
+        "매립형 파이프 입구 템플릿"
+      ],
       "ja": [],
       "zh": [],
       "en": []
@@ -43573,7 +44410,9 @@
       "en": "Conduit Inlet Manifold Template"
     },
     "aliases": {
-      "ko": [],
+      "ko": [
+        "다중 매립형 파이프 입구 템플릿"
+      ],
       "ja": [],
       "zh": [],
       "en": []
@@ -43623,7 +44462,9 @@
       "en": "Conduit Outlet Template"
     },
     "aliases": {
-      "ko": [],
+      "ko": [
+        "매립형 파이프 출구 템플릿"
+      ],
       "ja": [],
       "zh": [],
       "en": []
@@ -43673,7 +44514,9 @@
       "en": "Conduit Outlet Manifold Template"
     },
     "aliases": {
-      "ko": [],
+      "ko": [
+        "다중 매립형 파이프 출구 템플릿"
+      ],
       "ja": [],
       "zh": [],
       "en": []
@@ -91670,7 +92513,8 @@
       "en": []
     },
     "sources": [
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -91682,7 +92526,15 @@
     "glossary": true,
     "notes": "다국어 색인에서 동일 영문 명칭을 대응한 자료. SKPORT 직접 대조 및 내부 ID는 미확인.",
     "gameVersion": "1.7 reference",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "horse_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_horse_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "archive-facility-sewage-inlet",
@@ -91732,7 +92584,8 @@
       "en": []
     },
     "sources": [
-      "archive-locales-1.7"
+      "archive-locales-1.7",
+      "warfarin-facilities"
     ],
     "official": false,
     "verified": {
@@ -91744,7 +92597,15 @@
     "glossary": true,
     "notes": "다국어 색인에서 동일 영문 명칭을 대응한 자료. SKPORT 직접 대조 및 내부 ID는 미확인.",
     "gameVersion": "1.7 reference",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "thumbnail": {
+      "buildingId": "soil_corp_whitegourd_1",
+      "urls": [
+        "https://static.warfarin.wiki/v5/buildingimage/image_soil_corp_whitegourd_1.webp"
+      ],
+      "source": "warfarin-facilities",
+      "match": "building-id-candidate"
+    }
   },
   {
     "id": "archive-enemy-acid-originium-slug",
