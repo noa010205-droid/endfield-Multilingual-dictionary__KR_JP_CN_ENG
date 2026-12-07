@@ -30,6 +30,7 @@ const facilities = [
 
 const normalizeId = name => 'wiki-facility-' + name.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 for (const name of facilities) {
+  if (name.startsWith('Facility/')) continue;
   const id = normalizeId(name);
   const existing = rows.find(row => row.id === id || row.names?.en === name);
   if (existing) {
@@ -49,7 +50,27 @@ for (const name of facilities) {
   });
 }
 
+// Category pages are navigation pages, not facilities.
+for (let i = rows.length - 1; i >= 0; i--) {
+  if (rows[i].id?.startsWith('wiki-facility-facility-')) rows.splice(i, 1);
+}
+const facilityNames = [
+  ['Electric Mining Rig', '전동 채굴기', '電動採鉱機', '电驱矿机'],
+  ['Transport Belt', '컨베이어 벨트', 'ベルトコンベア', '传送带'],
+  ['Belt Bridge', '물류 브리지', 'ベルトブリッジ', '物流桥'],
+  ['Electric Pylon', '전력 공급기', '送電スタンド', '供电桩']
+];
+for (const [en, ko, ja, zh] of facilityNames) {
+  const row = rows.find(x => x.category === 'facility' && x.names?.en === en);
+  if (!row) throw new Error(`Missing facility: ${en}`);
+  Object.assign(row.names, { ko, ja, zh });
+  Object.assign(row.verified, { ko: 'wiki', ja: 'wiki', zh: 'wiki', en: 'wiki' });
+  row.notes = `Talos Wiki 개별 시설 문서: https://endfield.wiki.gg/wiki/${en.replaceAll(' ', '_')}`;
+}
+
 const itemPages = [
+  { id: 'wiki-item-industrial-explosive', category: 'material', subcategory: 'Usables', names: { ko: '공업 폭발물', ja: '工業爆弾', zh: '工业爆炸物', en: 'Industrial Explosive' }, url: 'https://endfield.wiki.gg/wiki/Industrial_Explosive' },
+  { id: 'wiki-item-wood', category: 'resource', subcategory: 'Naturals', names: { ko: '원목', ja: '木材', zh: '原木', en: 'Wood' }, url: 'https://endfield.wiki.gg/wiki/Wood' },
   { id: 'wiki-item-originium-powder', category: 'material', subcategory: 'AIC Products', names: { ko: '오리지늄 가루', ja: '源石粉末', zh: '源石粉末', en: 'Originium Powder' }, url: 'https://endfield.wiki.gg/wiki/Originium_Powder' },
   { id: 'wiki-item-ferrium-part', category: 'material', subcategory: 'AIC Products', names: { ko: '페리움 부품', ja: '鉄製部品', zh: '铁制零件', en: 'Ferrium Part' }, url: 'https://endfield.wiki.gg/wiki/Ferrium_Part' },
   { id: 'wiki-item-amethyst-ore', category: 'resource', subcategory: 'Naturals', names: { ko: '자수정 광석', ja: '紫晶鉱物', zh: '紫晶矿', en: 'Amethyst Ore' }, url: 'https://endfield.wiki.gg/wiki/Amethyst' },
@@ -109,6 +130,6 @@ const categories = [...new Set(rows.map(row => row.category))].sort().map(id => 
 fs.writeFileSync(path.join(root, 'web', 'data', 'categories.json'), JSON.stringify(categories, null, 2) + '\n', 'utf8');
 const versionFile = path.join(root, 'web', 'data', 'version.json');
 const version = JSON.parse(fs.readFileSync(versionFile, 'utf8'));
-version.version = '2026.12.07.7'; version.updated = '2026-12-07'; version.count = rows.length;
+version.version = '2026.12.07.8'; version.updated = '2026-12-07'; version.count = rows.length;
 fs.writeFileSync(versionFile, JSON.stringify(version, null, 2) + '\n', 'utf8');
 console.log(`Wiki facility entries applied: ${facilities.length}; verified item pages applied: ${itemPages.length + 1}; total dictionary entries: ${rows.length}`);

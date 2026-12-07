@@ -5443,9 +5443,9 @@
     "category": "facility",
     "subcategory": null,
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "물류 브리지",
+      "ja": "ベルトブリッジ",
+      "zh": "物流桥",
       "en": "Belt Bridge"
     },
     "aliases": {
@@ -5459,13 +5459,13 @@
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
-    "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
+    "notes": "Talos Wiki 개별 시설 문서: https://endfield.wiki.gg/wiki/Belt_Bridge",
     "gameVersion": "1.7",
     "updated": "2026-12-07"
   },
@@ -5971,9 +5971,9 @@
     "category": "facility",
     "subcategory": null,
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "전동 채굴기",
+      "ja": "電動採鉱機",
+      "zh": "电驱矿机",
       "en": "Electric Mining Rig"
     },
     "aliases": {
@@ -5987,13 +5987,13 @@
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
-    "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
+    "notes": "Talos Wiki 개별 시설 문서: https://endfield.wiki.gg/wiki/Electric_Mining_Rig",
     "gameVersion": "1.7",
     "updated": "2026-12-07"
   },
@@ -6064,9 +6064,9 @@
     "category": "facility",
     "subcategory": null,
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "전력 공급기",
+      "ja": "送電スタンド",
+      "zh": "供电桩",
       "en": "Electric Pylon"
     },
     "aliases": {
@@ -6080,13 +6080,13 @@
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
-    "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
+    "notes": "Talos Wiki 개별 시설 문서: https://endfield.wiki.gg/wiki/Electric_Pylon",
     "gameVersion": "1.7",
     "updated": "2026-12-07"
   },
@@ -6130,316 +6130,6 @@
       "ja": "",
       "zh": "",
       "en": "Expanded Crucible"
-    },
-    "aliases": {
-      "ko": [],
-      "ja": [],
-      "zh": [],
-      "en": []
-    },
-    "sources": [
-      "talos-wiki-facilities"
-    ],
-    "official": false,
-    "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
-      "en": "wiki"
-    },
-    "glossary": true,
-    "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
-    "gameVersion": "1.7",
-    "updated": "2026-12-07"
-  },
-  {
-    "id": "wiki-facility-facility-combat-support",
-    "category": "facility",
-    "subcategory": null,
-    "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
-      "en": "Facility/Combat & Support"
-    },
-    "aliases": {
-      "ko": [],
-      "ja": [],
-      "zh": [],
-      "en": []
-    },
-    "sources": [
-      "talos-wiki-facilities"
-    ],
-    "official": false,
-    "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
-      "en": "wiki"
-    },
-    "glossary": true,
-    "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
-    "gameVersion": "1.7",
-    "updated": "2026-12-07"
-  },
-  {
-    "id": "wiki-facility-facility-depot-access",
-    "category": "facility",
-    "subcategory": null,
-    "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
-      "en": "Facility/Depot Access"
-    },
-    "aliases": {
-      "ko": [],
-      "ja": [],
-      "zh": [],
-      "en": []
-    },
-    "sources": [
-      "talos-wiki-facilities"
-    ],
-    "official": false,
-    "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
-      "en": "wiki"
-    },
-    "glossary": true,
-    "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
-    "gameVersion": "1.7",
-    "updated": "2026-12-07"
-  },
-  {
-    "id": "wiki-facility-facility-logistics-units",
-    "category": "facility",
-    "subcategory": null,
-    "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
-      "en": "Facility/Logistics Units"
-    },
-    "aliases": {
-      "ko": [],
-      "ja": [],
-      "zh": [],
-      "en": []
-    },
-    "sources": [
-      "talos-wiki-facilities"
-    ],
-    "official": false,
-    "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
-      "en": "wiki"
-    },
-    "glossary": true,
-    "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
-    "gameVersion": "1.7",
-    "updated": "2026-12-07"
-  },
-  {
-    "id": "wiki-facility-facility-miscellaneous",
-    "category": "facility",
-    "subcategory": null,
-    "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
-      "en": "Facility/Miscellaneous"
-    },
-    "aliases": {
-      "ko": [],
-      "ja": [],
-      "zh": [],
-      "en": []
-    },
-    "sources": [
-      "talos-wiki-facilities"
-    ],
-    "official": false,
-    "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
-      "en": "wiki"
-    },
-    "glossary": true,
-    "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
-    "gameVersion": "1.7",
-    "updated": "2026-12-07"
-  },
-  {
-    "id": "wiki-facility-facility-ornamental",
-    "category": "facility",
-    "subcategory": null,
-    "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
-      "en": "Facility/Ornamental"
-    },
-    "aliases": {
-      "ko": [],
-      "ja": [],
-      "zh": [],
-      "en": []
-    },
-    "sources": [
-      "talos-wiki-facilities"
-    ],
-    "official": false,
-    "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
-      "en": "wiki"
-    },
-    "glossary": true,
-    "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
-    "gameVersion": "1.7",
-    "updated": "2026-12-07"
-  },
-  {
-    "id": "wiki-facility-facility-planting",
-    "category": "facility",
-    "subcategory": null,
-    "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
-      "en": "Facility/Planting"
-    },
-    "aliases": {
-      "ko": [],
-      "ja": [],
-      "zh": [],
-      "en": []
-    },
-    "sources": [
-      "talos-wiki-facilities"
-    ],
-    "official": false,
-    "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
-      "en": "wiki"
-    },
-    "glossary": true,
-    "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
-    "gameVersion": "1.7",
-    "updated": "2026-12-07"
-  },
-  {
-    "id": "wiki-facility-facility-power",
-    "category": "facility",
-    "subcategory": null,
-    "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
-      "en": "Facility/Power"
-    },
-    "aliases": {
-      "ko": [],
-      "ja": [],
-      "zh": [],
-      "en": []
-    },
-    "sources": [
-      "talos-wiki-facilities"
-    ],
-    "official": false,
-    "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
-      "en": "wiki"
-    },
-    "glossary": true,
-    "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
-    "gameVersion": "1.7",
-    "updated": "2026-12-07"
-  },
-  {
-    "id": "wiki-facility-facility-production-i",
-    "category": "facility",
-    "subcategory": null,
-    "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
-      "en": "Facility/Production I"
-    },
-    "aliases": {
-      "ko": [],
-      "ja": [],
-      "zh": [],
-      "en": []
-    },
-    "sources": [
-      "talos-wiki-facilities"
-    ],
-    "official": false,
-    "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
-      "en": "wiki"
-    },
-    "glossary": true,
-    "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
-    "gameVersion": "1.7",
-    "updated": "2026-12-07"
-  },
-  {
-    "id": "wiki-facility-facility-production-ii",
-    "category": "facility",
-    "subcategory": null,
-    "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
-      "en": "Facility/Production II"
-    },
-    "aliases": {
-      "ko": [],
-      "ja": [],
-      "zh": [],
-      "en": []
-    },
-    "sources": [
-      "talos-wiki-facilities"
-    ],
-    "official": false,
-    "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
-      "en": "wiki"
-    },
-    "glossary": true,
-    "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
-    "gameVersion": "1.7",
-    "updated": "2026-12-07"
-  },
-  {
-    "id": "wiki-facility-facility-resourcing",
-    "category": "facility",
-    "subcategory": null,
-    "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
-      "en": "Facility/Resourcing"
     },
     "aliases": {
       "ko": [],
@@ -8730,9 +8420,9 @@
     "category": "facility",
     "subcategory": null,
     "names": {
-      "ko": "",
-      "ja": "",
-      "zh": "",
+      "ko": "컨베이어 벨트",
+      "ja": "ベルトコンベア",
+      "zh": "传送带",
       "en": "Transport Belt"
     },
     "aliases": {
@@ -8746,13 +8436,13 @@
     ],
     "official": false,
     "verified": {
-      "ko": false,
-      "ja": false,
-      "zh": false,
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
       "en": "wiki"
     },
     "glossary": true,
-    "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
+    "notes": "Talos Wiki 개별 시설 문서: https://endfield.wiki.gg/wiki/Transport_Belt",
     "gameVersion": "1.7",
     "updated": "2026-12-07"
   },
@@ -8970,6 +8660,68 @@
     },
     "glossary": true,
     "notes": "Talos Wiki 시설 분류의 영문 표기입니다. 한국어·일본어·중국어 표기는 공식 대조 전입니다.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-industrial-explosive",
+    "category": "material",
+    "subcategory": "Usables",
+    "names": {
+      "ko": "공업 폭발물",
+      "ja": "工業爆弾",
+      "zh": "工业爆炸物",
+      "en": "Industrial Explosive"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-item-pages"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Industrial_Explosive",
+    "gameVersion": "1.7",
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "wiki-item-wood",
+    "category": "resource",
+    "subcategory": "Naturals",
+    "names": {
+      "ko": "원목",
+      "ja": "木材",
+      "zh": "原木",
+      "en": "Wood"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "talos-wiki-item-pages"
+    ],
+    "official": false,
+    "verified": {
+      "ko": "wiki",
+      "ja": "wiki",
+      "zh": "wiki",
+      "en": "wiki"
+    },
+    "glossary": true,
+    "notes": "Talos Wiki 개별 항목의 In Other Languages 표기: https://endfield.wiki.gg/wiki/Wood",
     "gameVersion": "1.7",
     "updated": "2026-12-07"
   },

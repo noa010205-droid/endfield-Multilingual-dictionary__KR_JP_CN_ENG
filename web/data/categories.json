@@ -17,7 +17,7 @@
   },
   {
     "id": "facility",
-    "count": 139
+    "count": 129
   },
   {
     "id": "industry",
@@ -29,7 +29,7 @@
   },
   {
     "id": "material",
-    "count": 21
+    "count": 22
   },
   {
     "id": "operator",
@@ -41,7 +41,7 @@
   },
   {
     "id": "resource",
-    "count": 8
+    "count": 9
   },
   {
     "id": "set",

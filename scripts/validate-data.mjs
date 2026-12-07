@@ -55,7 +55,7 @@ for (const f of ['index.html', 'js/app.js', 'css/style.css', 'css/overrides.css'
   if (!fs.existsSync(path.join(web, f))) errors.push(`missing deploy file web/${f}`);
 }
 if (missingNames) warnings.push(`${missingNames} localized names are empty; see per-language counts.`);
-if (rows.filter(x => x.category === 'facility' && x.sources?.includes('talos-wiki-facilities')).length < 136) errors.push('wiki facility catalog is incomplete');
+if (rows.filter(x => x.category === 'facility' && x.sources?.includes('talos-wiki-facilities')).length < 126) errors.push('wiki facility catalog is incomplete');
 const bytes = dir => fs.readdirSync(dir, { withFileTypes: true }).reduce((sum, ent) => {
   const p = path.join(dir, ent.name); return sum + (ent.isDirectory() ? dirSize(p) : fs.statSync(p).size);
 }, 0);
