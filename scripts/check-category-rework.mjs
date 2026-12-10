@@ -20,3 +20,19 @@ elCategory.value='equipment';el.query.value='절망';assert.equal(run('matching(
 for(const [q,en] of [['적동 명양부품','CuPKG Luminarite Component'],['CuPKG Luminarite Component','CuPKG Luminarite Component'],['명형 식양','Luminarite'],['Luminarite','Luminarite'],['Frontiers HVY Steel Plate','Frontiers HVY Steel Plate']]){run("mainCategory='all'");elCategory.value='all';el.query.value=q;assert(run('matching()').some(r=>r.names.en===en));console.log('PASS',q);}
 run("mainCategory='operator'");elCategory.value='all';el.query.value='명형 식양';assert.equal(run('matching().length'),0);run('resetEmptySearchScope()');assert(run('matching()').some(r=>r.names.en==='Luminarite'));assert.equal(run('mainCategory'),'all');console.log('PASS: empty filtered search expands to all');
 console.log('PASS: actual application search, grouped options and category filtering (DOM stub)');
+
+for (const [id, group, names] of [
+  ['legacy-operator-mimino-002','operator',['미미노','ミミノ','米米诺','Mimino']],
+  ['official-weapon-star-of-tomorrow','weapon',['떠오르는 별','ライジングスター','明日之星','Star of Tomorrow']]
+]) {
+  run('mainCategory='+JSON.stringify(group));elCategory.value='all';
+  for (const query of names) {
+    el.query.value=query;
+    const hits=run('matching()');
+    assert(hits.some(row=>row.id===id && row.official && Object.values(row.verified).every(v=>v==='official')), query);
+    assert(!hits.some(row=>row.id==='client-item-item_pic_5_chr_0019_karin'), query);
+  }
+}
+run("mainCategory='other'");el.query.value='Rising Star of Tomorrow';elCategory.value='all';
+assert(run('matching()').some(row=>row.id==='client-item-item_pic_5_chr_0019_karin'&&row.category==='item'));
+console.log('PASS: official operator and weapon names in four languages, distinct character picture');

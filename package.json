@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build:data": "node scripts/prepare-data.mjs && node scripts/add-industry.mjs && node scripts/add-wiki-catalog.mjs && node scripts/add-client-items.mjs && node scripts/add-localized-catalog.mjs && node scripts/add-thumbnails.mjs && node scripts/review-catalog.mjs && node scripts/complete-locales.mjs && node scripts/reorganize-catalog.mjs && node scripts/latest-review.mjs && node scripts/expand-current-catalog.mjs && python scripts/add-pronunciation.py && node scripts/validate-data.mjs",
+    "build:data": "node scripts/prepare-data.mjs && node scripts/add-industry.mjs && node scripts/add-wiki-catalog.mjs && node scripts/add-client-items.mjs && node scripts/add-localized-catalog.mjs && node scripts/add-thumbnails.mjs && node scripts/review-catalog.mjs && node scripts/complete-locales.mjs && node scripts/reorganize-catalog.mjs && node scripts/latest-review.mjs && node scripts/expand-current-catalog.mjs && node scripts/add-official-shrooms-terms.mjs && python scripts/add-pronunciation.py && node scripts/validate-data.mjs",
     "validate": "node scripts/validate-data.mjs",
     "check:js": "node --check web/js/app.js && node --check web/js/i18n.js && node --check web/js/settings.js",
     "smoke:http": "node scripts/smoke-http.mjs",

@@ -158,5 +158,25 @@
     "name": "Warfarin Wiki v1.7 — items four localized catalogs (2026-11-25)",
     "url": "https://warfarin.wiki/kr/items",
     "license": "Fan wiki; matching catalog entries and detail IDs, not SKPORT official API. Images © GRYPHLINE."
+  },
+  "official-world-of-shrooms-ko": {
+    "name": "Arknights: Endfield — Meeting You in the World o'Shrooms update notes (KO)",
+    "url": "https://endfield.gryphline.com/ko-kr/news/0740",
+    "license": "Official localized announcement; confirms names, category and rarity, not client data or artwork."
+  },
+  "official-world-of-shrooms-ja": {
+    "name": "Arknights: Endfield — Meeting You in the World o'Shrooms update notes (JA)",
+    "url": "https://endfield.gryphline.com/ja-jp/news/0740",
+    "license": "Official localized announcement; confirms names, category and rarity, not client data or artwork."
+  },
+  "official-world-of-shrooms-zh": {
+    "name": "Arknights: Endfield — Meeting You in the World o'Shrooms update notes (ZH)",
+    "url": "https://endfield.hypergryph.com/news/5979",
+    "license": "Official localized announcement; confirms names, category and rarity, not client data or artwork."
+  },
+  "official-world-of-shrooms-en": {
+    "name": "Arknights: Endfield — Meeting You in the World o'Shrooms update notes (EN)",
+    "url": "https://endfield.gryphline.com/en-us/news/0740",
+    "license": "Official localized announcement; confirms names, category and rarity, not client data or artwork."
   }
 }

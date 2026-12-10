@@ -241,9 +241,9 @@ function addSource(name,url,license='Reference'){
 }
 async function load(){
  try{
-  const response=await fetch(new URL('../data/dictionary.json?v=2026.12.07.21',import.meta.url),{cache:'reload'});if(!response.ok)throw new Error('HTTP '+response.status);
+  const response=await fetch(new URL('../data/dictionary.json?v=2026.12.10.22',import.meta.url),{cache:'reload'});if(!response.ok)throw new Error('HTTP '+response.status);
   const rows=await response.json();if(!Array.isArray(rows))throw new Error('Invalid dictionary');
-  state.rows=rows;state.version=await fetch(new URL('../data/version.json?v=2026.12.07.21',import.meta.url),{cache:'reload'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  state.rows=rows;state.version=await fetch(new URL('../data/version.json?v=2026.12.10.22',import.meta.url),{cache:'reload'}).then(r=>r.ok?r.json():null).catch(()=>null);
   window.endfieldSources=await fetch(new URL('../data/sources.json',import.meta.url)).then(r=>r.ok?r.json():{}).catch(()=>({}));
   if(!state.rows.length)throw new Error('Empty dictionary');
   el.query.value=storage.get('query','');

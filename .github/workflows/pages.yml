@@ -43,6 +43,7 @@ jobs:
       - run: node scripts/reorganize-catalog.mjs
       - run: node scripts/latest-review.mjs
       - run: node scripts/expand-current-catalog.mjs
+      - run: node scripts/add-official-shrooms-terms.mjs
       - run: python scripts/add-pronunciation.py
       - run: node scripts/validate-data.mjs
       - run: node scripts/check-category-rework.mjs
